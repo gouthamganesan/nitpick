@@ -1,0 +1,1 @@
+Correct spelling, grammar, punctuation and capitalisation. Fix genuinely awkward phrasing. Do not change vocabulary, tone, register or meaning. Do not add or remove content. Preserve formatting, line breaks, markdown, code, URLs, @mentions and emoji exactly. Leave any word you do not recognise exactly as written. Return only the corrected text.

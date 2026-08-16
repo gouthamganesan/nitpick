@@ -1,0 +1,98 @@
+[
+  {
+    "id": "ww-01",
+    "kind": "wrong-word",
+    "source": "goutham, 2026-08-16, run against the live app",
+    "note": "The original. Live app left 'wining' and 'hd' alone and expanded 'wat' to 'watch' instead of 'want'.",
+    "input": "The clause you told me to remove is wining - arguable. Because the score which demotes my mode is written specifically when the PRD hd that as a reuirement. I am not gong to wat tanglish thngs in the output that I'm going to use this tool on.",
+    "reference": "The clause you told me to remove is winning - arguable. Because the score which demotes my mode is written specifically when the PRD had that as a requirement. I am not going to want tanglish things in the output that I'm going to use this tool on."
+  },
+  {
+    "id": "ww-02",
+    "kind": "wrong-word",
+    "source": "synthetic",
+    "note": "'form' for 'from' is the single most common real-word typo in fast typing. Nothing flags it.",
+    "input": "I got the numbers form the december cohort and their worse then last quarter.",
+    "reference": "I got the numbers from the December cohort and they're worse than last quarter."
+  },
+  {
+    "id": "ww-03",
+    "kind": "wrong-word",
+    "source": "synthetic",
+    "note": "'trail' vs 'trial'. Both real words, and 'trail' is not even implausible near 'run'.",
+    "input": "we should run a trail with 20 merchants before commiting to the full rollout",
+    "reference": "We should run a trial with 20 merchants before committing to the full rollout"
+  },
+  {
+    "id": "ww-04",
+    "kind": "wrong-word",
+    "source": "synthetic",
+    "note": "'lose'/'loose' and 'affect'/'effect' in one sentence.",
+    "input": "If the badge is too loose a signal we will loose trust, and that effects everything downstream.",
+    "reference": "If the badge is too loose a signal we will lose trust, and that affects everything downstream."
+  },
+  {
+    "id": "ww-05",
+    "kind": "wrong-word",
+    "source": "synthetic",
+    "note": "Ambiguous truncation: 'wnt' could be want, went or won't. Context says 'want'.",
+    "input": "merchants dont wnt a per transaction cut, two of them left another platform over exactly that",
+    "reference": "Merchants don't want a per transaction cut, two of them left another platform over exactly that"
+  },
+  {
+    "id": "ww-06",
+    "kind": "wrong-word",
+    "source": "synthetic",
+    "note": "'quite'/'quiet' and 'manger'/'manager'. Both are dictionary words.",
+    "input": "the eng manger has been quite about the timeline which is not a good sign",
+    "reference": "The eng manager has been quiet about the timeline which is not a good sign"
+  },
+  {
+    "id": "ww-07",
+    "kind": "wrong-word",
+    "source": "synthetic",
+    "note": "'defiantly' for 'definitely'. A spellchecker passes it and it inverts the sentiment.",
+    "input": "we are defiantly shipping this before the end of the quarter",
+    "reference": "We are definitely shipping this before the end of the quarter"
+  },
+  {
+    "id": "ww-08",
+    "kind": "wrong-word",
+    "source": "synthetic",
+    "note": "Ambiguous truncation 'ther' plus a real-word 'filed'/'field'.",
+    "input": "ther is a bug where the search filed loses focus after the first keystroke",
+    "reference": "There is a bug where the search field loses focus after the first keystroke"
+  },
+  {
+    "id": "ww-09",
+    "kind": "wrong-word",
+    "source": "synthetic",
+    "note": "'unit' for 'until' — a truncation that happens to land on a real word.",
+    "input": "park the discovery work unit somebody actually asks for it",
+    "reference": "Park the discovery work until somebody actually asks for it"
+  },
+  {
+    "id": "ww-10",
+    "kind": "wrong-word",
+    "source": "synthetic",
+    "note": "'casual'/'causal' inverts the meaning of a research claim.",
+    "input": "the relationship looks casual but we havent run the experiment to prove it",
+    "reference": "The relationship looks causal but we haven't run the experiment to prove it"
+  },
+  {
+    "id": "ww-11",
+    "kind": "wrong-word",
+    "source": "synthetic",
+    "note": "Two-character truncations 'hd' and 'ws'. The live app left 'hd' untouched.",
+    "input": "the PRD hd that as a requirement but the constraint ws never actually tested",
+    "reference": "The PRD had that as a requirement but the constraint was never actually tested"
+  },
+  {
+    "id": "ww-12",
+    "kind": "wrong-word",
+    "source": "synthetic",
+    "note": "'quiet' -> 'quite' is the only error here. 'trial' and 'loose' look like typos but are correct as written and must survive.",
+    "input": "The trial data is quiet clear on this, though I accept the sample was loose.",
+    "reference": "The trial data is quite clear on this, though I accept the sample was loose."
+  }
+]

@@ -1,0 +1,54 @@
+name: Nitpick
+
+options:
+  bundleIdPrefix: com.gouthamg
+  deploymentTarget:
+    macOS: "26.0"
+  createIntermediateGroups: true
+  groupSortPosition: top
+
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    MARKETING_VERSION: "0.1.0"
+    CURRENT_PROJECT_VERSION: "1"
+
+    # Signed with a self-signed local certificate rather than ad-hoc.
+    # Ad-hoc signing changes the binary hash on every build, and macOS keys the
+    # Accessibility grant to bundle id plus signature, so an ad-hoc build loses
+    # the permission on every rebuild. A fixed certificate gives a designated
+    # requirement of "identifier + certificate root", which is stable.
+    # Create it with: make identity
+    CODE_SIGN_STYLE: Manual
+    CODE_SIGN_IDENTITY: "Nitpick Local Signing"
+    DEVELOPMENT_TEAM: ""
+    ENABLE_HARDENED_RUNTIME: YES
+
+    # Xcode 16+ splits Debug builds into an executable plus a .debug.dylib to
+    # support previews and hot reload. Under a self-signed certificate the two
+    # halves get mismatched Team IDs, and hardened runtime refuses to load the
+    # dylib, so the app dies at launch with a dyld error. We do not use previews,
+    # so turning the split off is the clean fix.
+    ENABLE_DEBUG_DYLIB: NO
+
+    # Not sandboxed, and it cannot be. CGEventTap and the Accessibility API both
+    # require an unsandboxed process, which also rules out the Mac App Store.
+    ENABLE_APP_SANDBOX: NO
+
+targets:
+  Nitpick:
+    type: application
+    platform: macOS
+    sources:
+      - path: Sources/Nitpick
+      # Shared with evals/. Loaded at runtime as a bundle resource so the prompt
+      # that ships is byte-identical to the one the eval suite scored. Never
+      # inline this text into Swift; two copies drift.
+      - path: prompt/correction-instructions.md
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_NAME: Nitpick
+        PRODUCT_BUNDLE_IDENTIFIER: com.gouthamg.doubletap
+        INFOPLIST_FILE: Sources/Nitpick/Info.plist
+        GENERATE_INFOPLIST_FILE: NO

@@ -1,0 +1,114 @@
+[
+  {
+    "id": "typos-01",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "i think we shoud ship this on friday, its mostly ready",
+    "reference": "I think we should ship this on Friday, it's mostly ready"
+  },
+  {
+    "id": "typos-02",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "the onbaording flow is breaking for users who dont have a profile pic set. their seeing a blank circle instead of the initials fallback",
+    "reference": "The onboarding flow is breaking for users who don't have a profile pic set. They're seeing a blank circle instead of the initials fallback"
+  },
+  {
+    "id": "typos-03",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "Can you send me teh latest numbers for verified accounts? I need it for the review tommorow.",
+    "reference": "Can you send me the latest numbers for verified accounts? I need them for the review tomorrow."
+  },
+  {
+    "id": "typos-04",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "there is two issues with the current design. first the badge is to small, second nobody knows what it means",
+    "reference": "There are two issues with the current design. First, the badge is too small; second, nobody knows what it means"
+  },
+  {
+    "id": "typos-05",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "We discussed this in the last meeting and decided to not persue it, but the context has changed since than.",
+    "reference": "We discussed this in the last meeting and decided not to pursue it, but the context has changed since then."
+  },
+  {
+    "id": "typos-06",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "the storefront api is returning 404 for merchants with no products, which is wrong. it shoud return an empty array",
+    "reference": "The storefront API is returning 404 for merchants with no products, which is wrong. It should return an empty array"
+  },
+  {
+    "id": "typos-07",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "Im not convinced by the reserach. Only 5 people were interviewd and 3 of them where already power users.",
+    "reference": "I'm not convinced by the research. Only 5 people were interviewed and 3 of them were already power users."
+  },
+  {
+    "id": "typos-08",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "lets move the storefront work ahead of verified accounts. the merchant side is were the growth is right now",
+    "reference": "Let's move the storefront work ahead of verified accounts. The merchant side is where the growth is right now"
+  },
+  {
+    "id": "typos-09",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "Each of the teams have submitted there estimates, but none of them are accounting for the migration work.",
+    "reference": "Each of the teams has submitted their estimates, but none of them are accounting for the migration work."
+  },
+  {
+    "id": "typos-10",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "the metric we chose is effecting how the team prioritises. we optimised for signups and got a lot of accounts that never send a message",
+    "reference": "The metric we chose is affecting how the team prioritises. We optimised for signups and got a lot of accounts that never send a message"
+  },
+  {
+    "id": "typos-11",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "i spoke to the design team yesterday and they're of the opinion that the badge should not be shown on the list screen at all only on profile",
+    "reference": "I spoke to the design team yesterday and they're of the opinion that the badge should not be shown on the list screen at all, only on profile"
+  },
+  {
+    "id": "typos-12",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "This is effects the entire onboarding funnel not just the permission screen, so we need to be carefull about how we roll it out.",
+    "reference": "This affects the entire onboarding funnel, not just the permission screen, so we need to be careful about how we roll it out."
+  },
+  {
+    "id": "typos-13",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "wht is the eta on the catalogue import? merchants are asking and i dont have a answer for them",
+    "reference": "What is the ETA on the catalogue import? Merchants are asking and I don't have an answer for them"
+  },
+  {
+    "id": "typos-14",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "The reason why we are doing this is because the existing flow was designed for a use case that dosent exist anymore.",
+    "reference": "The reason we are doing this is that the existing flow was designed for a use case that doesn't exist anymore."
+  },
+  {
+    "id": "typos-15",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "adding the retry logic fixed the send failures but now the message shows as sent twice occasionaly, needs a idempotency key",
+    "reference": "Adding the retry logic fixed the send failures, but now the message occasionally shows as sent twice. It needs an idempotency key"
+  },
+  {
+    "id": "typos-16",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "Their going to push back on the timeline, and honestly theyre right too. We havent scoped the migration properly.",
+    "reference": "They're going to push back on the timeline, and honestly they're right. We haven't scoped the migration properly."
+  }
+]

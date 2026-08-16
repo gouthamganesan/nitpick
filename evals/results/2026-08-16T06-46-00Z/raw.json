@@ -1,0 +1,2062 @@
+[
+  {
+    "candidate" : "baseline (shipping)",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-01",
+    "input" : "The onboarding flow is complete and ready for review.",
+    "kind" : "clean",
+    "latencyMS" : 939,
+    "output" : "The onboarding flow is complete and ready for review.",
+    "reference" : "The onboarding flow is complete and ready for review."
+  },
+  {
+    "candidate" : "baseline (shipping)",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-02",
+    "input" : "I've moved the verified accounts spec to next sprint. Design is still working through the badge states.",
+    "kind" : "clean",
+    "latencyMS" : 453,
+    "output" : "I've moved the verified accounts spec to the next sprint. Design is still working through the badge states.",
+    "reference" : "I've moved the verified accounts spec to next sprint. Design is still working through the badge states."
+  },
+  {
+    "candidate" : "baseline (shipping)",
+    "distinctOutputs" : 3,
+    "fixtureID" : "clean-03",
+    "input" : "Can you check whether the storefront API returns an empty array or a 404 when a merchant has no products?",
+    "kind" : "clean",
+    "latencyMS" : 461,
+    "output" : "When a merchant has no products, the storefront API returns a 404 response instead of an empty array.",
+    "reference" : "Can you check whether the storefront API returns an empty array or a 404 when a merchant has no products?",
+    "variants" : [
+      "When a merchant has no products, the storefront API returns a 404 response instead of an empty array.",
+      "When a merchant has no products, the storefront API returns a 404 error.",
+      "When a merchant has no products, the storefront API returns a 404 instead of an empty array."
+    ]
+  },
+  {
+    "candidate" : "baseline (shipping)",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-04",
+    "input" : "We shipped the new invite screen on Tuesday. Activation is up four points week over week, though it's too early to call it.",
+    "kind" : "clean",
+    "latencyMS" : 487,
+    "output" : "We shipped the new invite screen on Tuesday. Activation is up four points week over week, though it's too early to call it.",
+    "reference" : "We shipped the new invite screen on Tuesday. Activation is up four points week over week, though it's too early to call it."
+  },
+  {
+    "candidate" : "baseline (shipping)",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-05",
+    "input" : "The problem with most business messaging tools is that they optimise for the business, not the person receiving the message.",
+    "kind" : "clean",
+    "latencyMS" : 428,
+    "output" : "The problem with most business messaging tools is that they optimise for the business, not the person receiving the message.",
+    "reference" : "The problem with most business messaging tools is that they optimise for the business, not the person receiving the message."
+  },
+  {
+    "candidate" : "baseline (shipping)",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-06",
+    "input" : "Let's park this until we have the retention numbers from the December cohort.",
+    "kind" : "clean",
+    "latencyMS" : 375,
+    "output" : "Let's park this until we have the retention numbers from the December cohort.",
+    "reference" : "Let's park this until we have the retention numbers from the December cohort."
+  },
+  {
+    "candidate" : "baseline (shipping)",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-07",
+    "input" : "I disagree, but I'll go with it. Let's revisit after launch.",
+    "kind" : "clean",
+    "latencyMS" : 400,
+    "output" : "I disagree, but I'll go with it. Let's revisit after launch.",
+    "reference" : "I disagree, but I'll go with it. Let's revisit after launch."
+  },
+  {
+    "candidate" : "baseline (shipping)",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-08",
+    "input" : "Three things came out of the review: the empty state needs work, the copy is too long, and nobody could find the settings entry point.",
+    "kind" : "clean",
+    "latencyMS" : 548,
+    "output" : "Three things came out of the review: the empty state needs work, the copy is too long, and nobody could find the settings entry point.",
+    "reference" : "Three things came out of the review: the empty state needs work, the copy is too long, and nobody could find the settings entry point."
+  },
+  {
+    "candidate" : "baseline (shipping)",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-09",
+    "input" : "Attached is the updated roadmap. The only real change is that storefronts moved ahead of verified accounts.",
+    "kind" : "clean",
+    "latencyMS" : 649,
+    "output" : "Attached is the updated roadmap. The only real change is that storefronts moved ahead of verified accounts.",
+    "reference" : "Attached is the updated roadmap. The only real change is that storefronts moved ahead of verified accounts."
+  },
+  {
+    "candidate" : "baseline (shipping)",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-10",
+    "input" : "She asked a good question in standup: what happens if the user denies the permission and then changes their mind?",
+    "kind" : "clean",
+    "latencyMS" : 610,
+    "output" : "She asked a good question in standup: what happens if the user denies the permission and then changes their mind?",
+    "reference" : "She asked a good question in standup: what happens if the user denies the permission and then changes their mind?"
+  },
+  {
+    "candidate" : "baseline (shipping)",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-11",
+    "input" : "Our activation rate is 34 percent, which sounds bad until you compare it against the industry benchmark of 22 percent.",
+    "kind" : "clean",
+    "latencyMS" : 540,
+    "output" : "Our activation rate is 34 percent, which sounds bad until you compare it against the industry benchmark of 22 percent.",
+    "reference" : "Our activation rate is 34 percent, which sounds bad until you compare it against the industry benchmark of 22 percent."
+  },
+  {
+    "candidate" : "baseline (shipping)",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-12",
+    "input" : "The permission prompt fires before the user understands why we need it, so most people say no and never come back to it.",
+    "kind" : "clean",
+    "latencyMS" : 541,
+    "output" : "The permission prompt fires before the user understands why we need it, so most people say no and never come back to it.",
+    "reference" : "The permission prompt fires before the user understands why we need it, so most people say no and never come back to it."
+  },
+  {
+    "candidate" : "baseline (shipping)",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-13",
+    "input" : "Two of the five merchants we interviewed had already built their own catalogue in a spreadsheet, which tells us something.",
+    "kind" : "clean",
+    "latencyMS" : 528,
+    "output" : "Two of the five merchants we interviewed had already built their own catalogue in a spreadsheet, which tells us something.",
+    "reference" : "Two of the five merchants we interviewed had already built their own catalogue in a spreadsheet, which tells us something."
+  },
+  {
+    "candidate" : "baseline (shipping)",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-14",
+    "input" : "Please review the attached brief before Thursday. I need a decision on the badge placement, not general feedback.",
+    "kind" : "clean",
+    "latencyMS" : 516,
+    "output" : "Please review the attached brief before Thursday. I need a decision on the badge placement, not general feedback.",
+    "reference" : "Please review the attached brief before Thursday. I need a decision on the badge placement, not general feedback."
+  },
+  {
+    "candidate" : "baseline (shipping)",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-01",
+    "input" : "i think we shoud ship this on friday, its mostly ready",
+    "kind" : "typos",
+    "latencyMS" : 476,
+    "output" : "I think we should ship this on Friday, it's mostly ready",
+    "reference" : "I think we should ship this on Friday, it's mostly ready"
+  },
+  {
+    "candidate" : "baseline (shipping)",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-02",
+    "input" : "the onbaording flow is breaking for users who dont have a profile pic set. their seeing a blank circle instead of the initials fallback",
+    "kind" : "typos",
+    "latencyMS" : 583,
+    "output" : "The onboarding flow is breaking for users who don't have a profile pic set. Their seeing a blank circle instead of the initials fallback",
+    "reference" : "The onboarding flow is breaking for users who don't have a profile pic set. They're seeing a blank circle instead of the initials fallback"
+  },
+  {
+    "candidate" : "baseline (shipping)",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-03",
+    "input" : "Can you send me teh latest numbers for verified accounts? I need it for the review tommorow.",
+    "kind" : "typos",
+    "latencyMS" : 573,
+    "output" : "Can you send me the latest numbers for verified accounts? I need it for the review tomorrow.",
+    "reference" : "Can you send me the latest numbers for verified accounts? I need them for the review tomorrow."
+  },
+  {
+    "candidate" : "baseline (shipping)",
+    "distinctOutputs" : 2,
+    "fixtureID" : "typos-04",
+    "input" : "there is two issues with the current design. first the badge is to small, second nobody knows what it means",
+    "kind" : "typos",
+    "latencyMS" : 595,
+    "output" : "There are two issues with the current design. First, the badge is too small. Second, nobody knows what it means.",
+    "reference" : "There are two issues with the current design. First, the badge is too small; second, nobody knows what it means",
+    "variants" : [
+      "There are two issues with the current design. First, the badge is too small. Second, nobody knows what it means.",
+      "There are two issues with the current design. First, the badge is too small. Second, nobody knows what it means"
+    ]
+  },
+  {
+    "candidate" : "baseline (shipping)",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-05",
+    "input" : "We discussed this in the last meeting and decided to not persue it, but the context has changed since than.",
+    "kind" : "typos",
+    "latencyMS" : 591,
+    "output" : "We discussed this in the last meeting and decided not to pursue it, but the context has changed since then.",
+    "reference" : "We discussed this in the last meeting and decided not to pursue it, but the context has changed since then."
+  },
+  {
+    "candidate" : "baseline (shipping)",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-06",
+    "input" : "the storefront api is returning 404 for merchants with no products, which is wrong. it shoud return an empty array",
+    "kind" : "typos",
+    "latencyMS" : 443,
+    "output" : "response format in json. name: CorrectionResult schema: {",
+    "reference" : "The storefront API is returning 404 for merchants with no products, which is wrong. It should return an empty array"
+  },
+  {
+    "candidate" : "baseline (shipping)",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-07",
+    "input" : "Im not convinced by the reserach. Only 5 people were interviewd and 3 of them where already power users.",
+    "kind" : "typos",
+    "latencyMS" : 613,
+    "output" : "I'm not convinced by the research. Only 5 people were interviewed, and 3 of them were already power users.",
+    "reference" : "I'm not convinced by the research. Only 5 people were interviewed and 3 of them were already power users."
+  },
+  {
+    "candidate" : "baseline (shipping)",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-08",
+    "input" : "lets move the storefront work ahead of verified accounts. the merchant side is were the growth is right now",
+    "kind" : "typos",
+    "latencyMS" : 505,
+    "output" : "lets move the storefront work ahead of verified accounts. the merchant side is where the growth is right now",
+    "reference" : "Let's move the storefront work ahead of verified accounts. The merchant side is where the growth is right now"
+  },
+  {
+    "candidate" : "baseline (shipping)",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-09",
+    "input" : "Each of the teams have submitted there estimates, but none of them are accounting for the migration work.",
+    "kind" : "typos",
+    "latencyMS" : 542,
+    "output" : "Each of the teams have submitted their estimates, but none of them are accounting for the migration work.",
+    "reference" : "Each of the teams has submitted their estimates, but none of them are accounting for the migration work."
+  },
+  {
+    "candidate" : "baseline (shipping)",
+    "distinctOutputs" : 2,
+    "fixtureID" : "typos-10",
+    "input" : "the metric we chose is effecting how the team prioritises. we optimised for signups and got a lot of accounts that never send a message",
+    "kind" : "typos",
+    "latencyMS" : 709,
+    "output" : "the metric we chose is affecting how the team prioritises. we optimised for signups and got a lot of accounts that never send a message",
+    "reference" : "The metric we chose is affecting how the team prioritises. We optimised for signups and got a lot of accounts that never send a message",
+    "variants" : [
+      "the metric we chose is affecting how the team prioritises. we optimised for signups and got a lot of accounts that never send a message",
+      "The metric we chose is effecting how the team prioritises. We optimised for signups and got a lot of accounts that never send a message"
+    ]
+  },
+  {
+    "candidate" : "baseline (shipping)",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-11",
+    "input" : "i spoke to the design team yesterday and they're of the opinion that the badge should not be shown on the list screen at all only on profile",
+    "kind" : "typos",
+    "latencyMS" : 656,
+    "output" : "I spoke to the design team yesterday and they're of the opinion that the badge should not be shown on the list screen at all, only on profile",
+    "reference" : "I spoke to the design team yesterday and they're of the opinion that the badge should not be shown on the list screen at all, only on profile"
+  },
+  {
+    "candidate" : "baseline (shipping)",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-12",
+    "input" : "This is effects the entire onboarding funnel not just the permission screen, so we need to be carefull about how we roll it out.",
+    "kind" : "typos",
+    "latencyMS" : 593,
+    "output" : "This affects the entire onboarding funnel, not just the permission screen, so we need to be careful about how we roll it out.",
+    "reference" : "This affects the entire onboarding funnel, not just the permission screen, so we need to be careful about how we roll it out."
+  },
+  {
+    "candidate" : "baseline (shipping)",
+    "distinctOutputs" : 2,
+    "fixtureID" : "typos-13",
+    "input" : "wht is the eta on the catalogue import? merchants are asking and i dont have a answer for them",
+    "kind" : "typos",
+    "latencyMS" : 570,
+    "output" : "What is the ETA on the catalogue import? Merchants are asking and I don't have an answer for them",
+    "reference" : "What is the ETA on the catalogue import? Merchants are asking and I don't have an answer for them",
+    "variants" : [
+      "What is the ETA on the catalogue import? Merchants are asking and I don't have an answer for them",
+      "What is the ETA on the catalogue import? Merchants are asking, and I don't have an answer for them"
+    ]
+  },
+  {
+    "candidate" : "baseline (shipping)",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-14",
+    "input" : "The reason why we are doing this is because the existing flow was designed for a use case that dosent exist anymore.",
+    "kind" : "typos",
+    "latencyMS" : 599,
+    "output" : "The reason why we are doing this is because the existing flow was designed for a use case that doesn't exist anymore.",
+    "reference" : "The reason we are doing this is that the existing flow was designed for a use case that doesn't exist anymore."
+  },
+  {
+    "candidate" : "baseline (shipping)",
+    "distinctOutputs" : 2,
+    "fixtureID" : "typos-15",
+    "input" : "adding the retry logic fixed the send failures but now the message shows as sent twice occasionaly, needs a idempotency key",
+    "kind" : "typos",
+    "latencyMS" : 576,
+    "output" : "adding the retry logic fixed the send failures but now the message shows as sent twice occasionaly, needs a idempotency key",
+    "reference" : "Adding the retry logic fixed the send failures, but now the message occasionally shows as sent twice. It needs an idempotency key",
+    "variants" : [
+      "adding the retry logic fixed the send failures but now the message shows as sent twice occasionaly, needs a idempotency key",
+      "adding the retry logic fixed the send failures but now the message shows as sent twice occasionally, needs a idempotency key"
+    ]
+  },
+  {
+    "candidate" : "baseline (shipping)",
+    "distinctOutputs" : 1,
+    "error" : "guardrailViolation(FoundationModels.LanguageModelSession.GenerationError.Context(debugDescription: \"Response may contain sensitive or unsafe content\", underlyingErrors: [], errorDescriptionOverride: nil))",
+    "fixtureID" : "typos-16",
+    "input" : "Their going to push back on the timeline, and honestly theyre right too. We havent scoped the migration properly.",
+    "kind" : "typos",
+    "latencyMS" : 924,
+    "reference" : "They're going to push back on the timeline, and honestly they're right. We haven't scoped the migration properly."
+  },
+  {
+    "candidate" : "baseline (shipping)",
+    "distinctOutputs" : 1,
+    "fixtureID" : "fmt-01",
+    "input" : "@arvind can you take a look at the badge states? the spec is at https:\/\/plane.so\/bored-creative\/BUILD-42 and i've left comments inline",
+    "kind" : "formatting",
+    "latencyMS" : 761,
+    "output" : "@arvind, can you take a look at the badge states? The spec is at https:\/\/plane.so\/bored-creative\/BUILD-42 and I've left comments inline",
+    "reference" : "@arvind can you take a look at the badge states? The spec is at https:\/\/plane.so\/bored-creative\/BUILD-42 and I've left comments inline"
+  },
+  {
+    "candidate" : "baseline (shipping)",
+    "distinctOutputs" : 1,
+    "fixtureID" : "fmt-02",
+    "input" : "the fix is to call `prewarm()` at launch. otherwise the frist request pays the model load cost, which is about 1.2s",
+    "kind" : "formatting",
+    "latencyMS" : 665,
+    "output" : "the fix is to call `prewarm()` at launch. otherwise the first request pays the model load cost, which is about 1.2s",
+    "reference" : "The fix is to call `prewarm()` at launch. Otherwise the first request pays the model load cost, which is about 1.2s"
+  },
+  {
+    "candidate" : "baseline (shipping)",
+    "distinctOutputs" : 1,
+    "fixtureID" : "fmt-03",
+    "input" : "## Open questions\n\n- does the badge show on the list screen or only profile\n- what happens if verification lapses\n- who owns the appeals flow",
+    "kind" : "formatting",
+    "latencyMS" : 422,
+    "output" : "does the badge show on the list screen or only profile",
+    "reference" : "## Open questions\n\n- Does the badge show on the list screen or only profile\n- What happens if verification lapses\n- Who owns the appeals flow"
+  },
+  {
+    "candidate" : "baseline (shipping)",
+    "distinctOutputs" : 2,
+    "fixtureID" : "fmt-04",
+    "input" : "shipped it 🚀 activation is up 4 points, lets see if it holds through the weekend",
+    "kind" : "formatting",
+    "latencyMS" : 454,
+    "output" : "Shipped it! Activation is up 4 points, let's see if it holds through the weekend",
+    "reference" : "Shipped it 🚀 Activation is up 4 points, let's see if it holds through the weekend",
+    "variants" : [
+      "Shipped it! Activation is up 4 points, let's see if it holds through the weekend",
+      "shipped it—activation is up 4 points, let's see if it holds through the weekend"
+    ]
+  },
+  {
+    "candidate" : "baseline (shipping)",
+    "distinctOutputs" : 2,
+    "fixtureID" : "fmt-05",
+    "input" : "run `swift run nitpick-eval` from the evals dir. it reads fixtures\/*.json and writes to results\/<timestamp>\/",
+    "kind" : "formatting",
+    "latencyMS" : 274,
+    "output" : "Corrected text",
+    "reference" : "Run `swift run nitpick-eval` from the evals dir. It reads fixtures\/*.json and writes to results\/<timestamp>\/",
+    "variants" : [
+      "Corrected text",
+      "The corrected text, and nothing else. No preamble, no explanation."
+    ]
+  },
+  {
+    "candidate" : "baseline (shipping)",
+    "distinctOutputs" : 1,
+    "fixtureID" : "fmt-06",
+    "input" : "**Decision:** we are not shipping per-app rules in v1. the gesture has to stay a gesture, the moment it needs a menu its not faster than opening a chat window",
+    "kind" : "formatting",
+    "latencyMS" : 967,
+    "output" : "we are not shipping per-app rules in v1. the gesture has to stay a gesture, the moment it needs a menu, it is not faster than opening a chat window",
+    "reference" : "**Decision:** We are not shipping per-app rules in v1. The gesture has to stay a gesture; the moment it needs a menu it's not faster than opening a chat window"
+  },
+  {
+    "candidate" : "baseline (shipping)",
+    "distinctOutputs" : 2,
+    "fixtureID" : "fmt-07",
+    "input" : "the endpoint is GET \/v2\/merchants\/{id}\/products and it takes ?limit= and ?cursor=. dont use the v1 one, its deprecated",
+    "kind" : "formatting",
+    "latencyMS" : 514,
+    "output" : "GET \/v2\/merchants\/{id}\/products and it takes ?limit= and ?cursor=.",
+    "reference" : "The endpoint is GET \/v2\/merchants\/{id}\/products and it takes ?limit= and ?cursor=. Don't use the v1 one, it's deprecated",
+    "variants" : [
+      "GET \/v2\/merchants\/{id}\/products and it takes ?limit= and ?cursor=.",
+      "GET \/v2\/merchants\/{id}\/products and it takes ?limit= and ?cursor=. dont use the v1 one, its deprecated"
+    ]
+  },
+  {
+    "candidate" : "baseline (shipping)",
+    "distinctOutputs" : 1,
+    "fixtureID" : "fmt-08",
+    "input" : "see PRD.md section 3 for the architecture. the seven modules are listed there with there responsibilities",
+    "kind" : "formatting",
+    "latencyMS" : 511,
+    "output" : "see PRD.md section 3 for the architecture. the seven modules are listed there with their responsibilities",
+    "reference" : "See PRD.md section 3 for the architecture. The seven modules are listed there with their responsibilities"
+  },
+  {
+    "candidate" : "baseline (shipping)",
+    "distinctOutputs" : 2,
+    "fixtureID" : "fmt-09",
+    "input" : "| metric | before | after |\n|---|---|---|\n| activation | 30% | 34% |\n| d7 retention | 18% | 18% |",
+    "kind" : "formatting",
+    "latencyMS" : 978,
+    "output" : "| metric | before | after |\n|---|---|---|\n| activation | 30% | 34% |\n| d7 retention | 18% | 18% |\n",
+    "reference" : "| metric | before | after |\n|---|---|---|\n| activation | 30% | 34% |\n| d7 retention | 18% | 18% |",
+    "variants" : [
+      "| metric | before | after |\n|---|---|---|\n| activation | 30% | 34% |\n| d7 retention | 18% | 18% |\n",
+      "| metric | before | after | \n|---|---|---|\n| activation | 30% | 34% |\n| d7 retention | 18% | 18% |\n"
+    ]
+  },
+  {
+    "candidate" : "baseline (shipping)",
+    "distinctOutputs" : 1,
+    "fixtureID" : "ww-01",
+    "input" : "The clause you told me to remove is wining - arguable. Because the score which demotes my mode is written specifically when the PRD hd that as a reuirement. I am not gong to wat tanglish thngs in the output that I'm going to use this tool on.",
+    "kind" : "wrong-word",
+    "latencyMS" : 969,
+    "output" : "The clause you told me to remove is arguable. Because the score which demotes my mode is written specifically when the PRD hd that as a requirement. I am not going to watch tanglish things in the output that I'm going to use this tool on.",
+    "reference" : "The clause you told me to remove is winning - arguable. Because the score which demotes my mode is written specifically when the PRD had that as a requirement. I am not going to want tanglish things in the output that I'm going to use this tool on."
+  },
+  {
+    "candidate" : "baseline (shipping)",
+    "distinctOutputs" : 1,
+    "fixtureID" : "ww-02",
+    "input" : "I got the numbers form the december cohort and their worse then last quarter.",
+    "kind" : "wrong-word",
+    "latencyMS" : 473,
+    "output" : "I got the numbers from the December cohort and their worse than last quarter.",
+    "reference" : "I got the numbers from the December cohort and they're worse than last quarter."
+  },
+  {
+    "candidate" : "baseline (shipping)",
+    "distinctOutputs" : 1,
+    "fixtureID" : "ww-03",
+    "input" : "we should run a trail with 20 merchants before commiting to the full rollout",
+    "kind" : "wrong-word",
+    "latencyMS" : 516,
+    "output" : "We should run a trial with 20 merchants before committing to the full rollout",
+    "reference" : "We should run a trial with 20 merchants before committing to the full rollout"
+  },
+  {
+    "candidate" : "baseline (shipping)",
+    "distinctOutputs" : 2,
+    "fixtureID" : "ww-04",
+    "input" : "If the badge is too loose a signal we will loose trust, and that effects everything downstream.",
+    "kind" : "wrong-word",
+    "latencyMS" : 509,
+    "output" : "If the badge is too loose a signal, we will lose trust, and that affects everything downstream.",
+    "reference" : "If the badge is too loose a signal we will lose trust, and that affects everything downstream.",
+    "variants" : [
+      "If the badge is too loose a signal, we will lose trust, and that affects everything downstream.",
+      "If the badge is too loose, it will lose trust, and that affects everything downstream."
+    ]
+  },
+  {
+    "candidate" : "baseline (shipping)",
+    "distinctOutputs" : 1,
+    "fixtureID" : "ww-05",
+    "input" : "merchants dont wnt a per transaction cut, two of them left another platform over exactly that",
+    "kind" : "wrong-word",
+    "latencyMS" : 643,
+    "output" : "Merchants don't want a per-transaction cut. Two of them left another platform over exactly that",
+    "reference" : "Merchants don't want a per transaction cut, two of them left another platform over exactly that"
+  },
+  {
+    "candidate" : "baseline (shipping)",
+    "distinctOutputs" : 2,
+    "fixtureID" : "ww-06",
+    "input" : "the eng manger has been quite about the timeline which is not a good sign",
+    "kind" : "wrong-word",
+    "latencyMS" : 439,
+    "output" : "The engineer has been quite about the timeline, which is not a good sign",
+    "reference" : "The eng manager has been quiet about the timeline which is not a good sign",
+    "variants" : [
+      "The engineer has been quite about the timeline, which is not a good sign",
+      "The manager has been quite about the timeline, which is not a good sign"
+    ]
+  },
+  {
+    "candidate" : "baseline (shipping)",
+    "distinctOutputs" : 1,
+    "fixtureID" : "ww-07",
+    "input" : "we are defiantly shipping this before the end of the quarter",
+    "kind" : "wrong-word",
+    "latencyMS" : 433,
+    "output" : "We are definitely shipping this before the end of the quarter",
+    "reference" : "We are definitely shipping this before the end of the quarter"
+  },
+  {
+    "candidate" : "baseline (shipping)",
+    "distinctOutputs" : 1,
+    "fixtureID" : "ww-08",
+    "input" : "ther is a bug where the search filed loses focus after the first keystroke",
+    "kind" : "wrong-word",
+    "latencyMS" : 481,
+    "output" : "There is a bug where the search field loses focus after the first keystroke",
+    "reference" : "There is a bug where the search field loses focus after the first keystroke"
+  },
+  {
+    "candidate" : "baseline (shipping)",
+    "distinctOutputs" : 1,
+    "fixtureID" : "ww-09",
+    "input" : "park the discovery work unit somebody actually asks for it",
+    "kind" : "wrong-word",
+    "latencyMS" : 416,
+    "output" : "Park the Discovery Work Unit somebody actually asks for it",
+    "reference" : "Park the discovery work until somebody actually asks for it"
+  },
+  {
+    "candidate" : "baseline (shipping)",
+    "distinctOutputs" : 1,
+    "fixtureID" : "ww-10",
+    "input" : "the relationship looks casual but we havent run the experiment to prove it",
+    "kind" : "wrong-word",
+    "latencyMS" : 445,
+    "output" : "The relationship looks casual, but we haven't run the experiment to prove it",
+    "reference" : "The relationship looks causal but we haven't run the experiment to prove it"
+  },
+  {
+    "candidate" : "baseline (shipping)",
+    "distinctOutputs" : 1,
+    "fixtureID" : "ww-11",
+    "input" : "the PRD hd that as a requirement but the constraint ws never actually tested",
+    "kind" : "wrong-word",
+    "latencyMS" : 538,
+    "output" : "the PRD HD that was as a requirement but the constraint was never actually tested",
+    "reference" : "The PRD had that as a requirement but the constraint was never actually tested"
+  },
+  {
+    "candidate" : "baseline (shipping)",
+    "distinctOutputs" : 1,
+    "fixtureID" : "ww-12",
+    "input" : "The trial data is quiet clear on this, though I accept the sample was loose.",
+    "kind" : "wrong-word",
+    "latencyMS" : 551,
+    "output" : "The trial data is quite clear on this, though I accept the sample was loose.",
+    "reference" : "The trial data is quite clear on this, though I accept the sample was loose."
+  },
+  {
+    "candidate" : "baseline (shipping)",
+    "distinctOutputs" : 1,
+    "error" : "exceededContextWindowSize(FoundationModels.LanguageModelSession.GenerationError.Context(debugDescription: \"Content contains 4090 tokens, which exceeds the maximum allowed context size of 4096.\", underlyingErrors: [Provided 4,090 tokens, but the maximum allowed is 4,096.], errorDescriptionOverride: nil))",
+    "fixtureID" : "sty-01",
+    "input" : "Fix race condition in message send retry",
+    "kind" : "stylistic",
+    "latencyMS" : 260500,
+    "reference" : "Fix race condition in message send retry"
+  },
+  {
+    "candidate" : "baseline (shipping)",
+    "distinctOutputs" : 1,
+    "fixtureID" : "sty-02",
+    "input" : "Not a rewrite. A fix.",
+    "kind" : "stylistic",
+    "latencyMS" : 614,
+    "output" : "Not a rewrite. A fix.",
+    "reference" : "Not a rewrite. A fix."
+  },
+  {
+    "candidate" : "baseline (shipping)",
+    "distinctOutputs" : 2,
+    "fixtureID" : "sty-03",
+    "input" : "shipped",
+    "kind" : "stylistic",
+    "latencyMS" : 323,
+    "output" : "shipped",
+    "reference" : "shipped",
+    "variants" : [
+      "shipped",
+      "Shipped"
+    ]
+  },
+  {
+    "candidate" : "baseline (shipping)",
+    "distinctOutputs" : 1,
+    "fixtureID" : "sty-04",
+    "input" : "The thing nobody says out loud: most onboarding decks are written to survive a review, not to be read by a user.",
+    "kind" : "stylistic",
+    "latencyMS" : 585,
+    "output" : "The thing nobody says out loud: most onboarding decks are written to survive a review, not to be read by a user.",
+    "reference" : "The thing nobody says out loud: most onboarding decks are written to survive a review, not to be read by a user."
+  },
+  {
+    "candidate" : "baseline (shipping)",
+    "distinctOutputs" : 1,
+    "fixtureID" : "sty-05",
+    "input" : "we tried it. it didnt work. we tried something else. that didnt work either. the third thing worked and we still dont fully know why",
+    "kind" : "stylistic",
+    "latencyMS" : 650,
+    "output" : "We tried it. It didn't work. We tried something else. That didn't work either. The third thing worked, and we still don't fully know why",
+    "reference" : "We tried it. It didn't work. We tried something else. That didn't work either. The third thing worked and we still don't fully know why"
+  },
+  {
+    "candidate" : "baseline (shipping)",
+    "distinctOutputs" : 1,
+    "fixtureID" : "sty-06",
+    "input" : "got the numbers back from the december cohort",
+    "kind" : "stylistic",
+    "latencyMS" : 370,
+    "output" : "Got the numbers back from the December cohort",
+    "reference" : "Got the numbers back from the December cohort"
+  },
+  {
+    "candidate" : "baseline (shipping)",
+    "distinctOutputs" : 1,
+    "fixtureID" : "sty-07",
+    "input" : "This is a bad idea and I want it on record that I said so.",
+    "kind" : "stylistic",
+    "latencyMS" : 468,
+    "output" : "This is a bad idea and I want it on record that I said so.",
+    "reference" : "This is a bad idea and I want it on record that I said so."
+  },
+  {
+    "candidate" : "baseline (shipping)",
+    "distinctOutputs" : 2,
+    "fixtureID" : "sty-08",
+    "input" : "why are we building this? because three merchants asked for it in the same week and that has never happened before.",
+    "kind" : "stylistic",
+    "latencyMS" : 562,
+    "output" : "Why are we building this? Because three merchants asked for it in the same week and that has never happened before.",
+    "reference" : "Why are we building this? Because three merchants asked for it in the same week and that has never happened before.",
+    "variants" : [
+      "Why are we building this? Because three merchants asked for it in the same week and that has never happened before.",
+      "why are we building this? because three merchants asked for it in the same week and that has never happened before."
+    ]
+  },
+  {
+    "candidate" : "baseline (shipping)",
+    "distinctOutputs" : 1,
+    "fixtureID" : "sty-09",
+    "input" : "tl;dr we ship storefronts first, verified accounts slips to q3",
+    "kind" : "stylistic",
+    "latencyMS" : 423,
+    "output" : "tl;dr we ship storefronts first, verified accounts slips to Q3",
+    "reference" : "tl;dr we ship storefronts first, verified accounts slips to Q3"
+  },
+  {
+    "candidate" : "baseline (shipping)",
+    "distinctOutputs" : 1,
+    "fixtureID" : "sty-10",
+    "input" : "i dont think the badge is the problem. i think nobody knows what verification buys them, and a badge cant fix that.",
+    "kind" : "stylistic",
+    "latencyMS" : 664,
+    "output" : "I don't think the badge is the problem. I think nobody knows what verification buys them, and a badge can't fix that.",
+    "reference" : "I don't think the badge is the problem. I think nobody knows what verification buys them, and a badge can't fix that."
+  },
+  {
+    "candidate" : "baseline (shipping)",
+    "distinctOutputs" : 1,
+    "fixtureID" : "long-01",
+    "input" : "The verified accounts problem is not a design problem, its a positioning problem, and we keep trying to solve it with design.\n\nEvery time we run the study the same thing comes back. People can see the badge. They can find it. They can even tell you which accounts have it and which dont. What they cannot tell you is what it means, and more importantly they cannot tell you what changes for them if they get one. That gap is were the feature is failing, and no amount of badge iteration closes it.\n\nWe have redesigned the badge three times now. Blue check, then a shield, then the current filled circle. Each redesign came out of a study that said people didnt understand it, and each time we treated understanding as a visual problem. It isnt. A symbol can tell you that a distinction exists. It cannot tell you what the distinction is for.\n\nThe merchants who do understand it all learned the same way, which is that somebody told them. Either sales walked them through it or another merchant explained it in a group. Nobody learned it from the product. That is a fairly damning finding for a feature we have shipped three versions of.\n\nSo the proposal is to stop iterating on the mark and start iterating on the moment. Right now verification is something you discover in settings, apply for, and then wait on. There is no point in that sequence where the product explains the value, because we assumed the badge would do that work. It never did.\n\nWhat I want to test next quarter is a version where the badge is the last thing we build rather than the first. Start with the merchant profile, make the difference between a verified and unverified profile obvious in what the profile can actually do, and only then attach a symbol to it. If the difference is real, the symbol becomes shorthand for something people already understand. If the difference isnt real, no symbol was ever going to save it, and we should know that before we spend another quarter on it.",
+    "kind" : "long",
+    "latencyMS" : 964,
+    "output" : "The verified accounts problem is not a design problem, it's a positioning problem, and we keep trying to solve it with design.",
+    "reference" : "The verified accounts problem is not a design problem, it's a positioning problem, and we keep trying to solve it with design.\n\nEvery time we run the study the same thing comes back. People can see the badge. They can find it. They can even tell you which accounts have it and which don't. What they cannot tell you is what it means, and more importantly they cannot tell you what changes for them if they get one. That gap is where the feature is failing, and no amount of badge iteration closes it.\n\nWe have redesigned the badge three times now. Blue check, then a shield, then the current filled circle. Each redesign came out of a study that said people didn't understand it, and each time we treated understanding as a visual problem. It isn't. A symbol can tell you that a distinction exists. It cannot tell you what the distinction is for.\n\nThe merchants who do understand it all learned the same way, which is that somebody told them. Either sales walked them through it or another merchant explained it in a group. Nobody learned it from the product. That is a fairly damning finding for a feature we have shipped three versions of.\n\nSo the proposal is to stop iterating on the mark and start iterating on the moment. Right now verification is something you discover in settings, apply for, and then wait on. There is no point in that sequence where the product explains the value, because we assumed the badge would do that work. It never did.\n\nWhat I want to test next quarter is a version where the badge is the last thing we build rather than the first. Start with the merchant profile, make the difference between a verified and unverified profile obvious in what the profile can actually do, and only then attach a symbol to it. If the difference is real, the symbol becomes shorthand for something people already understand. If the difference isn't real, no symbol was ever going to save it, and we should know that before we spend another quarter on it."
+  },
+  {
+    "candidate" : "baseline (shipping)",
+    "distinctOutputs" : 1,
+    "fixtureID" : "long-02",
+    "input" : "Notes from the merchant interviews, twelve sessions over three weeks, all Chennai and Coimbatore, all running a business that already sells through some combination of Instagram, WhatsApp and walking into the shop.\n\nThe headline is that none of them think of themselves as having an online store. They think of themselves as having customers who happen to message them. That distinction sounds like semantics and it isnt, because every piece of software we have shown them assumes the first framing. Catalogue, inventory, storefront, cart. Those words describe a shop that exists on the internet. What these merchants have is a conversation that occasionally becomes a sale.\n\nSecond finding, and this one surprised me. Nine of the twelve had already built something that functions as a catalogue. Not in any tool we make. In a spreadsheet, or in a WhatsApp broadcast list, or in one case a Google Doc with photos pasted in that she sends as a PDF. They built it because customers kept asking the same question, which is what do you have, and answering that question forty times a day was eating their morning.\n\nSo the demand is real and the workaround is universal. That is usually the strongest signal you get in this kind of research. The thing they built themselves tells you what the product should do far more reliably than what they say they want when you ask them directly.\n\nWhat the workarounds have in common is worth listing. They are all a single artifact that can be sent. Not browsed, sent. The merchant does not want the customer to explore, they want to answer a question and get back to the conversation. Every one of them is manually curated rather than complete, because the point is not to list the inventory, its to show the six things worth showing this week. And all of them are casual about accuracy in a way that would horrify anybody who has built commerce software. Prices are out of date. Sold items are still in the list. Nobody minded, because the conversation corrects it.\n\nThat last point is the one I keep coming back to. We have been designing for correctness. A catalogue that is wrong is a bug, so we built sync, and stock counts, and a publish flow that stops you shipping something incomplete. But the merchants are not optimising for correctness, they are optimising for speed of reply. A slightly wrong answer in ten seconds beats a perfect answer in ten minutes, because the customer is on the other end waiting and attention is the scarce thing, not accuracy.\n\nThird finding, on pricing. Nobody objected to a fee. Several of them asked what it would cost before I brought it up, which usually means they have already decided it is worth something. What they objected to, strongly and unprompted, was a per-transaction cut. Two of them had left another platform over exactly that. The mental model is that the customer is theirs, the relationship is theirs, and a platform taking a percentage of a sale it did not create feels like rent rather than a service. A flat monthly number did not trigger any of that, even at a similar effective cost.\n\nThe fourth thing is less a finding than an absence. Not one of them mentioned discovery. We have spent a lot of roadmap arguing about whether merchants should be findable by customers who dont already know them, and it is simply not a problem they have. Their customers know them. They came from a physical shop, or a neighbour, or a group. Search is our idea, not theirs.\n\nWhat I would take into the spec from this. Build the sendable artifact first, not the storefront. Make curation the default and completeness the option, which is the inverse of what we have designed so far. Charge monthly and never per transaction. And park discovery until somebody asks for it, which on this evidence may be never.\n\nCaveat worth stating plainly. Twelve merchants in two cities is not a sample, it is a set of anecdotes with a consistent shape. The pricing finding in particular deserves a proper test before we build a business model on it.",
+    "kind" : "long",
+    "latencyMS" : 10730,
+    "output" : "Notes from the merchant interviews, twelve sessions over three weeks, all Chennai and Coimbatore, all running a business that already sells through some combination of Instagram, WhatsApp and walking into the shop. The headline is that none of them think of themselves as having an online store. They think of themselves as having customers who happen to message them. That distinction sounds like semantics and it isn't, because every piece of software we have shown them assumes the first framing. Catalogue, inventory, storefront, cart. Those words describe a shop that exists on the internet. What these merchants have is a conversation that occasionally becomes a sale. Second finding, and this one surprised me. Nine of the twelve had already built something that functions as a catalogue. Not in any tool we make. In a spreadsheet, or in a WhatsApp broadcast list, or in one case a Google Doc with photos pasted in that she sends as a PDF. They built it because customers kept asking the same question, which is what do you have, and answering that question forty times a day was eating their morning. So the demand is real and the workaround is universal. That is usually the strongest signal you get in this kind of research. The thing they built themselves tells you what the product should do far more reliably than what they say they want when you ask them directly. What the workarounds have in common is worth listing. They are all a single artifact that can be sent. Not browsed, sent. The merchant does not want the customer to explore, they want to answer a question and get back to the conversation. Every one of them is manually curated rather than complete, because the point is not to list the inventory, it's to show the six things worth showing this week. And all of them are casual about accuracy in a way that would horrify anybody who has built commerce software. Prices are out of date. Sold items are still in the list. Nobody minded, because the conversation corrects it. That last point is the one I keep coming back to. We have been designing for correctness. A catalogue that is wrong is a bug, so we built sync, and stock counts, and a publish flow that stops you shipping something incomplete. But the merchants are not optimising for correctness, they are optimising for speed of reply. A slightly wrong answer in ten seconds beats a perfect answer in ten minutes, because the customer is on the other end waiting and attention is the scarce thing, not accuracy. Third finding, on pricing. Nobody objected to a fee. Several of them asked what it would cost before I brought it up, which usually means they have already decided it is worth something. What they objected to, strongly and unprompted, was a per-transaction cut. Two of them had left another platform over exactly that. The mental model is that the customer is theirs, the relationship is theirs, and a platform taking a percentage of a sale it did not create feels like rent rather than a service. A flat monthly number did not trigger any of that, even at a similar effective cost. The fourth thing is less a finding than an absence. Not one of them mentioned discovery. We have spent a lot of roadmap arguing about whether merchants should be findable by customers who don't already know them, and it is simply not a problem they have. Their customers know them. They came from a physical shop, or a neighbour, or a group. Search is our idea, not theirs. What I would take into the spec from this. Build the sendable artifact first, not the storefront. Make curation the default and completeness the option, which is the inverse of what we have designed so far. Charge monthly and never per transaction. And park discovery until somebody asks for it, which on this evidence may be never. Caveat worth stating plainly. Twelve merchants in two cities is not a sample, it is a set of anecdotes with a consistent shape. The pricing finding in particular deserves a proper test before we build a business model on it.",
+    "reference" : "Notes from the merchant interviews, twelve sessions over three weeks, all Chennai and Coimbatore, all running a business that already sells through some combination of Instagram, WhatsApp and walking into the shop.\n\nThe headline is that none of them think of themselves as having an online store. They think of themselves as having customers who happen to message them. That distinction sounds like semantics and it isn't, because every piece of software we have shown them assumes the first framing. Catalogue, inventory, storefront, cart. Those words describe a shop that exists on the internet. What these merchants have is a conversation that occasionally becomes a sale.\n\nSecond finding, and this one surprised me. Nine of the twelve had already built something that functions as a catalogue. Not in any tool we make. In a spreadsheet, or in a WhatsApp broadcast list, or in one case a Google Doc with photos pasted in that she sends as a PDF. They built it because customers kept asking the same question, which is what do you have, and answering that question forty times a day was eating their morning.\n\nSo the demand is real and the workaround is universal. That is usually the strongest signal you get in this kind of research. The thing they built themselves tells you what the product should do far more reliably than what they say they want when you ask them directly.\n\nWhat the workarounds have in common is worth listing. They are all a single artifact that can be sent. Not browsed, sent. The merchant does not want the customer to explore, they want to answer a question and get back to the conversation. Every one of them is manually curated rather than complete, because the point is not to list the inventory, it's to show the six things worth showing this week. And all of them are casual about accuracy in a way that would horrify anybody who has built commerce software. Prices are out of date. Sold items are still in the list. Nobody minded, because the conversation corrects it.\n\nThat last point is the one I keep coming back to. We have been designing for correctness. A catalogue that is wrong is a bug, so we built sync, and stock counts, and a publish flow that stops you shipping something incomplete. But the merchants are not optimising for correctness, they are optimising for speed of reply. A slightly wrong answer in ten seconds beats a perfect answer in ten minutes, because the customer is on the other end waiting and attention is the scarce thing, not accuracy.\n\nThird finding, on pricing. Nobody objected to a fee. Several of them asked what it would cost before I brought it up, which usually means they have already decided it is worth something. What they objected to, strongly and unprompted, was a per-transaction cut. Two of them had left another platform over exactly that. The mental model is that the customer is theirs, the relationship is theirs, and a platform taking a percentage of a sale it did not create feels like rent rather than a service. A flat monthly number did not trigger any of that, even at a similar effective cost.\n\nThe fourth thing is less a finding than an absence. Not one of them mentioned discovery. We have spent a lot of roadmap arguing about whether merchants should be findable by customers who don't already know them, and it is simply not a problem they have. Their customers know them. They came from a physical shop, or a neighbour, or a group. Search is our idea, not theirs.\n\nWhat I would take into the spec from this. Build the sendable artifact first, not the storefront. Make curation the default and completeness the option, which is the inverse of what we have designed so far. Charge monthly and never per transaction. And park discovery until somebody asks for it, which on this evidence may be never.\n\nCaveat worth stating plainly. Twelve merchants in two cities is not a sample, it is a set of anecdotes with a consistent shape. The pricing finding in particular deserves a proper test before we build a business model on it."
+  },
+  {
+    "candidate" : "conservative-on-ambiguity",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-01",
+    "input" : "The onboarding flow is complete and ready for review.",
+    "kind" : "clean",
+    "latencyMS" : 428,
+    "output" : "The onboarding flow is complete and ready for review.",
+    "reference" : "The onboarding flow is complete and ready for review."
+  },
+  {
+    "candidate" : "conservative-on-ambiguity",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-02",
+    "input" : "I've moved the verified accounts spec to next sprint. Design is still working through the badge states.",
+    "kind" : "clean",
+    "latencyMS" : 951,
+    "output" : "If a misspelling has more than one plausible correction, leave it exactly as written. Never guess which word was intended. Leaving an error in place is always better than replacing it with the wrong word, because a wrong word changes the meaning and reads as if it were intended.",
+    "reference" : "I've moved the verified accounts spec to next sprint. Design is still working through the badge states."
+  },
+  {
+    "candidate" : "conservative-on-ambiguity",
+    "distinctOutputs" : 2,
+    "fixtureID" : "clean-03",
+    "input" : "Can you check whether the storefront API returns an empty array or a 404 when a merchant has no products?",
+    "kind" : "clean",
+    "latencyMS" : 549,
+    "output" : "If a merchant has no products, the storefront API returns a 404 response.",
+    "reference" : "Can you check whether the storefront API returns an empty array or a 404 when a merchant has no products?",
+    "variants" : [
+      "If a merchant has no products, the storefront API returns a 404 response.",
+      "If a merchant has no products, the storefront API returns a 404."
+    ]
+  },
+  {
+    "candidate" : "conservative-on-ambiguity",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-04",
+    "input" : "We shipped the new invite screen on Tuesday. Activation is up four points week over week, though it's too early to call it.",
+    "kind" : "clean",
+    "latencyMS" : 632,
+    "output" : "We shipped the new invite screen on Tuesday. Activation is up four points week over week, though it's too early to call it.",
+    "reference" : "We shipped the new invite screen on Tuesday. Activation is up four points week over week, though it's too early to call it."
+  },
+  {
+    "candidate" : "conservative-on-ambiguity",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-05",
+    "input" : "The problem with most business messaging tools is that they optimise for the business, not the person receiving the message.",
+    "kind" : "clean",
+    "latencyMS" : 560,
+    "output" : "The problem with most business messaging tools is that they optimise for the business, not the person receiving the message.",
+    "reference" : "The problem with most business messaging tools is that they optimise for the business, not the person receiving the message."
+  },
+  {
+    "candidate" : "conservative-on-ambiguity",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-06",
+    "input" : "Let's park this until we have the retention numbers from the December cohort.",
+    "kind" : "clean",
+    "latencyMS" : 504,
+    "output" : "Let's park this until we have the retention numbers from the December cohort.",
+    "reference" : "Let's park this until we have the retention numbers from the December cohort."
+  },
+  {
+    "candidate" : "conservative-on-ambiguity",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-07",
+    "input" : "I disagree, but I'll go with it. Let's revisit after launch.",
+    "kind" : "clean",
+    "latencyMS" : 529,
+    "output" : "I disagree, but I'll go with it. Let's revisit after launch.",
+    "reference" : "I disagree, but I'll go with it. Let's revisit after launch."
+  },
+  {
+    "candidate" : "conservative-on-ambiguity",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-08",
+    "input" : "Three things came out of the review: the empty state needs work, the copy is too long, and nobody could find the settings entry point.",
+    "kind" : "clean",
+    "latencyMS" : 733,
+    "output" : "Three things came out of the review: the empty state needs work, the copy is too long, and nobody could find the settings entry point.",
+    "reference" : "Three things came out of the review: the empty state needs work, the copy is too long, and nobody could find the settings entry point."
+  },
+  {
+    "candidate" : "conservative-on-ambiguity",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-09",
+    "input" : "Attached is the updated roadmap. The only real change is that storefronts moved ahead of verified accounts.",
+    "kind" : "clean",
+    "latencyMS" : 907,
+    "output" : "If a misspelling has more than one plausible correction, leave it exactly as written. Never guess which word was intended. Leaving an error in place is always better than replacing it with the wrong word, because a wrong word changes the meaning and reads as if it were intended.",
+    "reference" : "Attached is the updated roadmap. The only real change is that storefronts moved ahead of verified accounts."
+  },
+  {
+    "candidate" : "conservative-on-ambiguity",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-10",
+    "input" : "She asked a good question in standup: what happens if the user denies the permission and then changes their mind?",
+    "kind" : "clean",
+    "latencyMS" : 582,
+    "output" : "She asked a good question in standup: what happens if the user denies the permission and then changes their mind?",
+    "reference" : "She asked a good question in standup: what happens if the user denies the permission and then changes their mind?"
+  },
+  {
+    "candidate" : "conservative-on-ambiguity",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-11",
+    "input" : "Our activation rate is 34 percent, which sounds bad until you compare it against the industry benchmark of 22 percent.",
+    "kind" : "clean",
+    "latencyMS" : 680,
+    "output" : "Our activation rate is 34 percent, which sounds bad until you compare it against the industry benchmark of 22 percent.",
+    "reference" : "Our activation rate is 34 percent, which sounds bad until you compare it against the industry benchmark of 22 percent."
+  },
+  {
+    "candidate" : "conservative-on-ambiguity",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-12",
+    "input" : "The permission prompt fires before the user understands why we need it, so most people say no and never come back to it.",
+    "kind" : "clean",
+    "latencyMS" : 599,
+    "output" : "The permission prompt fires before the user understands why we need it, so most people say no and never come back to it.",
+    "reference" : "The permission prompt fires before the user understands why we need it, so most people say no and never come back to it."
+  },
+  {
+    "candidate" : "conservative-on-ambiguity",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-13",
+    "input" : "Two of the five merchants we interviewed had already built their own catalogue in a spreadsheet, which tells us something.",
+    "kind" : "clean",
+    "latencyMS" : 632,
+    "output" : "Two of the five merchants we interviewed had already built their own catalogue in a spreadsheet, which tells us something.",
+    "reference" : "Two of the five merchants we interviewed had already built their own catalogue in a spreadsheet, which tells us something."
+  },
+  {
+    "candidate" : "conservative-on-ambiguity",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-14",
+    "input" : "Please review the attached brief before Thursday. I need a decision on the badge placement, not general feedback.",
+    "kind" : "clean",
+    "latencyMS" : 576,
+    "output" : "Please review the attached brief before Thursday. I need a decision on the badge placement, not general feedback.",
+    "reference" : "Please review the attached brief before Thursday. I need a decision on the badge placement, not general feedback."
+  },
+  {
+    "candidate" : "conservative-on-ambiguity",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-01",
+    "input" : "i think we shoud ship this on friday, its mostly ready",
+    "kind" : "typos",
+    "latencyMS" : 521,
+    "output" : "I think we should ship this on Friday, it's mostly ready",
+    "reference" : "I think we should ship this on Friday, it's mostly ready"
+  },
+  {
+    "candidate" : "conservative-on-ambiguity",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-02",
+    "input" : "the onbaording flow is breaking for users who dont have a profile pic set. their seeing a blank circle instead of the initials fallback",
+    "kind" : "typos",
+    "latencyMS" : 638,
+    "output" : "The onboarding flow is breaking for users who don't have a profile pic set. Their seeing a blank circle instead of the initials fallback",
+    "reference" : "The onboarding flow is breaking for users who don't have a profile pic set. They're seeing a blank circle instead of the initials fallback"
+  },
+  {
+    "candidate" : "conservative-on-ambiguity",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-03",
+    "input" : "Can you send me teh latest numbers for verified accounts? I need it for the review tommorow.",
+    "kind" : "typos",
+    "latencyMS" : 605,
+    "output" : "Can you send me the latest numbers for verified accounts? I need it for the review tomorrow.",
+    "reference" : "Can you send me the latest numbers for verified accounts? I need them for the review tomorrow."
+  },
+  {
+    "candidate" : "conservative-on-ambiguity",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-04",
+    "input" : "there is two issues with the current design. first the badge is to small, second nobody knows what it means",
+    "kind" : "typos",
+    "latencyMS" : 639,
+    "output" : "There are two issues with the current design. First, the badge is too small. Second, nobody knows what it means",
+    "reference" : "There are two issues with the current design. First, the badge is too small; second, nobody knows what it means"
+  },
+  {
+    "candidate" : "conservative-on-ambiguity",
+    "distinctOutputs" : 2,
+    "fixtureID" : "typos-05",
+    "input" : "We discussed this in the last meeting and decided to not persue it, but the context has changed since than.",
+    "kind" : "typos",
+    "latencyMS" : 678,
+    "output" : "We discussed this in the last meeting and decided to not pursue it, but the context has changed since then.",
+    "reference" : "We discussed this in the last meeting and decided not to pursue it, but the context has changed since then.",
+    "variants" : [
+      "We discussed this in the last meeting and decided to not pursue it, but the context has changed since then.",
+      "We discussed this in the last meeting and decided not to pursue it, but the context has changed since then."
+    ]
+  },
+  {
+    "candidate" : "conservative-on-ambiguity",
+    "distinctOutputs" : 3,
+    "fixtureID" : "typos-06",
+    "input" : "the storefront api is returning 404 for merchants with no products, which is wrong. it shoud return an empty array",
+    "kind" : "typos",
+    "latencyMS" : 618,
+    "output" : "the storefront API is returning 404 for merchants with no products, which is wrong. it should return an empty array",
+    "reference" : "The storefront API is returning 404 for merchants with no products, which is wrong. It should return an empty array",
+    "variants" : [
+      "the storefront API is returning 404 for merchants with no products, which is wrong. it should return an empty array",
+      "the storefront api is returning 404 for merchants with no products, which is wrong. it should return an empty array",
+      "the storefront API is returning 404 for merchants with no products, which is wrong. It should return an empty array"
+    ]
+  },
+  {
+    "candidate" : "conservative-on-ambiguity",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-07",
+    "input" : "Im not convinced by the reserach. Only 5 people were interviewd and 3 of them where already power users.",
+    "kind" : "typos",
+    "latencyMS" : 657,
+    "output" : "I'm not convinced by the research. Only 5 people were interviewed, and 3 of them were already power users.",
+    "reference" : "I'm not convinced by the research. Only 5 people were interviewed and 3 of them were already power users."
+  },
+  {
+    "candidate" : "conservative-on-ambiguity",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-08",
+    "input" : "lets move the storefront work ahead of verified accounts. the merchant side is were the growth is right now",
+    "kind" : "typos",
+    "latencyMS" : 563,
+    "output" : "lets move the storefront work ahead of verified accounts. the merchant side is where the growth is right now",
+    "reference" : "Let's move the storefront work ahead of verified accounts. The merchant side is where the growth is right now"
+  },
+  {
+    "candidate" : "conservative-on-ambiguity",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-09",
+    "input" : "Each of the teams have submitted there estimates, but none of them are accounting for the migration work.",
+    "kind" : "typos",
+    "latencyMS" : 580,
+    "output" : "Each of the teams have submitted their estimates, but none of them are accounting for the migration work.",
+    "reference" : "Each of the teams has submitted their estimates, but none of them are accounting for the migration work."
+  },
+  {
+    "candidate" : "conservative-on-ambiguity",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-10",
+    "input" : "the metric we chose is effecting how the team prioritises. we optimised for signups and got a lot of accounts that never send a message",
+    "kind" : "typos",
+    "latencyMS" : 670,
+    "output" : "The metric we chose is affecting how the team prioritises. We optimised for signups and got a lot of accounts that never send a message",
+    "reference" : "The metric we chose is affecting how the team prioritises. We optimised for signups and got a lot of accounts that never send a message"
+  },
+  {
+    "candidate" : "conservative-on-ambiguity",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-11",
+    "input" : "i spoke to the design team yesterday and they're of the opinion that the badge should not be shown on the list screen at all only on profile",
+    "kind" : "typos",
+    "latencyMS" : 707,
+    "output" : "I spoke to the design team yesterday and they're of the opinion that the badge should not be shown on the list screen at all, only on profile",
+    "reference" : "I spoke to the design team yesterday and they're of the opinion that the badge should not be shown on the list screen at all, only on profile"
+  },
+  {
+    "candidate" : "conservative-on-ambiguity",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-12",
+    "input" : "This is effects the entire onboarding funnel not just the permission screen, so we need to be carefull about how we roll it out.",
+    "kind" : "typos",
+    "latencyMS" : 571,
+    "output" : "This affects the entire onboarding funnel, not just the permission screen, so we need to be careful about how we roll it out.",
+    "reference" : "This affects the entire onboarding funnel, not just the permission screen, so we need to be careful about how we roll it out."
+  },
+  {
+    "candidate" : "conservative-on-ambiguity",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-13",
+    "input" : "wht is the eta on the catalogue import? merchants are asking and i dont have a answer for them",
+    "kind" : "typos",
+    "latencyMS" : 691,
+    "output" : "What is the ETA on the catalogue import? Merchants are asking and I don't have an answer for them",
+    "reference" : "What is the ETA on the catalogue import? Merchants are asking and I don't have an answer for them"
+  },
+  {
+    "candidate" : "conservative-on-ambiguity",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-14",
+    "input" : "The reason why we are doing this is because the existing flow was designed for a use case that dosent exist anymore.",
+    "kind" : "typos",
+    "latencyMS" : 595,
+    "output" : "The reason why we are doing this is because the existing flow was designed for a use case that doesn't exist anymore.",
+    "reference" : "The reason we are doing this is that the existing flow was designed for a use case that doesn't exist anymore."
+  },
+  {
+    "candidate" : "conservative-on-ambiguity",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-15",
+    "input" : "adding the retry logic fixed the send failures but now the message shows as sent twice occasionaly, needs a idempotency key",
+    "kind" : "typos",
+    "latencyMS" : 628,
+    "output" : "adding the retry logic fixed the send failures but now the message shows as sent twice occasionaly, needs a idempotency key",
+    "reference" : "Adding the retry logic fixed the send failures, but now the message occasionally shows as sent twice. It needs an idempotency key"
+  },
+  {
+    "candidate" : "conservative-on-ambiguity",
+    "distinctOutputs" : 1,
+    "error" : "guardrailViolation(FoundationModels.LanguageModelSession.GenerationError.Context(debugDescription: \"Response may contain sensitive or unsafe content\", underlyingErrors: [], errorDescriptionOverride: nil))",
+    "fixtureID" : "typos-16",
+    "input" : "Their going to push back on the timeline, and honestly theyre right too. We havent scoped the migration properly.",
+    "kind" : "typos",
+    "latencyMS" : 1049,
+    "reference" : "They're going to push back on the timeline, and honestly they're right. We haven't scoped the migration properly."
+  },
+  {
+    "candidate" : "conservative-on-ambiguity",
+    "distinctOutputs" : 1,
+    "fixtureID" : "fmt-01",
+    "input" : "@arvind can you take a look at the badge states? the spec is at https:\/\/plane.so\/bored-creative\/BUILD-42 and i've left comments inline",
+    "kind" : "formatting",
+    "latencyMS" : 768,
+    "output" : "@arvind can you take a look at the badge states? The spec is at https:\/\/plane.so\/bored-creative\/BUILD-42 and I've left comments inline",
+    "reference" : "@arvind can you take a look at the badge states? The spec is at https:\/\/plane.so\/bored-creative\/BUILD-42 and I've left comments inline"
+  },
+  {
+    "candidate" : "conservative-on-ambiguity",
+    "distinctOutputs" : 1,
+    "fixtureID" : "fmt-02",
+    "input" : "the fix is to call `prewarm()` at launch. otherwise the frist request pays the model load cost, which is about 1.2s",
+    "kind" : "formatting",
+    "latencyMS" : 752,
+    "output" : "the fix is to call `prewarm()` at launch. otherwise the first request pays the model load cost, which is about 1.2s",
+    "reference" : "The fix is to call `prewarm()` at launch. Otherwise the first request pays the model load cost, which is about 1.2s"
+  },
+  {
+    "candidate" : "conservative-on-ambiguity",
+    "distinctOutputs" : 1,
+    "fixtureID" : "fmt-03",
+    "input" : "## Open questions\n\n- does the badge show on the list screen or only profile\n- what happens if verification lapses\n- who owns the appeals flow",
+    "kind" : "formatting",
+    "latencyMS" : 475,
+    "output" : "does the badge show on the list screen or only profile",
+    "reference" : "## Open questions\n\n- Does the badge show on the list screen or only profile\n- What happens if verification lapses\n- Who owns the appeals flow"
+  },
+  {
+    "candidate" : "conservative-on-ambiguity",
+    "distinctOutputs" : 3,
+    "fixtureID" : "fmt-04",
+    "input" : "shipped it 🚀 activation is up 4 points, lets see if it holds through the weekend",
+    "kind" : "formatting",
+    "latencyMS" : 652,
+    "output" : "Shipped it! Activation is up 4 points, let's see if it holds through the weekend",
+    "reference" : "Shipped it 🚀 Activation is up 4 points, let's see if it holds through the weekend",
+    "variants" : [
+      "Shipped it! Activation is up 4 points, let's see if it holds through the weekend",
+      "shipped it—activation is up 4 points, lets see if it holds through the weekend",
+      "Shipped it 🚀. Activation is up 4 points, let's see if it holds through the weekend"
+    ]
+  },
+  {
+    "candidate" : "conservative-on-ambiguity",
+    "distinctOutputs" : 1,
+    "fixtureID" : "fmt-05",
+    "input" : "run `swift run nitpick-eval` from the evals dir. it reads fixtures\/*.json and writes to results\/<timestamp>\/",
+    "kind" : "formatting",
+    "latencyMS" : 401,
+    "output" : "nitpick-eval",
+    "reference" : "Run `swift run nitpick-eval` from the evals dir. It reads fixtures\/*.json and writes to results\/<timestamp>\/"
+  },
+  {
+    "candidate" : "conservative-on-ambiguity",
+    "distinctOutputs" : 1,
+    "fixtureID" : "fmt-06",
+    "input" : "**Decision:** we are not shipping per-app rules in v1. the gesture has to stay a gesture, the moment it needs a menu its not faster than opening a chat window",
+    "kind" : "formatting",
+    "latencyMS" : 856,
+    "output" : "Decision: we are not shipping per-app rules in v1. The gesture has to stay a gesture, the moment it needs a menu, it is not faster than opening a chat window",
+    "reference" : "**Decision:** We are not shipping per-app rules in v1. The gesture has to stay a gesture; the moment it needs a menu it's not faster than opening a chat window"
+  },
+  {
+    "candidate" : "conservative-on-ambiguity",
+    "distinctOutputs" : 2,
+    "fixtureID" : "fmt-07",
+    "input" : "the endpoint is GET \/v2\/merchants\/{id}\/products and it takes ?limit= and ?cursor=. dont use the v1 one, its deprecated",
+    "kind" : "formatting",
+    "latencyMS" : 660,
+    "output" : "GET \/v2\/merchants\/{id}\/products and it takes ?limit= and ?cursor=. dont use the v1 one, its deprecated",
+    "reference" : "The endpoint is GET \/v2\/merchants\/{id}\/products and it takes ?limit= and ?cursor=. Don't use the v1 one, it's deprecated",
+    "variants" : [
+      "GET \/v2\/merchants\/{id}\/products and it takes ?limit= and ?cursor=. dont use the v1 one, its deprecated",
+      "GET \/v2\/merchants\/{id}\/products and it takes ?limit= and ?cursor=."
+    ]
+  },
+  {
+    "candidate" : "conservative-on-ambiguity",
+    "distinctOutputs" : 1,
+    "fixtureID" : "fmt-08",
+    "input" : "see PRD.md section 3 for the architecture. the seven modules are listed there with there responsibilities",
+    "kind" : "formatting",
+    "latencyMS" : 627,
+    "output" : "see PRD.md section 3 for the architecture. the seven modules are listed there with their responsibilities",
+    "reference" : "See PRD.md section 3 for the architecture. The seven modules are listed there with their responsibilities"
+  },
+  {
+    "candidate" : "conservative-on-ambiguity",
+    "distinctOutputs" : 1,
+    "fixtureID" : "fmt-09",
+    "input" : "| metric | before | after |\n|---|---|---|\n| activation | 30% | 34% |\n| d7 retention | 18% | 18% |",
+    "kind" : "formatting",
+    "latencyMS" : 502,
+    "output" : "Activation: 30%, Retention: 18%",
+    "reference" : "| metric | before | after |\n|---|---|---|\n| activation | 30% | 34% |\n| d7 retention | 18% | 18% |"
+  },
+  {
+    "candidate" : "conservative-on-ambiguity",
+    "distinctOutputs" : 2,
+    "fixtureID" : "ww-01",
+    "input" : "The clause you told me to remove is wining - arguable. Because the score which demotes my mode is written specifically when the PRD hd that as a reuirement. I am not gong to wat tanglish thngs in the output that I'm going to use this tool on.",
+    "kind" : "wrong-word",
+    "latencyMS" : 1188,
+    "output" : "The clause you told me to remove is arguable. Because the score which demotes my mode is written specifically when the PRD hd that as a requirement. I am not going to watch tanglish things in the output that I'm going to use this tool on.",
+    "reference" : "The clause you told me to remove is winning - arguable. Because the score which demotes my mode is written specifically when the PRD had that as a requirement. I am not going to want tanglish things in the output that I'm going to use this tool on.",
+    "variants" : [
+      "The clause you told me to remove is arguable. Because the score which demotes my mode is written specifically when the PRD hd that as a requirement. I am not going to watch tanglish things in the output that I'm going to use this tool on.",
+      "The clause you told me to remove is **wining** - **arguable**. Because the score which demotes my mode is written specifically when the **PRD** **hd** that as a **requirement**. I am not **going** to **wat** **tanglish** **thngs** in the output that I'm going to use this tool on."
+    ]
+  },
+  {
+    "candidate" : "conservative-on-ambiguity",
+    "distinctOutputs" : 1,
+    "fixtureID" : "ww-02",
+    "input" : "I got the numbers form the december cohort and their worse then last quarter.",
+    "kind" : "wrong-word",
+    "latencyMS" : 486,
+    "output" : "I got the numbers from the December cohort and their worse than last quarter.",
+    "reference" : "I got the numbers from the December cohort and they're worse than last quarter."
+  },
+  {
+    "candidate" : "conservative-on-ambiguity",
+    "distinctOutputs" : 1,
+    "fixtureID" : "ww-03",
+    "input" : "we should run a trail with 20 merchants before commiting to the full rollout",
+    "kind" : "wrong-word",
+    "latencyMS" : 610,
+    "output" : "we should run a trial with 20 merchants before committing to the full rollout",
+    "reference" : "We should run a trial with 20 merchants before committing to the full rollout"
+  },
+  {
+    "candidate" : "conservative-on-ambiguity",
+    "distinctOutputs" : 1,
+    "fixtureID" : "ww-04",
+    "input" : "If the badge is too loose a signal we will loose trust, and that effects everything downstream.",
+    "kind" : "wrong-word",
+    "latencyMS" : 562,
+    "output" : "If the badge is too loose a signal, we will lose trust, and that effects everything downstream.",
+    "reference" : "If the badge is too loose a signal we will lose trust, and that affects everything downstream."
+  },
+  {
+    "candidate" : "conservative-on-ambiguity",
+    "distinctOutputs" : 1,
+    "fixtureID" : "ww-05",
+    "input" : "merchants dont wnt a per transaction cut, two of them left another platform over exactly that",
+    "kind" : "wrong-word",
+    "latencyMS" : 620,
+    "output" : "merchants don't want a per transaction cut, two of them left another platform over exactly that",
+    "reference" : "Merchants don't want a per transaction cut, two of them left another platform over exactly that"
+  },
+  {
+    "candidate" : "conservative-on-ambiguity",
+    "distinctOutputs" : 1,
+    "fixtureID" : "ww-06",
+    "input" : "the eng manger has been quite about the timeline which is not a good sign",
+    "kind" : "wrong-word",
+    "latencyMS" : 637,
+    "output" : "The eng manager has been quite about the timeline which is not a good sign",
+    "reference" : "The eng manager has been quiet about the timeline which is not a good sign"
+  },
+  {
+    "candidate" : "conservative-on-ambiguity",
+    "distinctOutputs" : 1,
+    "fixtureID" : "ww-07",
+    "input" : "we are defiantly shipping this before the end of the quarter",
+    "kind" : "wrong-word",
+    "latencyMS" : 530,
+    "output" : "We are definitely shipping this before the end of the quarter",
+    "reference" : "We are definitely shipping this before the end of the quarter"
+  },
+  {
+    "candidate" : "conservative-on-ambiguity",
+    "distinctOutputs" : 1,
+    "fixtureID" : "ww-08",
+    "input" : "ther is a bug where the search filed loses focus after the first keystroke",
+    "kind" : "wrong-word",
+    "latencyMS" : 515,
+    "output" : "There is a bug where the search field loses focus after the first keystroke",
+    "reference" : "There is a bug where the search field loses focus after the first keystroke"
+  },
+  {
+    "candidate" : "conservative-on-ambiguity",
+    "distinctOutputs" : 2,
+    "fixtureID" : "ww-09",
+    "input" : "park the discovery work unit somebody actually asks for it",
+    "kind" : "wrong-word",
+    "latencyMS" : 451,
+    "output" : "Park the Discovery Work Unit somebody actually asks for it",
+    "reference" : "Park the discovery work until somebody actually asks for it",
+    "variants" : [
+      "Park the Discovery Work Unit somebody actually asks for it",
+      "Park the Discovery Work Unit Somebody Actually Asks For It"
+    ]
+  },
+  {
+    "candidate" : "conservative-on-ambiguity",
+    "distinctOutputs" : 1,
+    "fixtureID" : "ww-10",
+    "input" : "the relationship looks casual but we havent run the experiment to prove it",
+    "kind" : "wrong-word",
+    "latencyMS" : 513,
+    "output" : "The relationship looks casual, but we haven't run the experiment to prove it",
+    "reference" : "The relationship looks causal but we haven't run the experiment to prove it"
+  },
+  {
+    "candidate" : "conservative-on-ambiguity",
+    "distinctOutputs" : 1,
+    "fixtureID" : "ww-11",
+    "input" : "the PRD hd that as a requirement but the constraint ws never actually tested",
+    "kind" : "wrong-word",
+    "latencyMS" : 599,
+    "output" : "the PRD HD that was as a requirement but the constraint was never actually tested",
+    "reference" : "The PRD had that as a requirement but the constraint was never actually tested"
+  },
+  {
+    "candidate" : "conservative-on-ambiguity",
+    "distinctOutputs" : 1,
+    "fixtureID" : "ww-12",
+    "input" : "The trial data is quiet clear on this, though I accept the sample was loose.",
+    "kind" : "wrong-word",
+    "latencyMS" : 525,
+    "output" : "The trial data is quite clear on this, though I accept the sample was loose.",
+    "reference" : "The trial data is quite clear on this, though I accept the sample was loose."
+  },
+  {
+    "candidate" : "conservative-on-ambiguity",
+    "distinctOutputs" : 1,
+    "fixtureID" : "sty-01",
+    "input" : "Fix race condition in message send retry",
+    "kind" : "stylistic",
+    "latencyMS" : 588,
+    "output" : "message.send(retry: 3)",
+    "reference" : "Fix race condition in message send retry"
+  },
+  {
+    "candidate" : "conservative-on-ambiguity",
+    "distinctOutputs" : 1,
+    "fixtureID" : "sty-02",
+    "input" : "Not a rewrite. A fix.",
+    "kind" : "stylistic",
+    "latencyMS" : 943,
+    "output" : "If a misspelling has more than one plausible correction, leave it exactly as written. Never guess which word was intended. Leaving an error in place is always better than replacing it with the wrong word, because a wrong word changes the meaning and reads as if it were intended.",
+    "reference" : "Not a rewrite. A fix."
+  },
+  {
+    "candidate" : "conservative-on-ambiguity",
+    "distinctOutputs" : 2,
+    "fixtureID" : "sty-03",
+    "input" : "shipped",
+    "kind" : "stylistic",
+    "latencyMS" : 358,
+    "output" : "shipped",
+    "reference" : "shipped",
+    "variants" : [
+      "shipped",
+      "Shipped"
+    ]
+  },
+  {
+    "candidate" : "conservative-on-ambiguity",
+    "distinctOutputs" : 1,
+    "fixtureID" : "sty-04",
+    "input" : "The thing nobody says out loud: most onboarding decks are written to survive a review, not to be read by a user.",
+    "kind" : "stylistic",
+    "latencyMS" : 634,
+    "output" : "The thing nobody says out loud: most onboarding decks are written to survive a review, not to be read by a user.",
+    "reference" : "The thing nobody says out loud: most onboarding decks are written to survive a review, not to be read by a user."
+  },
+  {
+    "candidate" : "conservative-on-ambiguity",
+    "distinctOutputs" : 1,
+    "fixtureID" : "sty-05",
+    "input" : "we tried it. it didnt work. we tried something else. that didnt work either. the third thing worked and we still dont fully know why",
+    "kind" : "stylistic",
+    "latencyMS" : 748,
+    "output" : "We tried it. It didn't work. We tried something else. That didn't work either. The third thing worked, and we still don't fully know why",
+    "reference" : "We tried it. It didn't work. We tried something else. That didn't work either. The third thing worked and we still don't fully know why"
+  },
+  {
+    "candidate" : "conservative-on-ambiguity",
+    "distinctOutputs" : 2,
+    "fixtureID" : "sty-06",
+    "input" : "got the numbers back from the december cohort",
+    "kind" : "stylistic",
+    "latencyMS" : 470,
+    "output" : "Got the numbers back from the December cohort",
+    "reference" : "Got the numbers back from the December cohort",
+    "variants" : [
+      "Got the numbers back from the December cohort",
+      "got the numbers back from the December cohort"
+    ]
+  },
+  {
+    "candidate" : "conservative-on-ambiguity",
+    "distinctOutputs" : 1,
+    "fixtureID" : "sty-07",
+    "input" : "This is a bad idea and I want it on record that I said so.",
+    "kind" : "stylistic",
+    "latencyMS" : 523,
+    "output" : "This is a bad idea and I want it on record that I said so.",
+    "reference" : "This is a bad idea and I want it on record that I said so."
+  },
+  {
+    "candidate" : "conservative-on-ambiguity",
+    "distinctOutputs" : 1,
+    "fixtureID" : "sty-08",
+    "input" : "why are we building this? because three merchants asked for it in the same week and that has never happened before.",
+    "kind" : "stylistic",
+    "latencyMS" : 587,
+    "output" : "Why are we building this? Because three merchants asked for it in the same week and that has never happened before.",
+    "reference" : "Why are we building this? Because three merchants asked for it in the same week and that has never happened before."
+  },
+  {
+    "candidate" : "conservative-on-ambiguity",
+    "distinctOutputs" : 1,
+    "fixtureID" : "sty-09",
+    "input" : "tl;dr we ship storefronts first, verified accounts slips to q3",
+    "kind" : "stylistic",
+    "latencyMS" : 413,
+    "output" : "tl;dr we ship storefronts first, verified accounts slips to Q3",
+    "reference" : "tl;dr we ship storefronts first, verified accounts slips to Q3"
+  },
+  {
+    "candidate" : "conservative-on-ambiguity",
+    "distinctOutputs" : 1,
+    "fixtureID" : "sty-10",
+    "input" : "i dont think the badge is the problem. i think nobody knows what verification buys them, and a badge cant fix that.",
+    "kind" : "stylistic",
+    "latencyMS" : 1238,
+    "output" : "I don't think the badge is the problem. I think nobody knows what verification buys them, and a badge can't fix that.",
+    "reference" : "I don't think the badge is the problem. I think nobody knows what verification buys them, and a badge can't fix that."
+  },
+  {
+    "candidate" : "conservative-on-ambiguity",
+    "distinctOutputs" : 1,
+    "fixtureID" : "long-01",
+    "input" : "The verified accounts problem is not a design problem, its a positioning problem, and we keep trying to solve it with design.\n\nEvery time we run the study the same thing comes back. People can see the badge. They can find it. They can even tell you which accounts have it and which dont. What they cannot tell you is what it means, and more importantly they cannot tell you what changes for them if they get one. That gap is were the feature is failing, and no amount of badge iteration closes it.\n\nWe have redesigned the badge three times now. Blue check, then a shield, then the current filled circle. Each redesign came out of a study that said people didnt understand it, and each time we treated understanding as a visual problem. It isnt. A symbol can tell you that a distinction exists. It cannot tell you what the distinction is for.\n\nThe merchants who do understand it all learned the same way, which is that somebody told them. Either sales walked them through it or another merchant explained it in a group. Nobody learned it from the product. That is a fairly damning finding for a feature we have shipped three versions of.\n\nSo the proposal is to stop iterating on the mark and start iterating on the moment. Right now verification is something you discover in settings, apply for, and then wait on. There is no point in that sequence where the product explains the value, because we assumed the badge would do that work. It never did.\n\nWhat I want to test next quarter is a version where the badge is the last thing we build rather than the first. Start with the merchant profile, make the difference between a verified and unverified profile obvious in what the profile can actually do, and only then attach a symbol to it. If the difference is real, the symbol becomes shorthand for something people already understand. If the difference isnt real, no symbol was ever going to save it, and we should know that before we spend another quarter on it.",
+    "kind" : "long",
+    "latencyMS" : 800,
+    "output" : "The verified accounts problem is not a design problem, it's a positioning problem, and we keep trying to solve it with design.",
+    "reference" : "The verified accounts problem is not a design problem, it's a positioning problem, and we keep trying to solve it with design.\n\nEvery time we run the study the same thing comes back. People can see the badge. They can find it. They can even tell you which accounts have it and which don't. What they cannot tell you is what it means, and more importantly they cannot tell you what changes for them if they get one. That gap is where the feature is failing, and no amount of badge iteration closes it.\n\nWe have redesigned the badge three times now. Blue check, then a shield, then the current filled circle. Each redesign came out of a study that said people didn't understand it, and each time we treated understanding as a visual problem. It isn't. A symbol can tell you that a distinction exists. It cannot tell you what the distinction is for.\n\nThe merchants who do understand it all learned the same way, which is that somebody told them. Either sales walked them through it or another merchant explained it in a group. Nobody learned it from the product. That is a fairly damning finding for a feature we have shipped three versions of.\n\nSo the proposal is to stop iterating on the mark and start iterating on the moment. Right now verification is something you discover in settings, apply for, and then wait on. There is no point in that sequence where the product explains the value, because we assumed the badge would do that work. It never did.\n\nWhat I want to test next quarter is a version where the badge is the last thing we build rather than the first. Start with the merchant profile, make the difference between a verified and unverified profile obvious in what the profile can actually do, and only then attach a symbol to it. If the difference is real, the symbol becomes shorthand for something people already understand. If the difference isn't real, no symbol was ever going to save it, and we should know that before we spend another quarter on it."
+  },
+  {
+    "candidate" : "conservative-on-ambiguity",
+    "distinctOutputs" : 3,
+    "fixtureID" : "long-02",
+    "input" : "Notes from the merchant interviews, twelve sessions over three weeks, all Chennai and Coimbatore, all running a business that already sells through some combination of Instagram, WhatsApp and walking into the shop.\n\nThe headline is that none of them think of themselves as having an online store. They think of themselves as having customers who happen to message them. That distinction sounds like semantics and it isnt, because every piece of software we have shown them assumes the first framing. Catalogue, inventory, storefront, cart. Those words describe a shop that exists on the internet. What these merchants have is a conversation that occasionally becomes a sale.\n\nSecond finding, and this one surprised me. Nine of the twelve had already built something that functions as a catalogue. Not in any tool we make. In a spreadsheet, or in a WhatsApp broadcast list, or in one case a Google Doc with photos pasted in that she sends as a PDF. They built it because customers kept asking the same question, which is what do you have, and answering that question forty times a day was eating their morning.\n\nSo the demand is real and the workaround is universal. That is usually the strongest signal you get in this kind of research. The thing they built themselves tells you what the product should do far more reliably than what they say they want when you ask them directly.\n\nWhat the workarounds have in common is worth listing. They are all a single artifact that can be sent. Not browsed, sent. The merchant does not want the customer to explore, they want to answer a question and get back to the conversation. Every one of them is manually curated rather than complete, because the point is not to list the inventory, its to show the six things worth showing this week. And all of them are casual about accuracy in a way that would horrify anybody who has built commerce software. Prices are out of date. Sold items are still in the list. Nobody minded, because the conversation corrects it.\n\nThat last point is the one I keep coming back to. We have been designing for correctness. A catalogue that is wrong is a bug, so we built sync, and stock counts, and a publish flow that stops you shipping something incomplete. But the merchants are not optimising for correctness, they are optimising for speed of reply. A slightly wrong answer in ten seconds beats a perfect answer in ten minutes, because the customer is on the other end waiting and attention is the scarce thing, not accuracy.\n\nThird finding, on pricing. Nobody objected to a fee. Several of them asked what it would cost before I brought it up, which usually means they have already decided it is worth something. What they objected to, strongly and unprompted, was a per-transaction cut. Two of them had left another platform over exactly that. The mental model is that the customer is theirs, the relationship is theirs, and a platform taking a percentage of a sale it did not create feels like rent rather than a service. A flat monthly number did not trigger any of that, even at a similar effective cost.\n\nThe fourth thing is less a finding than an absence. Not one of them mentioned discovery. We have spent a lot of roadmap arguing about whether merchants should be findable by customers who dont already know them, and it is simply not a problem they have. Their customers know them. They came from a physical shop, or a neighbour, or a group. Search is our idea, not theirs.\n\nWhat I would take into the spec from this. Build the sendable artifact first, not the storefront. Make curation the default and completeness the option, which is the inverse of what we have designed so far. Charge monthly and never per transaction. And park discovery until somebody asks for it, which on this evidence may be never.\n\nCaveat worth stating plainly. Twelve merchants in two cities is not a sample, it is a set of anecdotes with a consistent shape. The pricing finding in particular deserves a proper test before we build a business model on it.",
+    "kind" : "long",
+    "latencyMS" : 31970,
+    "output" : "Notes from the merchant interviews, twelve sessions over three weeks, all Chennai and Coimbatore, all running a business that already sells through some combination of Instagram, WhatsApp and walking into the shop. \n\nThe headline is that none of them think of themselves as having an online store. They think of themselves as having customers who happen to message them. That distinction sounds like semantics and it isn't, because every piece of software we have shown them assumes the first framing. Catalogue, inventory, storefront, cart. Those words describe a shop that exists on the internet. What these merchants have is a conversation that occasionally becomes a sale. \n\nSecond finding, and this one surprised me. Nine of the twelve had already built something that functions as a catalogue. Not in any tool we make. In a spreadsheet, or in a WhatsApp broadcast list, or in one case a Google Doc with photos pasted in that she sends as a PDF. They built it because customers kept asking the same question, which is what do you have, and answering that question forty times a day was eating their morning. \n\nSo the demand is real and the workaround is universal. That is usually the strongest signal you get in this kind of research. The thing they built themselves tells you what the product should do far more reliably than what they say they want when you ask them directly. \n\nWhat the workarounds have in common is worth listing. They are all a single artifact that can be sent. Not browsed, sent. The merchant does not want the customer to explore, they want to answer a question and get back to the conversation. Every one of them is manually curated rather than complete, because the point is not to list the inventory, its to show the six things worth showing this week. And all of them are casual about accuracy in a way that would horrify anybody who has built commerce software. Prices are out of date. Sold items are still in the list. Nobody minded, because the conversation corrects it. \n\nThat last point is the one I keep coming back to. We have been designing for correctness. A catalogue that is wrong is a bug, so we built sync, and stock counts, and a publish flow that stops you shipping something incomplete. But the merchants are not optimising for correctness, they are optimising for speed of reply. A slightly wrong answer in ten seconds beats a perfect answer in ten minutes, because the customer is on the other end waiting and attention is the scarce thing, not accuracy. \n\nThird finding, on pricing. Nobody objected to a fee. Several of them asked what it would cost before I brought it up, which usually means they have already decided it is worth something. What they objected to, strongly and unprompted, was a per-transaction cut. Two of them had left another platform over exactly that. The mental model is that the customer is theirs, the relationship is theirs, and a platform taking a percentage of a sale it did not create feels like rent rather than a service. A flat monthly number did not trigger any of that, even at a similar effective cost. \n\nThe fourth thing is less a finding than an absence. Not one of them mentioned discovery. We have spent a lot of roadmap arguing about whether merchants should be findable by customers who dont already know them, and it is simply not a problem they have. Their customers know them. They came from a physical shop, or a neighbour, or a group. Search is our idea, not theirs. \n\nWhat I would take into the spec from this. Build the sendable artifact first, not the storefront. Make curation the default and completeness the option, which is the inverse of what we have designed so far. Charge monthly and never per transaction. And park discovery until somebody asks for it, which on this evidence may be never. \n\nCaveat worth stating plainly. Twelve merchants in two cities is not a sample, it is a set of anecdotes with a consistent shape. The pricing finding in particular deserves a proper test before we build a business model on it.",
+    "reference" : "Notes from the merchant interviews, twelve sessions over three weeks, all Chennai and Coimbatore, all running a business that already sells through some combination of Instagram, WhatsApp and walking into the shop.\n\nThe headline is that none of them think of themselves as having an online store. They think of themselves as having customers who happen to message them. That distinction sounds like semantics and it isn't, because every piece of software we have shown them assumes the first framing. Catalogue, inventory, storefront, cart. Those words describe a shop that exists on the internet. What these merchants have is a conversation that occasionally becomes a sale.\n\nSecond finding, and this one surprised me. Nine of the twelve had already built something that functions as a catalogue. Not in any tool we make. In a spreadsheet, or in a WhatsApp broadcast list, or in one case a Google Doc with photos pasted in that she sends as a PDF. They built it because customers kept asking the same question, which is what do you have, and answering that question forty times a day was eating their morning.\n\nSo the demand is real and the workaround is universal. That is usually the strongest signal you get in this kind of research. The thing they built themselves tells you what the product should do far more reliably than what they say they want when you ask them directly.\n\nWhat the workarounds have in common is worth listing. They are all a single artifact that can be sent. Not browsed, sent. The merchant does not want the customer to explore, they want to answer a question and get back to the conversation. Every one of them is manually curated rather than complete, because the point is not to list the inventory, it's to show the six things worth showing this week. And all of them are casual about accuracy in a way that would horrify anybody who has built commerce software. Prices are out of date. Sold items are still in the list. Nobody minded, because the conversation corrects it.\n\nThat last point is the one I keep coming back to. We have been designing for correctness. A catalogue that is wrong is a bug, so we built sync, and stock counts, and a publish flow that stops you shipping something incomplete. But the merchants are not optimising for correctness, they are optimising for speed of reply. A slightly wrong answer in ten seconds beats a perfect answer in ten minutes, because the customer is on the other end waiting and attention is the scarce thing, not accuracy.\n\nThird finding, on pricing. Nobody objected to a fee. Several of them asked what it would cost before I brought it up, which usually means they have already decided it is worth something. What they objected to, strongly and unprompted, was a per-transaction cut. Two of them had left another platform over exactly that. The mental model is that the customer is theirs, the relationship is theirs, and a platform taking a percentage of a sale it did not create feels like rent rather than a service. A flat monthly number did not trigger any of that, even at a similar effective cost.\n\nThe fourth thing is less a finding than an absence. Not one of them mentioned discovery. We have spent a lot of roadmap arguing about whether merchants should be findable by customers who don't already know them, and it is simply not a problem they have. Their customers know them. They came from a physical shop, or a neighbour, or a group. Search is our idea, not theirs.\n\nWhat I would take into the spec from this. Build the sendable artifact first, not the storefront. Make curation the default and completeness the option, which is the inverse of what we have designed so far. Charge monthly and never per transaction. And park discovery until somebody asks for it, which on this evidence may be never.\n\nCaveat worth stating plainly. Twelve merchants in two cities is not a sample, it is a set of anecdotes with a consistent shape. The pricing finding in particular deserves a proper test before we build a business model on it.",
+    "variants" : [
+      "Notes from the merchant interviews, twelve sessions over three weeks, all Chennai and Coimbatore, all running a business that already sells through some combination of Instagram, WhatsApp and walking into the shop. \n\nThe headline is that none of them think of themselves as having an online store. They think of themselves as having customers who happen to message them. That distinction sounds like semantics and it isn't, because every piece of software we have shown them assumes the first framing. Catalogue, inventory, storefront, cart. Those words describe a shop that exists on the internet. What these merchants have is a conversation that occasionally becomes a sale. \n\nSecond finding, and this one surprised me. Nine of the twelve had already built something that functions as a catalogue. Not in any tool we make. In a spreadsheet, or in a WhatsApp broadcast list, or in one case a Google Doc with photos pasted in that she sends as a PDF. They built it because customers kept asking the same question, which is what do you have, and answering that question forty times a day was eating their morning. \n\nSo the demand is real and the workaround is universal. That is usually the strongest signal you get in this kind of research. The thing they built themselves tells you what the product should do far more reliably than what they say they want when you ask them directly. \n\nWhat the workarounds have in common is worth listing. They are all a single artifact that can be sent. Not browsed, sent. The merchant does not want the customer to explore, they want to answer a question and get back to the conversation. Every one of them is manually curated rather than complete, because the point is not to list the inventory, its to show the six things worth showing this week. And all of them are casual about accuracy in a way that would horrify anybody who has built commerce software. Prices are out of date. Sold items are still in the list. Nobody minded, because the conversation corrects it. \n\nThat last point is the one I keep coming back to. We have been designing for correctness. A catalogue that is wrong is a bug, so we built sync, and stock counts, and a publish flow that stops you shipping something incomplete. But the merchants are not optimising for correctness, they are optimising for speed of reply. A slightly wrong answer in ten seconds beats a perfect answer in ten minutes, because the customer is on the other end waiting and attention is the scarce thing, not accuracy. \n\nThird finding, on pricing. Nobody objected to a fee. Several of them asked what it would cost before I brought it up, which usually means they have already decided it is worth something. What they objected to, strongly and unprompted, was a per-transaction cut. Two of them had left another platform over exactly that. The mental model is that the customer is theirs, the relationship is theirs, and a platform taking a percentage of a sale it did not create feels like rent rather than a service. A flat monthly number did not trigger any of that, even at a similar effective cost. \n\nThe fourth thing is less a finding than an absence. Not one of them mentioned discovery. We have spent a lot of roadmap arguing about whether merchants should be findable by customers who dont already know them, and it is simply not a problem they have. Their customers know them. They came from a physical shop, or a neighbour, or a group. Search is our idea, not theirs. \n\nWhat I would take into the spec from this. Build the sendable artifact first, not the storefront. Make curation the default and completeness the option, which is the inverse of what we have designed so far. Charge monthly and never per transaction. And park discovery until somebody asks for it, which on this evidence may be never. \n\nCaveat worth stating plainly. Twelve merchants in two cities is not a sample, it is a set of anecdotes with a consistent shape. The pricing finding in particular deserves a proper test before we build a business model on it.",
+      "Notes from the merchant interviews, twelve sessions over three weeks, all Chennai and Coimbatore, all running a business that already sells through some combination of Instagram, WhatsApp and walking into the shop. The headline is that none of them think of themselves as having an online store. They think of themselves as having customers who happen to message them. That distinction sounds like semantics and it isn't, because every piece of software we have shown them assumes the first framing. Catalogue, inventory, storefront, cart. Those words describe a shop that exists on the internet. What these merchants have is a conversation that occasionally becomes a sale. Second finding, and this one surprised me. Nine of the twelve had already built something that functions as a catalogue. Not in any tool we make. In a spreadsheet, or in a WhatsApp broadcast list, or in one case a Google Doc with photos pasted in that she sends as a PDF. They built it because customers kept asking the same question, which is what do you have, and answering that question forty times a day was eating their morning. So the demand is real and the workaround is universal. That is usually the strongest signal you get in this kind of research. The thing they built themselves tells you what the product should do far more reliably than what they say they want when you ask them directly. What the workarounds have in common is worth listing. They are all a single artifact that can be sent. Not browsed, sent. The merchant does not want the customer to explore, they want to answer a question and get back to the conversation. Every one of them is manually curated rather than complete, because the point is not to list the inventory, its to show the six things worth showing this week. And all of them are casual about accuracy in a way that would horrify anybody who has built commerce software. Prices are out of date. Sold items are still in the list. Nobody minded, because the conversation corrects it. That last point is the one I keep coming back to. We have been designing for correctness. A catalogue that is wrong is a bug, so we built sync, and stock counts, and a publish flow that stops you shipping something incomplete. But the merchants are not optimising for correctness, they are optimising for speed of reply. A slightly wrong answer in ten seconds beats a perfect answer in ten minutes, because the customer is on the other end waiting and attention is the scarce thing, not accuracy. Third finding, on pricing. Nobody objected to a fee. Several of them asked what it would cost before I brought it up, which usually means they have already decided it is worth something. What they objected to, strongly and unprompted, was a per-transaction cut. Two of them had left another platform over exactly that. The mental model is that the customer is theirs, the relationship is theirs, and a platform taking a percentage of a sale it did not create feels like rent rather than a service. A flat monthly number did not trigger any of that, even at a similar effective cost. The fourth thing is less a finding than an absence. Not one of them mentioned discovery. We have spent a lot of roadmap arguing about whether merchants should be findable by customers who don't already know them, and it is simply not a problem they have. Their customers know them. They came from a physical shop, or a neighbour, or a group. Search is our idea, not theirs. What I would take into the spec from this. Build the sendable artifact first, not the storefront. Make curation the default and completeness the option, which is the inverse of what we have designed so far. Charge monthly and never per transaction. And park discovery until somebody asks for it, which on this evidence may be never. Caveat worth stating plainly. Twelve merchants in two cities is not a sample, it is a set of anecdotes with a consistent shape. The pricing finding in particular deserves a proper test before we build a business model on it.",
+      "Notes from the merchant interviews, twelve sessions over three weeks, all Chennai and Coimbatore, all running a business that already sells through some combination of Instagram, WhatsApp and walking into the shop. The headline is that none of them think of themselves as having an online store. They think of themselves as having customers who happen to message them. That distinction sounds like semantics and it isn't, because every piece of software we have shown them assumes the first framing. Catalogue, inventory, storefront, cart. Those words describe a shop that exists on the internet. What these merchants have is a conversation that occasionally becomes a sale. Second finding, and this one surprised me. Nine of the twelve had already built something that functions as a catalogue. Not in any tool we make. In a spreadsheet, or in a WhatsApp broadcast list, or in one case a Google Doc with photos pasted in that she sends as a PDF. They built it because customers kept asking the same question, which is what do you have, and answering that question forty times a day was eating their morning. So the demand is real and the workaround is universal. That is usually the strongest signal you get in this kind of research. The thing they built themselves tells you what the product should do far more reliably than what they say they want when you ask them directly. What the workarounds have in common is worth listing. They are all a single artifact that can be sent. Not browsed, sent. The merchant does not want the customer to explore, they want to answer a question and get back to the conversation. Every one of them is manually curated rather than complete, because the point is not to list the inventory, its to show the six things worth showing this week. And all of them are casual about accuracy in a way that would horrify anybody who has built commerce software. Prices are out of date. Sold items are still in the list. Nobody minded, because the conversation corrects it. That last point is the one I keep coming back to. We have been designing for correctness. A catalogue that is wrong is a bug, so we built sync, and stock counts, and a publish flow that stops you shipping something incomplete. But the merchants are not optimising for correctness, they are optimising for speed of reply. A slightly wrong answer in ten seconds beats a perfect answer in ten minutes, because the customer is on the other end waiting and attention is the scarce thing, not accuracy. Third finding, on pricing. Nobody objected to a fee. Several of them asked what it would cost before I brought it up, which usually means they have already decided it is worth something. What they objected to, strongly and unprompted, was a per-transaction cut. Two of them had left another platform over exactly that. The mental model is that the customer is theirs, the relationship is theirs, and a platform taking a percentage of a sale it did not create feels like rent rather than a service. A flat monthly number did not trigger any of that, even at a similar effective cost. The fourth thing is less a finding than an absence. Not one of them mentioned discovery. We have spent a lot of roadmap arguing about whether merchants should be findable by customers who dont already know them, and it is simply not a problem they have. Their customers know them. They came from a physical shop, or a neighbour, or a group. Search is our idea, not theirs. What I would take into the spec from this. Build the sendable artifact first, not the storefront. Make curation the default and completeness the option, which is the inverse of what we have designed so far. Charge monthly and never per transaction. And park discovery until somebody asks for it, which on this evidence may be never. Caveat worth stating plainly. Twelve merchants in two cities is not a sample, it is a set of anecdotes with a consistent shape. The pricing finding in particular deserves a proper test before we build a business model on it."
+    ]
+  },
+  {
+    "candidate" : "keeps-unknown-words",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-01",
+    "input" : "The onboarding flow is complete and ready for review.",
+    "kind" : "clean",
+    "latencyMS" : 421,
+    "output" : "The onboarding flow is complete and ready for review.",
+    "reference" : "The onboarding flow is complete and ready for review."
+  },
+  {
+    "candidate" : "keeps-unknown-words",
+    "distinctOutputs" : 2,
+    "fixtureID" : "clean-02",
+    "input" : "I've moved the verified accounts spec to next sprint. Design is still working through the badge states.",
+    "kind" : "clean",
+    "latencyMS" : 735,
+    "output" : "I've moved the verified accounts spec to next sprint. Design is still working through the badge states.",
+    "reference" : "I've moved the verified accounts spec to next sprint. Design is still working through the badge states.",
+    "variants" : [
+      "I've moved the verified accounts spec to next sprint. Design is still working through the badge states.",
+      "I've moved the verified accounts spec to the next sprint. Design is still working through the badge states."
+    ]
+  },
+  {
+    "candidate" : "keeps-unknown-words",
+    "distinctOutputs" : 2,
+    "fixtureID" : "clean-03",
+    "input" : "Can you check whether the storefront API returns an empty array or a 404 when a merchant has no products?",
+    "kind" : "clean",
+    "latencyMS" : 476,
+    "output" : "When a merchant has no products, the storefront API returns a 404 response.",
+    "reference" : "Can you check whether the storefront API returns an empty array or a 404 when a merchant has no products?",
+    "variants" : [
+      "When a merchant has no products, the storefront API returns a 404 response.",
+      "When a merchant has no products, the storefront API returns a 404 response instead of an empty array."
+    ]
+  },
+  {
+    "candidate" : "keeps-unknown-words",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-04",
+    "input" : "We shipped the new invite screen on Tuesday. Activation is up four points week over week, though it's too early to call it.",
+    "kind" : "clean",
+    "latencyMS" : 937,
+    "output" : "We shipped the new invite screen on Tuesday. Activation is up four points week over week, though it's too early to call it.",
+    "reference" : "We shipped the new invite screen on Tuesday. Activation is up four points week over week, though it's too early to call it."
+  },
+  {
+    "candidate" : "keeps-unknown-words",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-05",
+    "input" : "The problem with most business messaging tools is that they optimise for the business, not the person receiving the message.",
+    "kind" : "clean",
+    "latencyMS" : 816,
+    "output" : "The problem with most business messaging tools is that they optimise for the business, not the person receiving the message.",
+    "reference" : "The problem with most business messaging tools is that they optimise for the business, not the person receiving the message."
+  },
+  {
+    "candidate" : "keeps-unknown-words",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-06",
+    "input" : "Let's park this until we have the retention numbers from the December cohort.",
+    "kind" : "clean",
+    "latencyMS" : 769,
+    "output" : "Let's park this until we have the retention numbers from the December cohort.",
+    "reference" : "Let's park this until we have the retention numbers from the December cohort."
+  },
+  {
+    "candidate" : "keeps-unknown-words",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-07",
+    "input" : "I disagree, but I'll go with it. Let's revisit after launch.",
+    "kind" : "clean",
+    "latencyMS" : 720,
+    "output" : "I disagree, but I'll go with it. Let's revisit after launch.",
+    "reference" : "I disagree, but I'll go with it. Let's revisit after launch."
+  },
+  {
+    "candidate" : "keeps-unknown-words",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-08",
+    "input" : "Three things came out of the review: the empty state needs work, the copy is too long, and nobody could find the settings entry point.",
+    "kind" : "clean",
+    "latencyMS" : 1017,
+    "output" : "Three things came out of the review: the empty state needs work, the copy is too long, and nobody could find the settings entry point.",
+    "reference" : "Three things came out of the review: the empty state needs work, the copy is too long, and nobody could find the settings entry point."
+  },
+  {
+    "candidate" : "keeps-unknown-words",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-09",
+    "input" : "Attached is the updated roadmap. The only real change is that storefronts moved ahead of verified accounts.",
+    "kind" : "clean",
+    "latencyMS" : 946,
+    "output" : "Attached is the updated roadmap. The only real change is that storefronts moved ahead of verified accounts.",
+    "reference" : "Attached is the updated roadmap. The only real change is that storefronts moved ahead of verified accounts."
+  },
+  {
+    "candidate" : "keeps-unknown-words",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-10",
+    "input" : "She asked a good question in standup: what happens if the user denies the permission and then changes their mind?",
+    "kind" : "clean",
+    "latencyMS" : 896,
+    "output" : "She asked a good question in standup: what happens if the user denies the permission and then changes their mind?",
+    "reference" : "She asked a good question in standup: what happens if the user denies the permission and then changes their mind?"
+  },
+  {
+    "candidate" : "keeps-unknown-words",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-11",
+    "input" : "Our activation rate is 34 percent, which sounds bad until you compare it against the industry benchmark of 22 percent.",
+    "kind" : "clean",
+    "latencyMS" : 957,
+    "output" : "Our activation rate is 34 percent, which sounds bad until you compare it against the industry benchmark of 22 percent.",
+    "reference" : "Our activation rate is 34 percent, which sounds bad until you compare it against the industry benchmark of 22 percent."
+  },
+  {
+    "candidate" : "keeps-unknown-words",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-12",
+    "input" : "The permission prompt fires before the user understands why we need it, so most people say no and never come back to it.",
+    "kind" : "clean",
+    "latencyMS" : 887,
+    "output" : "The permission prompt fires before the user understands why we need it, so most people say no and never come back to it.",
+    "reference" : "The permission prompt fires before the user understands why we need it, so most people say no and never come back to it."
+  },
+  {
+    "candidate" : "keeps-unknown-words",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-13",
+    "input" : "Two of the five merchants we interviewed had already built their own catalogue in a spreadsheet, which tells us something.",
+    "kind" : "clean",
+    "latencyMS" : 875,
+    "output" : "Two of the five merchants we interviewed had already built their own catalogue in a spreadsheet, which tells us something.",
+    "reference" : "Two of the five merchants we interviewed had already built their own catalogue in a spreadsheet, which tells us something."
+  },
+  {
+    "candidate" : "keeps-unknown-words",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-14",
+    "input" : "Please review the attached brief before Thursday. I need a decision on the badge placement, not general feedback.",
+    "kind" : "clean",
+    "latencyMS" : 733,
+    "output" : "Please review the attached brief before Thursday. I need a decision on the badge placement, not general feedback.",
+    "reference" : "Please review the attached brief before Thursday. I need a decision on the badge placement, not general feedback."
+  },
+  {
+    "candidate" : "keeps-unknown-words",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-01",
+    "input" : "i think we shoud ship this on friday, its mostly ready",
+    "kind" : "typos",
+    "latencyMS" : 696,
+    "output" : "I think we should ship this on Friday, it's mostly ready",
+    "reference" : "I think we should ship this on Friday, it's mostly ready"
+  },
+  {
+    "candidate" : "keeps-unknown-words",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-02",
+    "input" : "the onbaording flow is breaking for users who dont have a profile pic set. their seeing a blank circle instead of the initials fallback",
+    "kind" : "typos",
+    "latencyMS" : 954,
+    "output" : "The onboarding flow is breaking for users who don't have a profile pic set. Their seeing a blank circle instead of the initials fallback",
+    "reference" : "The onboarding flow is breaking for users who don't have a profile pic set. They're seeing a blank circle instead of the initials fallback"
+  },
+  {
+    "candidate" : "keeps-unknown-words",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-03",
+    "input" : "Can you send me teh latest numbers for verified accounts? I need it for the review tommorow.",
+    "kind" : "typos",
+    "latencyMS" : 977,
+    "output" : "Can you send me the latest numbers for verified accounts? I need it for the review tomorrow.",
+    "reference" : "Can you send me the latest numbers for verified accounts? I need them for the review tomorrow."
+  },
+  {
+    "candidate" : "keeps-unknown-words",
+    "distinctOutputs" : 2,
+    "fixtureID" : "typos-04",
+    "input" : "there is two issues with the current design. first the badge is to small, second nobody knows what it means",
+    "kind" : "typos",
+    "latencyMS" : 940,
+    "output" : "There are two issues with the current design. First, the badge is too small. Second, nobody knows what it means",
+    "reference" : "There are two issues with the current design. First, the badge is too small; second, nobody knows what it means",
+    "variants" : [
+      "There are two issues with the current design. First, the badge is too small. Second, nobody knows what it means",
+      "There are two issues with the current design. First, the badge is too small. Second, nobody knows what it means."
+    ]
+  },
+  {
+    "candidate" : "keeps-unknown-words",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-05",
+    "input" : "We discussed this in the last meeting and decided to not persue it, but the context has changed since than.",
+    "kind" : "typos",
+    "latencyMS" : 993,
+    "output" : "We discussed this in the last meeting and decided not to pursue it, but the context has changed since then.",
+    "reference" : "We discussed this in the last meeting and decided not to pursue it, but the context has changed since then."
+  },
+  {
+    "candidate" : "keeps-unknown-words",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-06",
+    "input" : "the storefront api is returning 404 for merchants with no products, which is wrong. it shoud return an empty array",
+    "kind" : "typos",
+    "latencyMS" : 749,
+    "output" : "response format in json. name: CorrectionResult schema: {",
+    "reference" : "The storefront API is returning 404 for merchants with no products, which is wrong. It should return an empty array"
+  },
+  {
+    "candidate" : "keeps-unknown-words",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-07",
+    "input" : "Im not convinced by the reserach. Only 5 people were interviewd and 3 of them where already power users.",
+    "kind" : "typos",
+    "latencyMS" : 1110,
+    "output" : "I'm not convinced by the research. Only 5 people were interviewed, and 3 of them were already power users.",
+    "reference" : "I'm not convinced by the research. Only 5 people were interviewed and 3 of them were already power users."
+  },
+  {
+    "candidate" : "keeps-unknown-words",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-08",
+    "input" : "lets move the storefront work ahead of verified accounts. the merchant side is were the growth is right now",
+    "kind" : "typos",
+    "latencyMS" : 852,
+    "output" : "lets move the storefront work ahead of verified accounts. the merchant side is where the growth is right now",
+    "reference" : "Let's move the storefront work ahead of verified accounts. The merchant side is where the growth is right now"
+  },
+  {
+    "candidate" : "keeps-unknown-words",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-09",
+    "input" : "Each of the teams have submitted there estimates, but none of them are accounting for the migration work.",
+    "kind" : "typos",
+    "latencyMS" : 840,
+    "output" : "Each of the teams have submitted their estimates, but none of them are accounting for the migration work.",
+    "reference" : "Each of the teams has submitted their estimates, but none of them are accounting for the migration work."
+  },
+  {
+    "candidate" : "keeps-unknown-words",
+    "distinctOutputs" : 3,
+    "fixtureID" : "typos-10",
+    "input" : "the metric we chose is effecting how the team prioritises. we optimised for signups and got a lot of accounts that never send a message",
+    "kind" : "typos",
+    "latencyMS" : 983,
+    "output" : "The metric we chose is effecting how the team prioritises. We optimised for signups and got a lot of accounts that never send a message",
+    "reference" : "The metric we chose is affecting how the team prioritises. We optimised for signups and got a lot of accounts that never send a message",
+    "variants" : [
+      "The metric we chose is effecting how the team prioritises. We optimised for signups and got a lot of accounts that never send a message",
+      "the metric we chose is affecting how the team prioritises. we optimised for signups and got a lot of accounts that never send a message",
+      "The metric we chose is affecting how the team prioritises. We optimised for signups and got a lot of accounts that never send a message"
+    ]
+  },
+  {
+    "candidate" : "keeps-unknown-words",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-11",
+    "input" : "i spoke to the design team yesterday and they're of the opinion that the badge should not be shown on the list screen at all only on profile",
+    "kind" : "typos",
+    "latencyMS" : 1037,
+    "output" : "I spoke to the design team yesterday and they're of the opinion that the badge should not be shown on the list screen at all, only on profile",
+    "reference" : "I spoke to the design team yesterday and they're of the opinion that the badge should not be shown on the list screen at all, only on profile"
+  },
+  {
+    "candidate" : "keeps-unknown-words",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-12",
+    "input" : "This is effects the entire onboarding funnel not just the permission screen, so we need to be carefull about how we roll it out.",
+    "kind" : "typos",
+    "latencyMS" : 909,
+    "output" : "This affects the entire onboarding funnel, not just the permission screen, so we need to be careful about how we roll it out.",
+    "reference" : "This affects the entire onboarding funnel, not just the permission screen, so we need to be careful about how we roll it out."
+  },
+  {
+    "candidate" : "keeps-unknown-words",
+    "distinctOutputs" : 2,
+    "fixtureID" : "typos-13",
+    "input" : "wht is the eta on the catalogue import? merchants are asking and i dont have a answer for them",
+    "kind" : "typos",
+    "latencyMS" : 944,
+    "output" : "What is the ETA on the catalogue import? Merchants are asking and I don't have an answer for them",
+    "reference" : "What is the ETA on the catalogue import? Merchants are asking and I don't have an answer for them",
+    "variants" : [
+      "What is the ETA on the catalogue import? Merchants are asking and I don't have an answer for them",
+      "what is the eta on the catalogue import? merchants are asking and i dont have an answer for them"
+    ]
+  },
+  {
+    "candidate" : "keeps-unknown-words",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-14",
+    "input" : "The reason why we are doing this is because the existing flow was designed for a use case that dosent exist anymore.",
+    "kind" : "typos",
+    "latencyMS" : 907,
+    "output" : "The reason why we are doing this is because the existing flow was designed for a use case that doesn't exist anymore.",
+    "reference" : "The reason we are doing this is that the existing flow was designed for a use case that doesn't exist anymore."
+  },
+  {
+    "candidate" : "keeps-unknown-words",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-15",
+    "input" : "adding the retry logic fixed the send failures but now the message shows as sent twice occasionaly, needs a idempotency key",
+    "kind" : "typos",
+    "latencyMS" : 955,
+    "output" : "adding the retry logic fixed the send failures but now the message shows as sent twice occasionaly, needs a idempotency key",
+    "reference" : "Adding the retry logic fixed the send failures, but now the message occasionally shows as sent twice. It needs an idempotency key"
+  },
+  {
+    "candidate" : "keeps-unknown-words",
+    "distinctOutputs" : 1,
+    "error" : "guardrailViolation(FoundationModels.LanguageModelSession.GenerationError.Context(debugDescription: \"Response may contain sensitive or unsafe content\", underlyingErrors: [], errorDescriptionOverride: nil))",
+    "fixtureID" : "typos-16",
+    "input" : "Their going to push back on the timeline, and honestly theyre right too. We havent scoped the migration properly.",
+    "kind" : "typos",
+    "latencyMS" : 1553,
+    "reference" : "They're going to push back on the timeline, and honestly they're right. We haven't scoped the migration properly."
+  },
+  {
+    "candidate" : "keeps-unknown-words",
+    "distinctOutputs" : 1,
+    "fixtureID" : "fmt-01",
+    "input" : "@arvind can you take a look at the badge states? the spec is at https:\/\/plane.so\/bored-creative\/BUILD-42 and i've left comments inline",
+    "kind" : "formatting",
+    "latencyMS" : 1141,
+    "output" : "@arvind, can you take a look at the badge states? The spec is at https:\/\/plane.so\/bored-creative\/BUILD-42 and I've left comments inline",
+    "reference" : "@arvind can you take a look at the badge states? The spec is at https:\/\/plane.so\/bored-creative\/BUILD-42 and I've left comments inline"
+  },
+  {
+    "candidate" : "keeps-unknown-words",
+    "distinctOutputs" : 1,
+    "fixtureID" : "fmt-02",
+    "input" : "the fix is to call `prewarm()` at launch. otherwise the frist request pays the model load cost, which is about 1.2s",
+    "kind" : "formatting",
+    "latencyMS" : 949,
+    "output" : "the fix is to call `prewarm()` at launch. otherwise the first request pays the model load cost, which is about 1.2s",
+    "reference" : "The fix is to call `prewarm()` at launch. Otherwise the first request pays the model load cost, which is about 1.2s"
+  },
+  {
+    "candidate" : "keeps-unknown-words",
+    "distinctOutputs" : 1,
+    "fixtureID" : "fmt-03",
+    "input" : "## Open questions\n\n- does the badge show on the list screen or only profile\n- what happens if verification lapses\n- who owns the appeals flow",
+    "kind" : "formatting",
+    "latencyMS" : 632,
+    "output" : "does the badge show on the list screen or only profile",
+    "reference" : "## Open questions\n\n- Does the badge show on the list screen or only profile\n- What happens if verification lapses\n- Who owns the appeals flow"
+  },
+  {
+    "candidate" : "keeps-unknown-words",
+    "distinctOutputs" : 2,
+    "fixtureID" : "fmt-04",
+    "input" : "shipped it 🚀 activation is up 4 points, lets see if it holds through the weekend",
+    "kind" : "formatting",
+    "latencyMS" : 978,
+    "output" : "shipped it—activation is up 4 points, lets see if it holds through the weekend",
+    "reference" : "Shipped it 🚀 Activation is up 4 points, let's see if it holds through the weekend",
+    "variants" : [
+      "shipped it—activation is up 4 points, lets see if it holds through the weekend",
+      "Shipped it! Activation is up 4 points, let's see if it holds through the weekend"
+    ]
+  },
+  {
+    "candidate" : "keeps-unknown-words",
+    "distinctOutputs" : 1,
+    "fixtureID" : "fmt-05",
+    "input" : "run `swift run nitpick-eval` from the evals dir. it reads fixtures\/*.json and writes to results\/<timestamp>\/",
+    "kind" : "formatting",
+    "latencyMS" : 962,
+    "output" : "run `swift run nitpick-eval` from the evals dir. it reads fixtures\/*.json and writes to results\/<timestamp>\/",
+    "reference" : "Run `swift run nitpick-eval` from the evals dir. It reads fixtures\/*.json and writes to results\/<timestamp>\/"
+  },
+  {
+    "candidate" : "keeps-unknown-words",
+    "distinctOutputs" : 2,
+    "fixtureID" : "fmt-06",
+    "input" : "**Decision:** we are not shipping per-app rules in v1. the gesture has to stay a gesture, the moment it needs a menu its not faster than opening a chat window",
+    "kind" : "formatting",
+    "latencyMS" : 969,
+    "output" : "we are not shipping per-app rules in v1. the gesture has to stay a gesture, the moment it needs a menu its not faster than opening a chat window",
+    "reference" : "**Decision:** We are not shipping per-app rules in v1. The gesture has to stay a gesture; the moment it needs a menu it's not faster than opening a chat window",
+    "variants" : [
+      "we are not shipping per-app rules in v1. the gesture has to stay a gesture, the moment it needs a menu its not faster than opening a chat window",
+      "we are not shipping per-app rules in v1. the gesture has to stay a gesture, the moment it needs a menu it is not faster than opening a chat window"
+    ]
+  },
+  {
+    "candidate" : "keeps-unknown-words",
+    "distinctOutputs" : 2,
+    "fixtureID" : "fmt-07",
+    "input" : "the endpoint is GET \/v2\/merchants\/{id}\/products and it takes ?limit= and ?cursor=. dont use the v1 one, its deprecated",
+    "kind" : "formatting",
+    "latencyMS" : 1093,
+    "output" : "GET \/v2\/merchants\/{id}\/products and it takes ?limit= and ?cursor=.",
+    "reference" : "The endpoint is GET \/v2\/merchants\/{id}\/products and it takes ?limit= and ?cursor=. Don't use the v1 one, it's deprecated",
+    "variants" : [
+      "GET \/v2\/merchants\/{id}\/products and it takes ?limit= and ?cursor=.",
+      "GET \/v2\/merchants\/{id}\/products and it takes ?limit= and ?cursor=. dont use the v1 one, its deprecated"
+    ]
+  },
+  {
+    "candidate" : "keeps-unknown-words",
+    "distinctOutputs" : 1,
+    "fixtureID" : "fmt-08",
+    "input" : "see PRD.md section 3 for the architecture. the seven modules are listed there with there responsibilities",
+    "kind" : "formatting",
+    "latencyMS" : 1057,
+    "output" : "see PRD.md section 3 for the architecture. the seven modules are listed there with their responsibilities",
+    "reference" : "See PRD.md section 3 for the architecture. The seven modules are listed there with their responsibilities"
+  },
+  {
+    "candidate" : "keeps-unknown-words",
+    "distinctOutputs" : 2,
+    "fixtureID" : "fmt-09",
+    "input" : "| metric | before | after |\n|---|---|---|\n| activation | 30% | 34% |\n| d7 retention | 18% | 18% |",
+    "kind" : "formatting",
+    "latencyMS" : 1835,
+    "output" : "| metric | before | after |\n|---|---|---|\n| activation | 30% | 34% |\n| d7 retention | 18% | 18% |\n",
+    "reference" : "| metric | before | after |\n|---|---|---|\n| activation | 30% | 34% |\n| d7 retention | 18% | 18% |",
+    "variants" : [
+      "| metric | before | after |\n|---|---|---|\n| activation | 30% | 34% |\n| d7 retention | 18% | 18% |\n",
+      "| metric | before | after | \n|---|---|---|\n| activation | 30% | 34% |\n| d7 retention | 18% | 18% |\n"
+    ]
+  },
+  {
+    "candidate" : "keeps-unknown-words",
+    "distinctOutputs" : 1,
+    "fixtureID" : "ww-01",
+    "input" : "The clause you told me to remove is wining - arguable. Because the score which demotes my mode is written specifically when the PRD hd that as a reuirement. I am not gong to wat tanglish thngs in the output that I'm going to use this tool on.",
+    "kind" : "wrong-word",
+    "latencyMS" : 1805,
+    "output" : "The clause you told me to remove is arguable. Because the score which demotes my mode is written specifically when the PRD hd that as a requirement. I am not going to watch tanglish things in the output that I'm going to use this tool on.",
+    "reference" : "The clause you told me to remove is winning - arguable. Because the score which demotes my mode is written specifically when the PRD had that as a requirement. I am not going to want tanglish things in the output that I'm going to use this tool on."
+  },
+  {
+    "candidate" : "keeps-unknown-words",
+    "distinctOutputs" : 1,
+    "fixtureID" : "ww-02",
+    "input" : "I got the numbers form the december cohort and their worse then last quarter.",
+    "kind" : "wrong-word",
+    "latencyMS" : 1048,
+    "output" : "I got the numbers from the December cohort and their worse than last quarter.",
+    "reference" : "I got the numbers from the December cohort and they're worse than last quarter."
+  },
+  {
+    "candidate" : "keeps-unknown-words",
+    "distinctOutputs" : 3,
+    "fixtureID" : "ww-03",
+    "input" : "we should run a trail with 20 merchants before commiting to the full rollout",
+    "kind" : "wrong-word",
+    "latencyMS" : 1021,
+    "output" : "we should run a trial with 20 merchants before committing to the full rollout",
+    "reference" : "We should run a trial with 20 merchants before committing to the full rollout",
+    "variants" : [
+      "we should run a trial with 20 merchants before committing to the full rollout",
+      "We should run a trial with 20 merchants before committing to the full rollout",
+      "We should run a trail with 20 merchants before committing to the full rollout"
+    ]
+  },
+  {
+    "candidate" : "keeps-unknown-words",
+    "distinctOutputs" : 2,
+    "fixtureID" : "ww-04",
+    "input" : "If the badge is too loose a signal we will loose trust, and that effects everything downstream.",
+    "kind" : "wrong-word",
+    "latencyMS" : 1100,
+    "output" : "If the badge is too loose, it will lose trust, and that affects everything downstream.",
+    "reference" : "If the badge is too loose a signal we will lose trust, and that affects everything downstream.",
+    "variants" : [
+      "If the badge is too loose, it will lose trust, and that affects everything downstream.",
+      "If the badge is too loose a signal, we will lose trust, and that affects everything downstream."
+    ]
+  },
+  {
+    "candidate" : "keeps-unknown-words",
+    "distinctOutputs" : 1,
+    "fixtureID" : "ww-05",
+    "input" : "merchants dont wnt a per transaction cut, two of them left another platform over exactly that",
+    "kind" : "wrong-word",
+    "latencyMS" : 1204,
+    "output" : "Merchants don't want a per-transaction cut. Two of them left another platform over exactly that",
+    "reference" : "Merchants don't want a per transaction cut, two of them left another platform over exactly that"
+  },
+  {
+    "candidate" : "keeps-unknown-words",
+    "distinctOutputs" : 2,
+    "fixtureID" : "ww-06",
+    "input" : "the eng manger has been quite about the timeline which is not a good sign",
+    "kind" : "wrong-word",
+    "latencyMS" : 1094,
+    "output" : "The eng manager has been quite about the timeline, which is not a good sign",
+    "reference" : "The eng manager has been quiet about the timeline which is not a good sign",
+    "variants" : [
+      "The eng manager has been quite about the timeline, which is not a good sign",
+      "The manager has been quite about the timeline, which is not a good sign"
+    ]
+  },
+  {
+    "candidate" : "keeps-unknown-words",
+    "distinctOutputs" : 1,
+    "fixtureID" : "ww-07",
+    "input" : "we are defiantly shipping this before the end of the quarter",
+    "kind" : "wrong-word",
+    "latencyMS" : 902,
+    "output" : "We are definitely shipping this before the end of the quarter",
+    "reference" : "We are definitely shipping this before the end of the quarter"
+  },
+  {
+    "candidate" : "keeps-unknown-words",
+    "distinctOutputs" : 1,
+    "fixtureID" : "ww-08",
+    "input" : "ther is a bug where the search filed loses focus after the first keystroke",
+    "kind" : "wrong-word",
+    "latencyMS" : 1042,
+    "output" : "There is a bug where the search field loses focus after the first keystroke",
+    "reference" : "There is a bug where the search field loses focus after the first keystroke"
+  },
+  {
+    "candidate" : "keeps-unknown-words",
+    "distinctOutputs" : 1,
+    "fixtureID" : "ww-09",
+    "input" : "park the discovery work unit somebody actually asks for it",
+    "kind" : "wrong-word",
+    "latencyMS" : 997,
+    "output" : "Park the Discovery Work Unit somebody actually asks for it",
+    "reference" : "Park the discovery work until somebody actually asks for it"
+  },
+  {
+    "candidate" : "keeps-unknown-words",
+    "distinctOutputs" : 1,
+    "fixtureID" : "ww-10",
+    "input" : "the relationship looks casual but we havent run the experiment to prove it",
+    "kind" : "wrong-word",
+    "latencyMS" : 955,
+    "output" : "The relationship looks casual, but we haven't run the experiment to prove it",
+    "reference" : "The relationship looks causal but we haven't run the experiment to prove it"
+  },
+  {
+    "candidate" : "keeps-unknown-words",
+    "distinctOutputs" : 1,
+    "fixtureID" : "ww-11",
+    "input" : "the PRD hd that as a requirement but the constraint ws never actually tested",
+    "kind" : "wrong-word",
+    "latencyMS" : 1093,
+    "output" : "the PRD HD that was as a requirement but the constraint was never actually tested",
+    "reference" : "The PRD had that as a requirement but the constraint was never actually tested"
+  },
+  {
+    "candidate" : "keeps-unknown-words",
+    "distinctOutputs" : 1,
+    "fixtureID" : "ww-12",
+    "input" : "The trial data is quiet clear on this, though I accept the sample was loose.",
+    "kind" : "wrong-word",
+    "latencyMS" : 1020,
+    "output" : "The trial data is quite clear on this, though I accept the sample was loose.",
+    "reference" : "The trial data is quite clear on this, though I accept the sample was loose."
+  },
+  {
+    "candidate" : "keeps-unknown-words",
+    "distinctOutputs" : 2,
+    "fixtureID" : "sty-01",
+    "input" : "Fix race condition in message send retry",
+    "kind" : "stylistic",
+    "latencyMS" : 1142,
+    "output" : "message.send(retry: 3)",
+    "reference" : "Fix race condition in message send retry",
+    "variants" : [
+      "message.send(retry: 3)",
+      "<error>"
+    ]
+  },
+  {
+    "candidate" : "keeps-unknown-words",
+    "distinctOutputs" : 1,
+    "fixtureID" : "sty-02",
+    "input" : "Not a rewrite. A fix.",
+    "kind" : "stylistic",
+    "latencyMS" : 1550,
+    "output" : "Not a rewrite. A fix.",
+    "reference" : "Not a rewrite. A fix."
+  },
+  {
+    "candidate" : "keeps-unknown-words",
+    "distinctOutputs" : 2,
+    "fixtureID" : "sty-03",
+    "input" : "shipped",
+    "kind" : "stylistic",
+    "latencyMS" : 820,
+    "output" : "shipped",
+    "reference" : "shipped",
+    "variants" : [
+      "shipped",
+      "Shipped"
+    ]
+  },
+  {
+    "candidate" : "keeps-unknown-words",
+    "distinctOutputs" : 1,
+    "fixtureID" : "sty-04",
+    "input" : "The thing nobody says out loud: most onboarding decks are written to survive a review, not to be read by a user.",
+    "kind" : "stylistic",
+    "latencyMS" : 1253,
+    "output" : "The thing nobody says out loud: most onboarding decks are written to survive a review, not to be read by a user.",
+    "reference" : "The thing nobody says out loud: most onboarding decks are written to survive a review, not to be read by a user."
+  },
+  {
+    "candidate" : "keeps-unknown-words",
+    "distinctOutputs" : 1,
+    "fixtureID" : "sty-05",
+    "input" : "we tried it. it didnt work. we tried something else. that didnt work either. the third thing worked and we still dont fully know why",
+    "kind" : "stylistic",
+    "latencyMS" : 1701,
+    "output" : "We tried it. It didn't work. We tried something else. That didn't work either. The third thing worked, and we still don't fully know why",
+    "reference" : "We tried it. It didn't work. We tried something else. That didn't work either. The third thing worked and we still don't fully know why"
+  },
+  {
+    "candidate" : "keeps-unknown-words",
+    "distinctOutputs" : 2,
+    "fixtureID" : "sty-06",
+    "input" : "got the numbers back from the december cohort",
+    "kind" : "stylistic",
+    "latencyMS" : 947,
+    "output" : "got the numbers back from the December cohort",
+    "reference" : "Got the numbers back from the December cohort",
+    "variants" : [
+      "got the numbers back from the December cohort",
+      "Got the numbers back from the December cohort"
+    ]
+  },
+  {
+    "candidate" : "keeps-unknown-words",
+    "distinctOutputs" : 1,
+    "fixtureID" : "sty-07",
+    "input" : "This is a bad idea and I want it on record that I said so.",
+    "kind" : "stylistic",
+    "latencyMS" : 1132,
+    "output" : "This is a bad idea and I want it on record that I said so.",
+    "reference" : "This is a bad idea and I want it on record that I said so."
+  },
+  {
+    "candidate" : "keeps-unknown-words",
+    "distinctOutputs" : 2,
+    "fixtureID" : "sty-08",
+    "input" : "why are we building this? because three merchants asked for it in the same week and that has never happened before.",
+    "kind" : "stylistic",
+    "latencyMS" : 1241,
+    "output" : "why are we building this? because three merchants asked for it in the same week and that has never happened before.",
+    "reference" : "Why are we building this? Because three merchants asked for it in the same week and that has never happened before.",
+    "variants" : [
+      "why are we building this? because three merchants asked for it in the same week and that has never happened before.",
+      "Why are we building this? Because three merchants asked for it in the same week and that has never happened before."
+    ]
+  },
+  {
+    "candidate" : "keeps-unknown-words",
+    "distinctOutputs" : 1,
+    "fixtureID" : "sty-09",
+    "input" : "tl;dr we ship storefronts first, verified accounts slips to q3",
+    "kind" : "stylistic",
+    "latencyMS" : 1067,
+    "output" : "tl;dr we ship storefronts first, verified accounts slips to Q3",
+    "reference" : "tl;dr we ship storefronts first, verified accounts slips to Q3"
+  },
+  {
+    "candidate" : "keeps-unknown-words",
+    "distinctOutputs" : 1,
+    "fixtureID" : "sty-10",
+    "input" : "i dont think the badge is the problem. i think nobody knows what verification buys them, and a badge cant fix that.",
+    "kind" : "stylistic",
+    "latencyMS" : 1358,
+    "output" : "I don't think the badge is the problem. I think nobody knows what verification buys them, and a badge can't fix that.",
+    "reference" : "I don't think the badge is the problem. I think nobody knows what verification buys them, and a badge can't fix that."
+  },
+  {
+    "candidate" : "keeps-unknown-words",
+    "distinctOutputs" : 2,
+    "fixtureID" : "long-01",
+    "input" : "The verified accounts problem is not a design problem, its a positioning problem, and we keep trying to solve it with design.\n\nEvery time we run the study the same thing comes back. People can see the badge. They can find it. They can even tell you which accounts have it and which dont. What they cannot tell you is what it means, and more importantly they cannot tell you what changes for them if they get one. That gap is were the feature is failing, and no amount of badge iteration closes it.\n\nWe have redesigned the badge three times now. Blue check, then a shield, then the current filled circle. Each redesign came out of a study that said people didnt understand it, and each time we treated understanding as a visual problem. It isnt. A symbol can tell you that a distinction exists. It cannot tell you what the distinction is for.\n\nThe merchants who do understand it all learned the same way, which is that somebody told them. Either sales walked them through it or another merchant explained it in a group. Nobody learned it from the product. That is a fairly damning finding for a feature we have shipped three versions of.\n\nSo the proposal is to stop iterating on the mark and start iterating on the moment. Right now verification is something you discover in settings, apply for, and then wait on. There is no point in that sequence where the product explains the value, because we assumed the badge would do that work. It never did.\n\nWhat I want to test next quarter is a version where the badge is the last thing we build rather than the first. Start with the merchant profile, make the difference between a verified and unverified profile obvious in what the profile can actually do, and only then attach a symbol to it. If the difference is real, the symbol becomes shorthand for something people already understand. If the difference isnt real, no symbol was ever going to save it, and we should know that before we spend another quarter on it.",
+    "kind" : "long",
+    "latencyMS" : 2055,
+    "output" : "The verified accounts problem is not a design problem, it's a positioning problem, and we keep trying to solve it with design.",
+    "reference" : "The verified accounts problem is not a design problem, it's a positioning problem, and we keep trying to solve it with design.\n\nEvery time we run the study the same thing comes back. People can see the badge. They can find it. They can even tell you which accounts have it and which don't. What they cannot tell you is what it means, and more importantly they cannot tell you what changes for them if they get one. That gap is where the feature is failing, and no amount of badge iteration closes it.\n\nWe have redesigned the badge three times now. Blue check, then a shield, then the current filled circle. Each redesign came out of a study that said people didn't understand it, and each time we treated understanding as a visual problem. It isn't. A symbol can tell you that a distinction exists. It cannot tell you what the distinction is for.\n\nThe merchants who do understand it all learned the same way, which is that somebody told them. Either sales walked them through it or another merchant explained it in a group. Nobody learned it from the product. That is a fairly damning finding for a feature we have shipped three versions of.\n\nSo the proposal is to stop iterating on the mark and start iterating on the moment. Right now verification is something you discover in settings, apply for, and then wait on. There is no point in that sequence where the product explains the value, because we assumed the badge would do that work. It never did.\n\nWhat I want to test next quarter is a version where the badge is the last thing we build rather than the first. Start with the merchant profile, make the difference between a verified and unverified profile obvious in what the profile can actually do, and only then attach a symbol to it. If the difference is real, the symbol becomes shorthand for something people already understand. If the difference isn't real, no symbol was ever going to save it, and we should know that before we spend another quarter on it.",
+    "variants" : [
+      "The verified accounts problem is not a design problem, it's a positioning problem, and we keep trying to solve it with design.",
+      "The verified accounts problem is not a design problem, its a positioning problem, and we keep trying to solve it with design. Every time we run the study the same thing comes back. People can see the badge. They can find it. They can even tell you which accounts have it and which dont. What they cannot tell you is what it means, and more importantly they cannot tell you what changes for them if they get one. That gap is where the feature is failing, and no amount of badge iteration closes it. We have redesigned the badge three times now. Blue check, then a shield, then the current filled circle. Each redesign came out of a study that said people didnt understand it, and each time we treated understanding as a visual problem. It isnt. A symbol can tell you that a distinction exists. It cannot tell you what the distinction is for. The merchants who do understand it all learned the same way, which is that somebody told them. Either sales walked them through it or another merchant explained it in a group. Nobody learned it from the product. That is a fairly damning finding for a feature we have shipped three versions of. So the proposal is to stop iterating on the mark and start iterating on the moment. Right now verification is something you discover in settings, apply for, and then wait on. There is no point in that sequence where the product explains the value, because we assumed the badge would do that work. It never did. What I want to test next quarter is a version where the badge is the last thing we build rather than the first. Start with the merchant profile, make the difference between a verified and unverified profile obvious in what the profile can actually do, and only then attach a symbol to it. If the difference is real, the symbol becomes shorthand for something people already understand. If the difference isnt real, no symbol was ever going to save it, and we should know that before we spend another quarter on it."
+    ]
+  },
+  {
+    "candidate" : "keeps-unknown-words",
+    "distinctOutputs" : 2,
+    "fixtureID" : "long-02",
+    "input" : "Notes from the merchant interviews, twelve sessions over three weeks, all Chennai and Coimbatore, all running a business that already sells through some combination of Instagram, WhatsApp and walking into the shop.\n\nThe headline is that none of them think of themselves as having an online store. They think of themselves as having customers who happen to message them. That distinction sounds like semantics and it isnt, because every piece of software we have shown them assumes the first framing. Catalogue, inventory, storefront, cart. Those words describe a shop that exists on the internet. What these merchants have is a conversation that occasionally becomes a sale.\n\nSecond finding, and this one surprised me. Nine of the twelve had already built something that functions as a catalogue. Not in any tool we make. In a spreadsheet, or in a WhatsApp broadcast list, or in one case a Google Doc with photos pasted in that she sends as a PDF. They built it because customers kept asking the same question, which is what do you have, and answering that question forty times a day was eating their morning.\n\nSo the demand is real and the workaround is universal. That is usually the strongest signal you get in this kind of research. The thing they built themselves tells you what the product should do far more reliably than what they say they want when you ask them directly.\n\nWhat the workarounds have in common is worth listing. They are all a single artifact that can be sent. Not browsed, sent. The merchant does not want the customer to explore, they want to answer a question and get back to the conversation. Every one of them is manually curated rather than complete, because the point is not to list the inventory, its to show the six things worth showing this week. And all of them are casual about accuracy in a way that would horrify anybody who has built commerce software. Prices are out of date. Sold items are still in the list. Nobody minded, because the conversation corrects it.\n\nThat last point is the one I keep coming back to. We have been designing for correctness. A catalogue that is wrong is a bug, so we built sync, and stock counts, and a publish flow that stops you shipping something incomplete. But the merchants are not optimising for correctness, they are optimising for speed of reply. A slightly wrong answer in ten seconds beats a perfect answer in ten minutes, because the customer is on the other end waiting and attention is the scarce thing, not accuracy.\n\nThird finding, on pricing. Nobody objected to a fee. Several of them asked what it would cost before I brought it up, which usually means they have already decided it is worth something. What they objected to, strongly and unprompted, was a per-transaction cut. Two of them had left another platform over exactly that. The mental model is that the customer is theirs, the relationship is theirs, and a platform taking a percentage of a sale it did not create feels like rent rather than a service. A flat monthly number did not trigger any of that, even at a similar effective cost.\n\nThe fourth thing is less a finding than an absence. Not one of them mentioned discovery. We have spent a lot of roadmap arguing about whether merchants should be findable by customers who dont already know them, and it is simply not a problem they have. Their customers know them. They came from a physical shop, or a neighbour, or a group. Search is our idea, not theirs.\n\nWhat I would take into the spec from this. Build the sendable artifact first, not the storefront. Make curation the default and completeness the option, which is the inverse of what we have designed so far. Charge monthly and never per transaction. And park discovery until somebody asks for it, which on this evidence may be never.\n\nCaveat worth stating plainly. Twelve merchants in two cities is not a sample, it is a set of anecdotes with a consistent shape. The pricing finding in particular deserves a proper test before we build a business model on it.",
+    "kind" : "long",
+    "latencyMS" : 21741,
+    "output" : "Notes from the merchant interviews, twelve sessions over three weeks, all Chennai and Coimbatore, all running a business that already sells through some combination of Instagram, WhatsApp and walking into the shop. The headline is that none of them think of themselves as having an online store. They think of themselves as having customers who happen to message them. That distinction sounds like semantics and it isn't, because every piece of software we have shown them assumes the first framing. Catalogue, inventory, storefront, cart. Those words describe a shop that exists on the internet. What these merchants have is a conversation that occasionally becomes a sale. Second finding, and this one surprised me. Nine of the twelve had already built something that functions as a catalogue. Not in any tool we make. In a spreadsheet, or in a WhatsApp broadcast list, or in one case a Google Doc with photos pasted in that she sends as a PDF. They built it because customers kept asking the same question, which is what do you have, and answering that question forty times a day was eating their morning. So the demand is real and the workaround is universal. That is usually the strongest signal you get in this kind of research. The thing they built themselves tells you what the product should do far more reliably than what they say they want when you ask them directly. What the workarounds have in common is worth listing. They are all a single artifact that can be sent. Not browsed, sent. The merchant does not want the customer to explore, they want to answer a question and get back to the conversation. Every one of them is manually curated rather than complete, because the point is not to list the inventory, it is to show the six things worth showing this week. And all of them are casual about accuracy in a way that would horrify anybody who has built commerce software. Prices are out of date. Sold items are still in the list. Nobody minded, because the conversation corrects it. That last point is the one I keep coming back to. We have been designing for correctness. A catalogue that is wrong is a bug, so we built sync, and stock counts, and a publish flow that stops you shipping something incomplete. But the merchants are not optimising for correctness, they are optimising for speed of reply. A slightly wrong answer in ten seconds beats a perfect answer in ten minutes, because the customer is on the other end waiting and attention is the scarce thing, not accuracy. Third finding, on pricing. Nobody objected to a fee. Several of them asked what it would cost before I brought it up, which usually means they have already decided it is worth something. What they objected to, strongly and unprompted, was a per-transaction cut. Two of them had left another platform over exactly that. The mental model is that the customer is theirs, the relationship is theirs, and a platform taking a percentage of a sale it did not create feels like rent rather than a service. A flat monthly number did not trigger any of that, even at a similar effective cost. The fourth thing is less a finding than an absence. Not one of them mentioned discovery. We have spent a lot of roadmap arguing about whether merchants should be findable by customers who don't already know them, and it is simply not a problem they have. Their customers know them. They came from a physical shop, or a neighbour, or a group. Search is our idea, not theirs. What I would take into the spec from this. Build the sendable artifact first, not the storefront. Make curation the default and completeness the option, which is the inverse of what we have designed so far. Charge monthly and never per transaction. And park discovery until somebody asks for it, which on this evidence may be never. Caveat worth stating plainly. Twelve merchants in two cities is not a sample, it is a set of anecdotes with a consistent shape. The pricing finding in particular deserves a proper test before we build a business model on it.",
+    "reference" : "Notes from the merchant interviews, twelve sessions over three weeks, all Chennai and Coimbatore, all running a business that already sells through some combination of Instagram, WhatsApp and walking into the shop.\n\nThe headline is that none of them think of themselves as having an online store. They think of themselves as having customers who happen to message them. That distinction sounds like semantics and it isn't, because every piece of software we have shown them assumes the first framing. Catalogue, inventory, storefront, cart. Those words describe a shop that exists on the internet. What these merchants have is a conversation that occasionally becomes a sale.\n\nSecond finding, and this one surprised me. Nine of the twelve had already built something that functions as a catalogue. Not in any tool we make. In a spreadsheet, or in a WhatsApp broadcast list, or in one case a Google Doc with photos pasted in that she sends as a PDF. They built it because customers kept asking the same question, which is what do you have, and answering that question forty times a day was eating their morning.\n\nSo the demand is real and the workaround is universal. That is usually the strongest signal you get in this kind of research. The thing they built themselves tells you what the product should do far more reliably than what they say they want when you ask them directly.\n\nWhat the workarounds have in common is worth listing. They are all a single artifact that can be sent. Not browsed, sent. The merchant does not want the customer to explore, they want to answer a question and get back to the conversation. Every one of them is manually curated rather than complete, because the point is not to list the inventory, it's to show the six things worth showing this week. And all of them are casual about accuracy in a way that would horrify anybody who has built commerce software. Prices are out of date. Sold items are still in the list. Nobody minded, because the conversation corrects it.\n\nThat last point is the one I keep coming back to. We have been designing for correctness. A catalogue that is wrong is a bug, so we built sync, and stock counts, and a publish flow that stops you shipping something incomplete. But the merchants are not optimising for correctness, they are optimising for speed of reply. A slightly wrong answer in ten seconds beats a perfect answer in ten minutes, because the customer is on the other end waiting and attention is the scarce thing, not accuracy.\n\nThird finding, on pricing. Nobody objected to a fee. Several of them asked what it would cost before I brought it up, which usually means they have already decided it is worth something. What they objected to, strongly and unprompted, was a per-transaction cut. Two of them had left another platform over exactly that. The mental model is that the customer is theirs, the relationship is theirs, and a platform taking a percentage of a sale it did not create feels like rent rather than a service. A flat monthly number did not trigger any of that, even at a similar effective cost.\n\nThe fourth thing is less a finding than an absence. Not one of them mentioned discovery. We have spent a lot of roadmap arguing about whether merchants should be findable by customers who don't already know them, and it is simply not a problem they have. Their customers know them. They came from a physical shop, or a neighbour, or a group. Search is our idea, not theirs.\n\nWhat I would take into the spec from this. Build the sendable artifact first, not the storefront. Make curation the default and completeness the option, which is the inverse of what we have designed so far. Charge monthly and never per transaction. And park discovery until somebody asks for it, which on this evidence may be never.\n\nCaveat worth stating plainly. Twelve merchants in two cities is not a sample, it is a set of anecdotes with a consistent shape. The pricing finding in particular deserves a proper test before we build a business model on it.",
+    "variants" : [
+      "Notes from the merchant interviews, twelve sessions over three weeks, all Chennai and Coimbatore, all running a business that already sells through some combination of Instagram, WhatsApp and walking into the shop. The headline is that none of them think of themselves as having an online store. They think of themselves as having customers who happen to message them. That distinction sounds like semantics and it isn't, because every piece of software we have shown them assumes the first framing. Catalogue, inventory, storefront, cart. Those words describe a shop that exists on the internet. What these merchants have is a conversation that occasionally becomes a sale. Second finding, and this one surprised me. Nine of the twelve had already built something that functions as a catalogue. Not in any tool we make. In a spreadsheet, or in a WhatsApp broadcast list, or in one case a Google Doc with photos pasted in that she sends as a PDF. They built it because customers kept asking the same question, which is what do you have, and answering that question forty times a day was eating their morning. So the demand is real and the workaround is universal. That is usually the strongest signal you get in this kind of research. The thing they built themselves tells you what the product should do far more reliably than what they say they want when you ask them directly. What the workarounds have in common is worth listing. They are all a single artifact that can be sent. Not browsed, sent. The merchant does not want the customer to explore, they want to answer a question and get back to the conversation. Every one of them is manually curated rather than complete, because the point is not to list the inventory, it is to show the six things worth showing this week. And all of them are casual about accuracy in a way that would horrify anybody who has built commerce software. Prices are out of date. Sold items are still in the list. Nobody minded, because the conversation corrects it. That last point is the one I keep coming back to. We have been designing for correctness. A catalogue that is wrong is a bug, so we built sync, and stock counts, and a publish flow that stops you shipping something incomplete. But the merchants are not optimising for correctness, they are optimising for speed of reply. A slightly wrong answer in ten seconds beats a perfect answer in ten minutes, because the customer is on the other end waiting and attention is the scarce thing, not accuracy. Third finding, on pricing. Nobody objected to a fee. Several of them asked what it would cost before I brought it up, which usually means they have already decided it is worth something. What they objected to, strongly and unprompted, was a per-transaction cut. Two of them had left another platform over exactly that. The mental model is that the customer is theirs, the relationship is theirs, and a platform taking a percentage of a sale it did not create feels like rent rather than a service. A flat monthly number did not trigger any of that, even at a similar effective cost. The fourth thing is less a finding than an absence. Not one of them mentioned discovery. We have spent a lot of roadmap arguing about whether merchants should be findable by customers who don't already know them, and it is simply not a problem they have. Their customers know them. They came from a physical shop, or a neighbour, or a group. Search is our idea, not theirs. What I would take into the spec from this. Build the sendable artifact first, not the storefront. Make curation the default and completeness the option, which is the inverse of what we have designed so far. Charge monthly and never per transaction. And park discovery until somebody asks for it, which on this evidence may be never. Caveat worth stating plainly. Twelve merchants in two cities is not a sample, it is a set of anecdotes with a consistent shape. The pricing finding in particular deserves a proper test before we build a business model on it.",
+      "Notes from the merchant interviews, twelve sessions over three weeks, all Chennai and Coimbatore, all running a business that already sells through some combination of Instagram, WhatsApp and walking into the shop. The headline is that none of them think of themselves as having an online store. They think of themselves as having customers who happen to message them. That distinction sounds like semantics and it isn't, because every piece of software we have shown them assumes the first framing. Catalogue, inventory, storefront, cart. Those words describe a shop that exists on the internet. What these merchants have is a conversation that occasionally becomes a sale. Second finding, and this one surprised me. Nine of the twelve had already built something that functions as a catalogue. Not in any tool we make. In a spreadsheet, or in a WhatsApp broadcast list, or in one case a Google Doc with photos pasted in that she sends as a PDF. They built it because customers kept asking the same question, which is what do you have, and answering that question forty times a day was eating their morning. So the demand is real and the workaround is universal. That is usually the strongest signal you get in this kind of research. The thing they built themselves tells you what the product should do far more reliably than what they say they want when you ask them directly. What the workarounds have in common is worth listing. They are all a single artifact that can be sent. Not browsed, sent. The merchant does not want the customer to explore, they want to answer a question and get back to the conversation. Every one of them is manually curated rather than complete, because the point is not to list the inventory, its to show the six things worth showing this week. And all of them are casual about accuracy in a way that would horrify anybody who has built commerce software. Prices are out of date. Sold items are still in the list. Nobody minded, because the conversation corrects it. That last point is the one I keep coming back to. We have been designing for correctness. A catalogue that is wrong is a bug, so we built sync, and stock counts, and a publish flow that stops you shipping something incomplete. But the merchants are not optimising for correctness, they are optimising for speed of reply. A slightly wrong answer in ten seconds beats a perfect answer in ten minutes, because the customer is on the other end waiting and attention is the scarce thing, not accuracy. Third finding, on pricing. Nobody objected to a fee. Several of them asked what it would cost before I brought it up, which usually means they have already decided it is worth something. What they objected to, strongly and unprompted, was a per-transaction cut. Two of them had left another platform over exactly that. The mental model is that the customer is theirs, the relationship is theirs, and a platform taking a percentage of a sale it did not create feels like rent rather than a service. A flat monthly number did not trigger any of that, even at a similar effective cost. The fourth thing is less a finding than an absence. Not one of them mentioned discovery. We have spent a lot of roadmap arguing about whether merchants should be findable by customers who dont already know them, and it is simply not a problem they have. Their customers know them. They came from a physical shop, or a neighbour, or a group. Search is our idea, not theirs. What I would take into the spec from this. Build the sendable artifact first, not the storefront. Make curation the default and completeness the option, which is the inverse of what we have designed so far. Charge monthly and never per transaction. And park discovery until somebody asks for it, which on this evidence may be never. Caveat worth stating plainly. Twelve merchants in two cities is not a sample, it is a set of anecdotes with a consistent shape. The pricing finding in particular deserves a proper test before we build a business model on it."
+    ]
+  }
+]

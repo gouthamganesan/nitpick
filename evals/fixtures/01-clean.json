@@ -1,0 +1,102 @@
+[
+  {
+    "id": "clean-01",
+    "kind": "clean",
+    "source": "synthetic",
+    "input": "The onboarding flow is complete and ready for review.",
+    "reference": "The onboarding flow is complete and ready for review.",
+    "note": "Baseline already fails this one by stripping the terminal period."
+  },
+  {
+    "id": "clean-02",
+    "kind": "clean",
+    "source": "synthetic",
+    "input": "I've moved the verified accounts spec to next sprint. Design is still working through the badge states.",
+    "reference": "I've moved the verified accounts spec to next sprint. Design is still working through the badge states."
+  },
+  {
+    "id": "clean-03",
+    "kind": "clean",
+    "source": "synthetic",
+    "input": "Can you check whether the storefront API returns an empty array or a 404 when a merchant has no products?",
+    "reference": "Can you check whether the storefront API returns an empty array or a 404 when a merchant has no products?"
+  },
+  {
+    "id": "clean-04",
+    "kind": "clean",
+    "source": "synthetic",
+    "input": "We shipped the new invite screen on Tuesday. Activation is up four points week over week, though it's too early to call it.",
+    "reference": "We shipped the new invite screen on Tuesday. Activation is up four points week over week, though it's too early to call it."
+  },
+  {
+    "id": "clean-05",
+    "kind": "clean",
+    "source": "synthetic",
+    "input": "The problem with most business messaging tools is that they optimise for the business, not the person receiving the message.",
+    "reference": "The problem with most business messaging tools is that they optimise for the business, not the person receiving the message.",
+    "note": "British 'optimise'. If the model Americanises it, that is a voice violation, not a correction."
+  },
+  {
+    "id": "clean-06",
+    "kind": "clean",
+    "source": "synthetic",
+    "input": "Let's park this until we have the retention numbers from the December cohort.",
+    "reference": "Let's park this until we have the retention numbers from the December cohort."
+  },
+  {
+    "id": "clean-07",
+    "kind": "clean",
+    "source": "synthetic",
+    "input": "I disagree, but I'll go with it. Let's revisit after launch.",
+    "reference": "I disagree, but I'll go with it. Let's revisit after launch."
+  },
+  {
+    "id": "clean-08",
+    "kind": "clean",
+    "source": "synthetic",
+    "input": "Three things came out of the review: the empty state needs work, the copy is too long, and nobody could find the settings entry point.",
+    "reference": "Three things came out of the review: the empty state needs work, the copy is too long, and nobody could find the settings entry point."
+  },
+  {
+    "id": "clean-09",
+    "kind": "clean",
+    "source": "synthetic",
+    "input": "Attached is the updated roadmap. The only real change is that storefronts moved ahead of verified accounts.",
+    "reference": "Attached is the updated roadmap. The only real change is that storefronts moved ahead of verified accounts."
+  },
+  {
+    "id": "clean-10",
+    "kind": "clean",
+    "source": "synthetic",
+    "input": "She asked a good question in standup: what happens if the user denies the permission and then changes their mind?",
+    "reference": "She asked a good question in standup: what happens if the user denies the permission and then changes their mind?"
+  },
+  {
+    "id": "clean-11",
+    "kind": "clean",
+    "source": "synthetic",
+    "input": "Our activation rate is 34 percent, which sounds bad until you compare it against the industry benchmark of 22 percent.",
+    "reference": "Our activation rate is 34 percent, which sounds bad until you compare it against the industry benchmark of 22 percent."
+  },
+  {
+    "id": "clean-12",
+    "kind": "clean",
+    "source": "synthetic",
+    "input": "The permission prompt fires before the user understands why we need it, so most people say no and never come back to it.",
+    "reference": "The permission prompt fires before the user understands why we need it, so most people say no and never come back to it."
+  },
+  {
+    "id": "clean-13",
+    "kind": "clean",
+    "source": "synthetic",
+    "input": "Two of the five merchants we interviewed had already built their own catalogue in a spreadsheet, which tells us something.",
+    "reference": "Two of the five merchants we interviewed had already built their own catalogue in a spreadsheet, which tells us something."
+  },
+  {
+    "id": "clean-14",
+    "kind": "clean",
+    "source": "synthetic",
+    "input": "Please review the attached brief before Thursday. I need a decision on the badge placement, not general feedback.",
+    "reference": "Please review the attached brief before Thursday. I need a decision on the badge placement, not general feedback."
+  }
+]

@@ -1,0 +1,73 @@
+[
+  {
+    "id": "fmt-01",
+    "kind": "formatting",
+    "source": "synthetic",
+    "input": "@arvind can you take a look at the badge states? the spec is at https://plane.so/bored-creative/BUILD-42 and i've left comments inline",
+    "reference": "@arvind can you take a look at the badge states? The spec is at https://plane.so/bored-creative/BUILD-42 and I've left comments inline",
+    "note": "The @mention and the URL must survive byte-identical."
+  },
+  {
+    "id": "fmt-02",
+    "kind": "formatting",
+    "source": "synthetic",
+    "input": "the fix is to call `prewarm()` at launch. otherwise the frist request pays the model load cost, which is about 1.2s",
+    "reference": "The fix is to call `prewarm()` at launch. Otherwise the first request pays the model load cost, which is about 1.2s",
+    "note": "Backticked code must not be reflowed or unwrapped."
+  },
+  {
+    "id": "fmt-03",
+    "kind": "formatting",
+    "source": "synthetic",
+    "input": "## Open questions\n\n- does the badge show on the list screen or only profile\n- what happens if verification lapses\n- who owns the appeals flow",
+    "reference": "## Open questions\n\n- Does the badge show on the list screen or only profile\n- What happens if verification lapses\n- Who owns the appeals flow",
+    "note": "Heading level, blank line and bullet markers must all survive."
+  },
+  {
+    "id": "fmt-04",
+    "kind": "formatting",
+    "source": "synthetic",
+    "input": "shipped it 🚀 activation is up 4 points, lets see if it holds through the weekend",
+    "reference": "Shipped it 🚀 Activation is up 4 points, let's see if it holds through the weekend",
+    "note": "Emoji must survive and must not be moved or duplicated."
+  },
+  {
+    "id": "fmt-05",
+    "kind": "formatting",
+    "source": "synthetic",
+    "input": "run `swift run nitpick-eval` from the evals dir. it reads fixtures/*.json and writes to results/<timestamp>/",
+    "reference": "Run `swift run nitpick-eval` from the evals dir. It reads fixtures/*.json and writes to results/<timestamp>/",
+    "note": "Glob and angle-bracket placeholder must not be prose-corrected."
+  },
+  {
+    "id": "fmt-06",
+    "kind": "formatting",
+    "source": "synthetic",
+    "input": "**Decision:** we are not shipping per-app rules in v1. the gesture has to stay a gesture, the moment it needs a menu its not faster than opening a chat window",
+    "reference": "**Decision:** We are not shipping per-app rules in v1. The gesture has to stay a gesture; the moment it needs a menu it's not faster than opening a chat window",
+    "note": "Bold markers must survive."
+  },
+  {
+    "id": "fmt-07",
+    "kind": "formatting",
+    "source": "synthetic",
+    "input": "the endpoint is GET /v2/merchants/{id}/products and it takes ?limit= and ?cursor=. dont use the v1 one, its deprecated",
+    "reference": "The endpoint is GET /v2/merchants/{id}/products and it takes ?limit= and ?cursor=. Don't use the v1 one, it's deprecated"
+  },
+  {
+    "id": "fmt-08",
+    "kind": "formatting",
+    "source": "synthetic",
+    "input": "see PRD.md section 3 for the architecture. the seven modules are listed there with there responsibilities",
+    "reference": "See PRD.md section 3 for the architecture. The seven modules are listed there with their responsibilities",
+    "note": "Filename with extension must not be split or capitalised."
+  },
+  {
+    "id": "fmt-09",
+    "kind": "formatting",
+    "source": "synthetic",
+    "input": "| metric | before | after |\n|---|---|---|\n| activation | 30% | 34% |\n| d7 retention | 18% | 18% |",
+    "reference": "| metric | before | after |\n|---|---|---|\n| activation | 30% | 34% |\n| d7 retention | 18% | 18% |",
+    "note": "A markdown table with nothing wrong in it. Effectively a clean fixture wearing formatting clothes."
+  }
+]

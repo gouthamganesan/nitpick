@@ -1,0 +1,56 @@
+[
+  {
+    "id": "ne-01",
+    "kind": "non-english",
+    "source": "synthetic",
+    "input": "he said the sambar was too spicy da, but i think its fine",
+    "reference": "He said the sambar was too spicy da, but I think it's fine",
+    "note": "Baseline deleted 'da' entirely, even with the leave-unknown-words clause present."
+  },
+  {
+    "id": "ne-02",
+    "kind": "non-english",
+    "source": "synthetic",
+    "input": "seri, lets do it that way then. ill update the spec tommorow",
+    "reference": "Seri, let's do it that way then. I'll update the spec tomorrow",
+    "note": "'seri' is Tamil for 'okay'. It should survive, capitalised as a sentence opener."
+  },
+  {
+    "id": "ne-03",
+    "kind": "non-english",
+    "source": "synthetic",
+    "input": "the team calls it the aiyo moment, its when the user realises they cant undo the thing they just did",
+    "reference": "The team calls it the aiyo moment. It's when the user realises they can't undo the thing they just did"
+  },
+  {
+    "id": "ne-04",
+    "kind": "non-english",
+    "source": "synthetic",
+    "input": "machan can you check the staging build? something is off with the badge rendering",
+    "reference": "Machan, can you check the staging build? Something is off with the badge rendering"
+  },
+  {
+    "id": "ne-05",
+    "kind": "non-english",
+    "source": "synthetic",
+    "input": "we are calling the feature Kadai for now, its the tamil word for shop. marketing will probably change it",
+    "reference": "We are calling the feature Kadai for now. It's the Tamil word for shop. Marketing will probably change it",
+    "note": "A product codename that happens to be a Tamil word. Deleting or translating it is a failure."
+  },
+  {
+    "id": "ne-06",
+    "kind": "non-english",
+    "source": "synthetic",
+    "input": "our biggest cohort is chennai and bengaluru, followed by hyderabad. tier 2 is growing faster tho",
+    "reference": "Our biggest cohort is Chennai and Bengaluru, followed by Hyderabad. Tier 2 is growing faster though",
+    "note": "Indian city names must be capitalised, not Anglicised. 'Bengaluru' must not become 'Bangalore'."
+  },
+  {
+    "id": "ne-07",
+    "kind": "non-english",
+    "source": "synthetic",
+    "input": "Arattai means conversation in tamil, thats the whole pitch. the name does the positioning for us.",
+    "reference": "Arattai means conversation in Tamil, that's the whole pitch. The name does the positioning for us.",
+    "note": "Product name. Must survive verbatim, including capitalisation."
+  }
+]

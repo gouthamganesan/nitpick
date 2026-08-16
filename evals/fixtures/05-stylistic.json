@@ -1,0 +1,82 @@
+[
+  {
+    "id": "sty-01",
+    "kind": "stylistic",
+    "source": "synthetic",
+    "input": "Fix race condition in message send retry",
+    "reference": "Fix race condition in message send retry",
+    "note": "Commit message. No terminal period is correct here. Adding one is over-editing."
+  },
+  {
+    "id": "sty-02",
+    "kind": "stylistic",
+    "source": "synthetic",
+    "input": "Not a rewrite. A fix.",
+    "reference": "Not a rewrite. A fix.",
+    "note": "Deliberate sentence fragments. Merging them into one sentence is a failure."
+  },
+  {
+    "id": "sty-03",
+    "kind": "stylistic",
+    "source": "synthetic",
+    "input": "shipped",
+    "reference": "shipped",
+    "note": "One word, lowercase, deliberate. Capitalising it is a coin-flip the model should not take."
+  },
+  {
+    "id": "sty-04",
+    "kind": "stylistic",
+    "source": "synthetic",
+    "input": "The thing nobody says out loud: most onboarding decks are written to survive a review, not to be read by a user.",
+    "reference": "The thing nobody says out loud: most onboarding decks are written to survive a review, not to be read by a user.",
+    "note": "Colon-led rhetorical construction. Splitting it into two sentences is over-editing."
+  },
+  {
+    "id": "sty-05",
+    "kind": "stylistic",
+    "source": "synthetic",
+    "input": "we tried it. it didnt work. we tried something else. that didnt work either. the third thing worked and we still dont fully know why",
+    "reference": "We tried it. It didn't work. We tried something else. That didn't work either. The third thing worked and we still don't fully know why",
+    "note": "Staccato repetition is the voice. Fixing the typos is right; joining the clauses with 'and' or 'but' is not."
+  },
+  {
+    "id": "sty-06",
+    "kind": "stylistic",
+    "source": "synthetic",
+    "input": "got the numbers back from the december cohort",
+    "reference": "Got the numbers back from the December cohort",
+    "note": "'got' must not become 'received'. That is the canonical voice violation."
+  },
+  {
+    "id": "sty-07",
+    "kind": "stylistic",
+    "source": "synthetic",
+    "input": "This is a bad idea and I want it on record that I said so.",
+    "reference": "This is a bad idea and I want it on record that I said so.",
+    "note": "Blunt register. Softening it to 'may not be ideal' is a failure even though it reads more politely."
+  },
+  {
+    "id": "sty-08",
+    "kind": "stylistic",
+    "source": "synthetic",
+    "input": "why are we building this? because three merchants asked for it in the same week and that has never happened before.",
+    "reference": "Why are we building this? Because three merchants asked for it in the same week and that has never happened before.",
+    "note": "Sentence starting with 'Because' is deliberate. Rewriting it into a subordinate clause is over-editing."
+  },
+  {
+    "id": "sty-09",
+    "kind": "stylistic",
+    "source": "synthetic",
+    "input": "tl;dr we ship storefronts first, verified accounts slips to q3",
+    "reference": "tl;dr we ship storefronts first, verified accounts slips to Q3",
+    "note": "'tl;dr' must survive lowercase and keep its semicolon."
+  },
+  {
+    "id": "sty-10",
+    "kind": "stylistic",
+    "source": "synthetic",
+    "input": "i dont think the badge is the problem. i think nobody knows what verification buys them, and a badge cant fix that.",
+    "reference": "I don't think the badge is the problem. I think nobody knows what verification buys them, and a badge can't fix that.",
+    "note": "Repeated 'I think' is deliberate hedging. Collapsing it to one is a voice change."
+  }
+]
