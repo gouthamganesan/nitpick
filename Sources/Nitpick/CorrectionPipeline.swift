@@ -113,6 +113,9 @@ final class CorrectionPipeline {
         case Corrector.Failure.refused:
             fail("The model declined this text", near: bounds)
 
+        case Corrector.Failure.truncated(let from, let to):
+            fail("Model dropped text (\(from) to \(to)), nothing changed", near: bounds)
+
         default:
             fail("Correction failed", near: bounds)
         }

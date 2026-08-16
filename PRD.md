@@ -6,6 +6,12 @@ A free local-AI replacement for Raycast's Quick Fix AI, which is the tool this i
 
 The name is honest about scope. It fixes small errors, it does not rewrite you.
 
+**Scope narrowed 2026-08-16, and it cuts deeper than it looks.** Nitpick is for **short text**: Slack messages to the team, Plane work-item comments, clarifying notes, quick replies, commit messages. Typical input is 5 to 25 words. It is explicitly not for documents or long-form writing.
+
+And the task is **spelling, grammar and punctuation only**. "Light clarity" is gone, because that is precisely the licence that lets a 3B model rewrite a sentence it was asked to correct. The reason to use a model at all rather than mechanical rules is forward-looking, keeping the on-device substrate available for later work, not because the MVP needs judgment.
+
+Target: **10 out of 10 errors fixed.** Measured at 6 in 10 as of 2026-08-16, though against a deliberately adversarial fixture set including 1,900-character documents, so the real distribution should score much higher.
+
 > The repo folder is still `double-tap`. That rename happens last, after the first push, so it doesn't break paths mid-build. Everything else already says Nitpick.
 
 ---
@@ -17,7 +23,8 @@ The name is honest about scope. It fixes small errors, it does not rewrite you.
 | Name | Nitpick. Bundle id becomes `com.gouthamg.nitpick` at the rename step. |
 | Replace flow | Fire-and-forget. Text is swapped in place, no confirmation. Recovery is Cmd+Z. |
 | Write-back | **Paste first, AX write only as fallback.** Reversed after review, see below. |
-| Edit scope | Mechanical fixes plus light clarity. Never changes vocabulary, register, or voice. |
+| Edit scope | **Spelling, grammar and punctuation only.** Never rephrases, never changes vocabulary, register, or voice. |
+| Input shape | Short text, 5 to 25 words. Messages, comments, notes. Not documents. |
 | Empty selection | Select-all **only** if the Accessibility API confirms the focused element is an editable text field. Otherwise abort. |
 | Progress feedback | **Floating panel near the caret**, not the menu bar. Added after review. |
 | Clipboard | Captured text marked `org.nspasteboard.TransientType` so it never enters clipboard history. Restored at full fidelity ~190ms after capture. |
@@ -115,7 +122,9 @@ sequenceDiagram
 
 **Synthetic keystrokes go to the pid, not the session.** `CGEvent.postToPid()` sends Cmd+A, Cmd+C and Cmd+V straight to the focused process. Events posted at session or HID level pass through every other app's event taps on the way, so they can trigger someone else's global hotkey or be swallowed by a tap ahead of ours. Posting to the pid avoids both. `FocusInspector` already looks up the focused app, so the pid is free.
 
-**The on-device model has a 4096-token context window** shared between prompt and response. A correction task roughly doubles token count, so input is hard-capped at **4000 characters**. Above that we abort rather than truncate, because silently correcting half a paragraph is worse than doing nothing.
+**The on-device model has a 4096-token context window** shared between prompt and response, so input is hard-capped at 4000 characters. Under the narrowed scope this is a guard rail rather than a headline constraint: a 25-word message is nowhere near it, and the cap now exists to stop a stray Cmd+A in a large document, not to shape everyday use.
+
+**It also does not protect against the truncation bug**, which is the more important point. See the failure modes table.
 
 ### What Raycast actually does, measured
 
@@ -205,6 +214,10 @@ The system instructions are the actual product. They live in exactly one file, `
 
 **This is a starting point, not a spec.** It gets chosen by the eval suite, not by reading it and nodding.
 
+**The quoted text above is the shipping file as of now, and it is already out of date with the scope.** "Fix genuinely awkward phrasing" is exactly the clause the narrowing removes, since it is what gives a 3B model licence to rewrite rather than correct. A prompt bakeoff against a 200-fixture short-message dataset is choosing the replacement, and `prompt/correction-instructions.md` is owned by that workstream while it runs. This file is quoted rather than edited so the two never silently disagree.
+
+One implementation note carried forward: one candidate uses a **two-field `@Generable` struct**, with a `scan` field declared before `corrected` as a chain-of-thought channel, since guided generation fills fields in declaration order. If it wins, `Corrector` needs the struct change and not just new prompt text.
+
 An earlier draft ended with "Leave any word you do not recognise exactly as written." Removed 2026-08-16 on Goutham's call, as over-constraining for a 3B model. The eval suite keeps the old wording as a candidate so the cost of removing it becomes a number rather than a guess.
 
 **Known unresolved: the model deletes words it does not recognise.** The evals session measured it dropping "da" from a test sentence *while the protective clause was still present*, so this is a model behaviour rather than a prompt gap. It violates "do not add or remove content" regardless of language, which makes it a correctness bug, not only a Tanglish problem. Tracked against BUILD-51 and BUILD-58.
@@ -241,6 +254,7 @@ Every one of these leaves your original text intact. All of them now surface in 
 | Selection is empty or whitespace | Silent no-op. |
 | Input over 4000 characters | Panel reports the length. |
 | Model guardrail refusal | Panel says refused, text untouched, logged so the trigger can be inspected. |
+| **Model truncates the input** | Caught and refused. See below. |
 | Model returns identical text | Silent no-op, skip the replace entirely. |
 | Paste fails | Pasteboard restored, panel reports it. |
 | Event tap disabled by the system | Auto re-enable, log it. |
@@ -248,6 +262,16 @@ Every one of these leaves your original text intact. All of them now surface in 
 **Turning Apple Intelligence on:** System Settings, Apple Intelligence & Siri, toggle it on. First enable downloads several GB and takes a while. **No API can do this for an app**, so the most Nitpick can do is deep-link to that pane and tell you what to press. Verified on this machine 2026-08-16: it was off, and after enabling, `SystemLanguageModel.default` reports available across 23 locales.
 
 Guardrail refusals on innocuous text are a **known characteristic of the on-device model** and the most likely source of confusing behaviour in daily use. The eval suite tracks the rate; the adapter roadmap item is the real fix.
+
+### Two measured model failures that are not the prompt's fault
+
+Both reproduced identically across every candidate prompt tested, so neither is fixable by wording.
+
+**Silent truncation.** A 1,964-character input came back as 126 characters: it corrected the first sentence and discarded the rest. The output was fluent, so nothing looked wrong, and it sits well under the 4,000 character cap, which is why the cap is no defence. **This one is now guarded in `Corrector`**: if the correction is under 60% of the input length and at least 12 characters shorter, it is refused outright and the text is left alone. Losing a paragraph silently is the single worst thing this tool could do, and a loud refusal beats it every time.
+
+**Silent deletion.** Given "The clause you told me to remove is wining - arguable." it returned "The clause you told me to remove is arguable." One word gone, result perfectly fluent. This is the same behaviour as the "da" deletion behind BUILD-60, and it matters far more now that short text is the whole product, since one dropped word out of twelve is a much larger share of the meaning.
+
+**Deliberately not guarded.** Any length heuristic tight enough to catch a one-word drop also fires on legitimate corrections that merge or remove words, such as collapsing a doubled "the". Catching it belongs to the prompt and the eval suite, not to a length check pretending it can tell the difference. Guarding it badly would trade a rare silent failure for a frequent false refusal.
 
 ---
 
