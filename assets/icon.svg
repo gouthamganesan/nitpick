@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="Nitpick app icon">
+  <defs>
+    <linearGradient id="keytop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b303a"/>
+      <stop offset="0.55" stop-color="#1e222a"/>
+      <stop offset="1" stop-color="#15181d"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="0.25" stop-color="#ffffff" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="glyph" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6f8fa"/>
+      <stop offset="1" stop-color="#d5dbe2"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Keycap squircle: centre 824x824 of the 1024 canvas, transparent padding around it -->
+  <rect x="100" y="100" width="824" height="824" rx="186" fill="url(#keytop)"/>
+  <!-- Rim light: bright top edge, dark bottom edge, so it reads as a physical keytop -->
+  <rect x="102" y="102" width="820" height="820" rx="184" fill="none" stroke="url(#rim)" stroke-width="4"/>
+  <!-- Faint inner bevel highlight -->
+  <rect x="128" y="128" width="768" height="768" rx="162" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="3"/>
+
+  <!-- Shift arrow, filled for small-size legibility -->
+  <path d="M512 252 L730 470 L618 470 L618 610 L406 610 L406 470 L294 470 Z"
+        fill="url(#glyph)" stroke-linejoin="round"/>
+
+  <!-- Red spellcheck squiggle where the key label would be: two full waves, thick enough to survive 16px -->
+  <path d="M332 716 q45 -84 90 0 t90 0 t90 0 t90 0"
+        fill="none" stroke="#e4584c" stroke-width="48" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
