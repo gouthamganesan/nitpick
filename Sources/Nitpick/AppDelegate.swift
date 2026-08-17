@@ -22,9 +22,15 @@ final class AppDelegate: NSObject, NSApplicationDelegate, ObservableObject {
     @Published private(set) var status: Status = .idle
 
     private let pipeline = CorrectionPipeline()
-    private lazy var hotkey = HotkeyMonitor { [weak self] in
-        Task { @MainActor in await self?.pipeline.run() }
-    }
+    private lazy var hotkey: HotkeyMonitor = {
+        let monitor = HotkeyMonitor { [weak self] in
+            Task { @MainActor in await self?.pipeline.run() }
+        }
+        monitor.onKeystroke = { [weak self] in
+            self?.pipeline.handleKeystroke()
+        }
+        return monitor
+    }()
 
     func applicationDidFinishLaunching(_ notification: Notification) {
         pipeline.onStatusChange = { [weak self] newStatus in

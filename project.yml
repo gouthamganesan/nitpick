@@ -22,7 +22,6 @@ settings:
     CODE_SIGN_STYLE: Manual
     CODE_SIGN_IDENTITY: "Nitpick Local Signing"
     DEVELOPMENT_TEAM: ""
-    ENABLE_HARDENED_RUNTIME: YES
 
     # Xcode 16+ splits Debug builds into an executable plus a .debug.dylib to
     # support previews and hot reload. Under a self-signed certificate the two
@@ -35,6 +34,16 @@ settings:
     # require an unsandboxed process, which also rules out the Mac App Store.
     ENABLE_APP_SANDBOX: NO
 
+  configs:
+    # Hardened runtime is a notarisation requirement, not a development one, and it
+    # actively breaks local testing: it refuses to load any bundle whose Team ID does
+    # not match the host's, and a self-signed certificate has no Team ID at all. So a
+    # self-signed app cannot load its own self-signed test bundle. Release keeps it.
+    Debug:
+      ENABLE_HARDENED_RUNTIME: NO
+    Release:
+      ENABLE_HARDENED_RUNTIME: YES
+
 targets:
   Nitpick:
     type: application
@@ -46,9 +55,29 @@ targets:
       # inline this text into Swift; two copies drift.
       - path: prompt/correction-instructions.md
         buildPhase: resources
+      # Compiled from assets/icon.svg by `make icon`. Committed so a clone can build
+      # without needing the rasterising toolchain.
+      - path: assets/AppIcon.icns
+        buildPhase: resources
     settings:
       base:
         PRODUCT_NAME: Nitpick
-        PRODUCT_BUNDLE_IDENTIFIER: com.gouthamg.doubletap
+        PRODUCT_BUNDLE_IDENTIFIER: com.gouthamg.nitpick
         INFOPLIST_FILE: Sources/Nitpick/Info.plist
         GENERATE_INFOPLIST_FILE: NO
+
+  NitpickTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - path: Tests
+    dependencies:
+      - target: Nitpick
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.gouthamg.nitpick.tests
+        GENERATE_INFOPLIST_FILE: YES
+        # The correction path is pure and synchronous now, so the tests do not need
+        # to launch the app. They only need its types.
+        BUNDLE_LOADER: $(TEST_HOST)
+        TEST_HOST: $(BUILT_PRODUCTS_DIR)/Nitpick.app/Contents/MacOS/Nitpick

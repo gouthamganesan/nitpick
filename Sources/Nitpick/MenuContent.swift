@@ -6,8 +6,12 @@ struct MenuContent: View {
 
         Divider()
 
-        SettingsLink {
-            Text("Settings…")
+        // Not SettingsLink. Nitpick is an accessory app (LSUIElement), so it is never
+        // the active app, and the Settings window opens behind whatever the user is
+        // looking at — which reads as the menu item doing nothing at all. Activating
+        // first is what makes it appear.
+        Button("Settings…") {
+            openSettings()
         }
         .keyboardShortcut(",", modifiers: .command)
 
@@ -17,6 +21,10 @@ struct MenuContent: View {
             NSApplication.shared.terminate(nil)
         }
         .keyboardShortcut("q", modifiers: .command)
+    }
+
+    private func openSettings() {
+        SettingsWindowController.shared.show()
     }
 
     /// Lead with whatever is actually blocking, because that is the only reason

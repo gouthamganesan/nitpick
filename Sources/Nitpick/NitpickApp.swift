@@ -11,8 +11,7 @@ struct NitpickApp: App {
             Image(systemName: delegate.status.symbolName)
         }
 
-        Settings {
-            SettingsView()
-        }
+        // No `Settings` scene. It does not create a window in an LSUIElement app;
+        // see SettingsWindowController for the measurement behind that.
     }
 }

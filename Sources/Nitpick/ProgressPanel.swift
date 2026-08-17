@@ -11,13 +11,32 @@ import SwiftUI
 @MainActor
 final class ProgressPanel {
 
+    struct Rating: Equatable {
+        let input: String
+        let output: String
+        let appName: String
+        let ms: Int
+    }
+
     enum State: Equatable {
         case working
         case failed(String)
+        /// Correction landed. Offers thumbs so the pair can become training data.
+        case rate(Rating)
     }
 
-    /// How long an error sits there before dismissing itself.
     private static let errorDuration = Duration.seconds(3)
+
+    /// How long the thumbs stay clickable.
+    ///
+    /// Long enough to click deliberately, short enough that it never sits in the way.
+    /// It is also cancelled the moment the user types, which is the more important
+    /// half: carrying on writing should make it vanish instantly.
+    private static let rateDuration = Duration.seconds(4)
+
+    /// Longer than every pipeline deadline combined, so it only fires when something
+    /// has genuinely gone wrong rather than merely slow.
+    private static let workingWatchdog = Duration.seconds(15)
 
     private var panel: NSPanel?
     private var dismissTask: Task<Void, Never>?
@@ -26,24 +45,66 @@ final class ProgressPanel {
         dismissTask?.cancel()
 
         let panel = existingOrNewPanel()
-        panel.contentView = NSHostingView(rootView: PanelContent(state: state))
+
+        // Click-through during the spinner, clickable only once there is something to
+        // click. Getting this backwards would eat clicks in the app underneath while
+        // the user is mid-sentence.
+        panel.ignoresMouseEvents = !state.isInteractive
+
+        let content = PanelContent(state: state) { [weak self] rating, verdict in
+            FeedbackStore.record(
+                input: rating.input,
+                output: rating.output,
+                verdict: verdict,
+                appName: rating.appName,
+                elapsedMS: rating.ms
+            )
+            self?.dismiss()
+        }
+
+        panel.contentView = NSHostingView(rootView: content)
         panel.setContentSize(panel.contentView?.fittingSize ?? CGSize(width: 120, height: 34))
         panel.setFrameOrigin(origin(near: selectionBounds, size: panel.frame.size))
         panel.orderFrontRegardless()
 
-        if case .failed = state {
+        switch state {
+        case .working:
+            // Backstop only. The pipeline puts its own deadline on the model call, so
+            // this should never fire. It exists because a spinner that never clears is
+            // the most visible way this tool can look broken, and a backstop that
+            // never fires costs nothing.
             dismissTask = Task { [weak self] in
-                try? await Task.sleep(for: Self.errorDuration)
+                try? await Task.sleep(for: Self.workingWatchdog)
                 guard !Task.isCancelled else { return }
+                Log.pipeline.error("watchdog cleared a stuck spinner, pipeline did not finish")
                 self?.dismiss()
             }
+        case .failed:
+            scheduleDismiss(after: Self.errorDuration)
+        case .rate:
+            scheduleDismiss(after: Self.rateDuration)
         }
+    }
+
+    /// Called on any keystroke. Carrying on typing should clear the panel at once.
+    func dismissIfRating() {
+        guard panel?.isVisible == true, panel?.ignoresMouseEvents == false else { return }
+        dismiss()
     }
 
     func dismiss() {
         dismissTask?.cancel()
         dismissTask = nil
+        panel?.ignoresMouseEvents = true
         panel?.orderOut(nil)
+    }
+
+    private func scheduleDismiss(after duration: Duration) {
+        dismissTask = Task { [weak self] in
+            try? await Task.sleep(for: duration)
+            guard !Task.isCancelled else { return }
+            self?.dismiss()
+        }
     }
 
     private func existingOrNewPanel() -> NSPanel {
@@ -59,10 +120,14 @@ final class ProgressPanel {
         panel.isOpaque = false
         panel.backgroundColor = .clear
         panel.hasShadow = true
-        // Never steal focus or clicks. The user is mid-sentence in another app.
-        panel.ignoresMouseEvents = true
         panel.isFloatingPanel = true
         panel.hidesOnDeactivate = false
+
+        // The panel must never take focus. Clicking a thumb has to leave the cursor in
+        // the text field the user just corrected; if Nitpick activates, the whole
+        // fire-and-forget flow breaks and they have to click back into their sentence.
+        panel.becomesKeyOnlyIfNeeded = true
+
         panel.collectionBehavior = [.canJoinAllSpaces, .stationary, .ignoresCycle, .fullScreenAuxiliary]
 
         self.panel = panel
@@ -83,17 +148,13 @@ final class ProgressPanel {
         }
 
         let flippedY = primary.frame.height - (bounds.origin.y + bounds.height)
-        let proposed = CGPoint(x: bounds.origin.x, y: flippedY - size.height - 8)
-        return clamped(proposed, size: size)
+        return clamped(CGPoint(x: bounds.origin.x, y: flippedY - size.height - 8), size: size)
     }
 
-    /// Keep it on whichever screen it lands on, so a selection near an edge does not
-    /// push the panel off it.
     private func clamped(_ point: CGPoint, size: CGSize) -> CGPoint {
         let rect = CGRect(origin: point, size: size)
         let screen = NSScreen.screens.first { $0.frame.intersects(rect) } ?? NSScreen.main
         guard let visible = screen?.visibleFrame else { return point }
-
         return CGPoint(
             x: min(max(point.x, visible.minX + 4), visible.maxX - size.width - 4),
             y: min(max(point.y, visible.minY + 4), visible.maxY - size.height - 4)
@@ -101,8 +162,16 @@ final class ProgressPanel {
     }
 }
 
+private extension ProgressPanel.State {
+    var isInteractive: Bool {
+        if case .rate = self { return true }
+        return false
+    }
+}
+
 private struct PanelContent: View {
     let state: ProgressPanel.State
+    let onRate: (ProgressPanel.Rating, FeedbackStore.Verdict) -> Void
 
     var body: some View {
         HStack(spacing: 7) {
@@ -112,10 +181,21 @@ private struct PanelContent: View {
                     .controlSize(.small)
                     .scaleEffect(0.7)
                 Text("Fixing")
+
             case .failed(let message):
                 Image(systemName: "exclamationmark.triangle.fill")
                     .foregroundStyle(.orange)
                 Text(message)
+
+            case .rate(let rating):
+                Image(systemName: "checkmark.circle.fill")
+                    .foregroundStyle(.green)
+                ThumbButton(symbol: "hand.thumbsup", help: "Good correction") {
+                    onRate(rating, .up)
+                }
+                ThumbButton(symbol: "hand.thumbsdown", help: "Bad correction") {
+                    onRate(rating, .down)
+                }
             }
         }
         .font(.system(size: 12, weight: .medium))
@@ -123,5 +203,24 @@ private struct PanelContent: View {
         .padding(.vertical, 7)
         .background(.regularMaterial, in: Capsule())
         .fixedSize()
+    }
+}
+
+private struct ThumbButton: View {
+    let symbol: String
+    let help: String
+    let action: () -> Void
+
+    @State private var hovering = false
+
+    var body: some View {
+        Button(action: action) {
+            Image(systemName: hovering ? "\(symbol).fill" : symbol)
+                .frame(width: 18, height: 18)
+                .contentShape(Rectangle())
+        }
+        .buttonStyle(.plain)
+        .onHover { hovering = $0 }
+        .help(help)
     }
 }

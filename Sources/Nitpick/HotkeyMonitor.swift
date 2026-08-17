@@ -22,6 +22,12 @@ final class HotkeyMonitor {
     private var lastShiftDown: ContinuousClock.Instant?
     private let onTrigger: () -> Void
 
+    /// Fired on any ordinary keystroke. Used to clear the feedback panel the instant
+    /// the user carries on typing, which is what keeps it from ever being in the way.
+    /// Reuses the tap we already hold rather than adding a second monitor, because a
+    /// background utility should not cost two event taps to do one job.
+    var onKeystroke: (() -> Void)?
+
     /// Right shift, as opposed to keycode 56 for the left one.
     private static let rightShiftKeycode: Int64 = 60
 
@@ -101,6 +107,7 @@ final class HotkeyMonitor {
         // gesturing.
         if type == .keyDown {
             lastShiftDown = nil
+            onKeystroke?()
             return
         }
 
