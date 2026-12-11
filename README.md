@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Nitpick — double-tap right shift, fix your text" width="100%">
+<img src="docs/banner.png" alt="Nitpick — double-tap right shift, typos fixed in place on your Mac" width="100%">
 
 <br><br>
 
@@ -102,6 +102,7 @@ Then grant Accessibility: click the menu bar icon → Settings → **Ask for per
 | `make icon` | Rebuild `AppIcon.icns` from `assets/icon.svg` |
 | `make identity` | Create the local signing certificate (once per machine) |
 | `make check` | Show the signature and designated requirement |
+| `docs/banner/render.sh` | Rebuild `docs/banner.png` from its HTML source (needs Chrome) |
 
 Watch it work:
 
@@ -180,6 +181,7 @@ There is no network code in this repository, no API key, no telemetry, no analyt
 - **Undo is occasionally two Cmd+Z presses** on the select-all path, where some apps record the selection change as its own undo step
 - **Cannot be sandboxed**, so it will never be on the Mac App Store. `CGEventTap` and the Accessibility API both require an unsandboxed process
 - **Changing the bundle identifier resets the Accessibility grant**, because macOS keys it to bundle id plus signature
+- **The menu and Settings still report Apple Intelligence status**, left over from the model-based design. Corrections never use it, so "Still downloading" there changes nothing
 
 ## Evals
 
@@ -190,6 +192,8 @@ The fixtures are synthetic, which is a real limitation: a tool tuned on invented
 ## Credits
 
 Modelled on [Raycast](https://raycast.com)'s Quick Fix AI, which is the tool this set out to replace. Built on [`NSSpellChecker`](https://developer.apple.com/documentation/appkit/nsspellchecker), which has been in macOS the whole time.
+
+The banner pairs a generated keycap photograph with type and marks laid out in HTML; both live in [`docs/banner/`](docs/banner/). The Apple, Swift and Xcode marks come from [Simple Icons](https://simpleicons.org).
 
 Not affiliated with or endorsed by Apple or Raycast. All trademarks belong to their owners.
 

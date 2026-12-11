@@ -20,3 +20,6 @@ xcuserdata/
 *.mobileprovision
 
 .DS_Store
+
+# Node tooling for the Harper/Ollama proof-of-concept under evals/
+node_modules/
