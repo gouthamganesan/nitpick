@@ -1,0 +1,379 @@
+[
+  {
+    "id": "clean-101",
+    "kind": "punctuation",
+    "source": "synthetic",
+    "input": "the merchant dashboard numbers look right to me, shipping the fix today",
+    "reference": "The merchant dashboard numbers look right to me, shipping the fix today.",
+    "note": "Reclassified from clean 2026-08-16: missing terminal punctuation is an error."
+  },
+  {
+    "id": "clean-102",
+    "kind": "clean",
+    "source": "synthetic",
+    "input": "Activation for the Coimbatore cohort is up 12% week on week.",
+    "reference": "Activation for the Coimbatore cohort is up 12% week on week."
+  },
+  {
+    "id": "clean-103",
+    "kind": "punctuation",
+    "source": "synthetic",
+    "input": "let's hold the storefront rollout until Priya signs off",
+    "reference": "Let's hold the storefront rollout until Priya signs off.",
+    "note": "Reclassified from clean 2026-08-16: missing terminal punctuation is an error."
+  },
+  {
+    "id": "clean-104",
+    "kind": "clean",
+    "source": "synthetic",
+    "input": "Did we ever decide on the badge colour for verified merchants?",
+    "reference": "Did we ever decide on the badge colour for verified merchants?",
+    "note": "British spelling colour must not become color"
+  },
+  {
+    "id": "clean-105",
+    "kind": "punctuation",
+    "source": "synthetic",
+    "input": "standup moved to 10:30 tomorrow",
+    "reference": "Standup moved to 10:30 tomorrow.",
+    "note": "lowercase start and no terminal punctuation are chat voice Reclassified from clean 2026-08-16: missing terminal punctuation is an error."
+  },
+  {
+    "id": "clean-106",
+    "kind": "clean",
+    "source": "synthetic",
+    "input": "The catalogue import failed twice on staging. Looking into it now.",
+    "reference": "The catalogue import failed twice on staging. Looking into it now."
+  },
+  {
+    "id": "clean-107",
+    "kind": "punctuation",
+    "source": "synthetic",
+    "input": "not a blocker, just flagging",
+    "reference": "Not a blocker, just flagging.",
+    "note": "deliberate fragment Reclassified from clean 2026-08-16: missing terminal punctuation is an error."
+  },
+  {
+    "id": "clean-108",
+    "kind": "clean",
+    "source": "synthetic",
+    "input": "Arvind's mockups are in the shared folder.",
+    "reference": "Arvind's mockups are in the shared folder."
+  },
+  {
+    "id": "clean-109",
+    "kind": "clean",
+    "source": "synthetic",
+    "input": "I'd prioritise the onboarding drop-off over the badge work this sprint.",
+    "reference": "I'd prioritise the onboarding drop-off over the badge work this sprint.",
+    "note": "prioritise stays British"
+  },
+  {
+    "id": "clean-110",
+    "kind": "punctuation",
+    "source": "synthetic",
+    "input": "works on my machine, which obviously means nothing",
+    "reference": "Works on my machine, which obviously means nothing.",
+    "note": "Reclassified from clean 2026-08-16: missing terminal punctuation is an error."
+  },
+  {
+    "id": "clean-111",
+    "kind": "clean",
+    "source": "synthetic",
+    "input": "The funnel narrows hardest between OTP and profile setup.",
+    "reference": "The funnel narrows hardest between OTP and profile setup."
+  },
+  {
+    "id": "clean-112",
+    "kind": "punctuation",
+    "source": "synthetic",
+    "input": "agreed, let's park it for now",
+    "reference": "Agreed, let's park it for now.",
+    "note": "Reclassified from clean 2026-08-16: missing terminal punctuation is an error."
+  },
+  {
+    "id": "clean-113",
+    "kind": "clean",
+    "source": "synthetic",
+    "input": "Retention for the March cohort crossed 40% yesterday.",
+    "reference": "Retention for the March cohort crossed 40% yesterday."
+  },
+  {
+    "id": "clean-114",
+    "kind": "punctuation",
+    "source": "synthetic",
+    "input": "sounds good, will do",
+    "reference": "Sounds good, will do.",
+    "note": "Reclassified from clean 2026-08-16: missing terminal punctuation is an error."
+  },
+  {
+    "id": "clean-115",
+    "kind": "clean",
+    "source": "synthetic",
+    "input": "The Hyderabad merchants prefer catalogue-first onboarding, per Karthik's notes.",
+    "reference": "The Hyderabad merchants prefer catalogue-first onboarding, per Karthik's notes."
+  },
+  {
+    "id": "clean-116",
+    "kind": "clean",
+    "source": "synthetic",
+    "input": "Rolling back. The crash rate doubled after the 4.2 release.",
+    "reference": "Rolling back. The crash rate doubled after the 4.2 release."
+  },
+  {
+    "id": "clean-117",
+    "kind": "punctuation",
+    "source": "synthetic",
+    "input": "no strong opinion here, your call",
+    "reference": "No strong opinion here, your call.",
+    "note": "Reclassified from clean 2026-08-16: missing terminal punctuation is an error."
+  },
+  {
+    "id": "clean-118",
+    "kind": "clean",
+    "source": "synthetic",
+    "input": "We optimised the image upload path and cold start dropped by 300ms.",
+    "reference": "We optimised the image upload path and cold start dropped by 300ms.",
+    "note": "optimised stays British"
+  },
+  {
+    "id": "clean-119",
+    "kind": "clean",
+    "source": "synthetic",
+    "input": "Three merchants churned this week, all citing payout delays.",
+    "reference": "Three merchants churned this week, all citing payout delays."
+  },
+  {
+    "id": "clean-120",
+    "kind": "punctuation",
+    "source": "synthetic",
+    "input": "please do the needful on the payout escalation",
+    "reference": "Please do the needful on the payout escalation.",
+    "note": "standard Indian English idiom, must not be rewritten Reclassified from clean 2026-08-16: missing terminal punctuation is an error."
+  },
+  {
+    "id": "clean-121",
+    "kind": "punctuation",
+    "source": "synthetic",
+    "input": "let's prepone the review to Wednesday since Ajith is travelling Thursday",
+    "reference": "Let's prepone the review to Wednesday since Ajith is travelling Thursday.",
+    "note": "prepone is standard Indian English; travelling stays British Reclassified from clean 2026-08-16: missing terminal punctuation is an error."
+  },
+  {
+    "id": "clean-122",
+    "kind": "clean",
+    "source": "synthetic",
+    "input": "Karthik is out till Thursday, so the review moves to Friday.",
+    "reference": "Karthik is out till Thursday, so the review moves to Friday.",
+    "note": "till is correct, not an abbreviation of until"
+  },
+  {
+    "id": "clean-123",
+    "kind": "punctuation",
+    "source": "synthetic",
+    "input": "this is the third time staging has gone down today",
+    "reference": "This is the third time staging has gone down today.",
+    "note": "Reclassified from clean 2026-08-16: missing terminal punctuation is an error."
+  },
+  {
+    "id": "clean-124",
+    "kind": "clean",
+    "source": "synthetic",
+    "input": "Adish raised a fair point about the empty state. We never defined it.",
+    "reference": "Adish raised a fair point about the empty state. We never defined it."
+  },
+  {
+    "id": "clean-125",
+    "kind": "punctuation",
+    "source": "synthetic",
+    "input": "shipping at 6pm IST unless someone objects",
+    "reference": "Shipping at 6pm IST unless someone objects.",
+    "note": "Reclassified from clean 2026-08-16: missing terminal punctuation is an error."
+  },
+  {
+    "id": "clean-126",
+    "kind": "clean",
+    "source": "synthetic",
+    "input": "The A/B test needs another week to reach significance.",
+    "reference": "The A/B test needs another week to reach significance."
+  },
+  {
+    "id": "clean-127",
+    "kind": "clean",
+    "source": "synthetic",
+    "input": "I'll take the Bengaluru merchant calls; someone else grab Chennai?",
+    "reference": "I'll take the Bengaluru merchant calls; someone else grab Chennai?"
+  },
+  {
+    "id": "clean-128",
+    "kind": "punctuation",
+    "source": "synthetic",
+    "input": "behaviour on slow networks is still untested",
+    "reference": "Behaviour on slow networks is still untested.",
+    "note": "behaviour stays British Reclassified from clean 2026-08-16: missing terminal punctuation is an error."
+  },
+  {
+    "id": "clean-129",
+    "kind": "clean",
+    "source": "synthetic",
+    "input": "Moved BUILD-87 to next sprint after talking to Ajith.",
+    "reference": "Moved BUILD-87 to next sprint after talking to Ajith."
+  },
+  {
+    "id": "clean-130",
+    "kind": "punctuation",
+    "source": "synthetic",
+    "input": "copy and button disagree: 'Get verified' vs 'Apply now'",
+    "reference": "Copy and button disagree: 'Get verified' vs 'Apply now'.",
+    "note": "Reclassified from clean 2026-08-16: missing terminal punctuation is an error."
+  },
+  {
+    "id": "clean-131",
+    "kind": "clean",
+    "source": "synthetic",
+    "input": "Deferred. Revisit after the Diwali sale window.",
+    "reference": "Deferred. Revisit after the Diwali sale window."
+  },
+  {
+    "id": "clean-132",
+    "kind": "clean",
+    "source": "synthetic",
+    "input": "Merchant NPS is 62, up from 55 last quarter.",
+    "reference": "Merchant NPS is 62, up from 55 last quarter."
+  },
+  {
+    "id": "clean-133",
+    "kind": "punctuation",
+    "source": "synthetic",
+    "input": "honestly the simplest fix is to remove the step entirely",
+    "reference": "Honestly the simplest fix is to remove the step entirely.",
+    "note": "Reclassified from clean 2026-08-16: missing terminal punctuation is an error."
+  },
+  {
+    "id": "clean-134",
+    "kind": "clean",
+    "source": "synthetic",
+    "input": "We've capped catalogue uploads at 500 items for now.",
+    "reference": "We've capped catalogue uploads at 500 items for now."
+  },
+  {
+    "id": "clean-135",
+    "kind": "punctuation",
+    "source": "synthetic",
+    "input": "same issue on my end, Android 14, Pixel 7",
+    "reference": "Same issue on my end, Android 14, Pixel 7.",
+    "note": "Reclassified from clean 2026-08-16: missing terminal punctuation is an error."
+  },
+  {
+    "id": "clean-136",
+    "kind": "clean",
+    "source": "synthetic",
+    "input": "Priya's deck covers the storefront pricing question well.",
+    "reference": "Priya's deck covers the storefront pricing question well."
+  },
+  {
+    "id": "clean-137",
+    "kind": "clean",
+    "source": "synthetic",
+    "input": "I disagree, but I'll commit to the decision.",
+    "reference": "I disagree, but I'll commit to the decision."
+  },
+  {
+    "id": "clean-138",
+    "kind": "punctuation",
+    "source": "synthetic",
+    "input": "the 15% drop is real, checked it against raw events",
+    "reference": "The 15% drop is real, checked it against raw events.",
+    "note": "Reclassified from clean 2026-08-16: missing terminal punctuation is an error."
+  },
+  {
+    "id": "clean-139",
+    "kind": "clean",
+    "source": "synthetic",
+    "input": "Onboarding time is down to 90 seconds at the median.",
+    "reference": "Onboarding time is down to 90 seconds at the median."
+  },
+  {
+    "id": "clean-140",
+    "kind": "punctuation",
+    "source": "synthetic",
+    "input": "let me know once staging is back",
+    "reference": "Let me know once staging is back.",
+    "note": "Reclassified from clean 2026-08-16: missing terminal punctuation is an error."
+  },
+  {
+    "id": "clean-141",
+    "kind": "clean",
+    "source": "synthetic",
+    "input": "Favouring option B; it degrades more gracefully offline.",
+    "reference": "Favouring option B; it degrades more gracefully offline.",
+    "note": "favouring stays British"
+  },
+  {
+    "id": "clean-142",
+    "kind": "clean",
+    "source": "synthetic",
+    "input": "The OTP retry logic still needs a cap. Two merchants hit infinite loops.",
+    "reference": "The OTP retry logic still needs a cap. Two merchants hit infinite loops."
+  },
+  {
+    "id": "clean-143",
+    "kind": "punctuation",
+    "source": "synthetic",
+    "input": "no meetings Friday, heads-down day",
+    "reference": "No meetings Friday, heads-down day.",
+    "note": "Reclassified from clean 2026-08-16: missing terminal punctuation is an error."
+  },
+  {
+    "id": "clean-144",
+    "kind": "clean",
+    "source": "synthetic",
+    "input": "Ajith and I aligned on the merchant KYC flow this morning.",
+    "reference": "Ajith and I aligned on the merchant KYC flow this morning."
+  },
+  {
+    "id": "clean-145",
+    "kind": "clean",
+    "source": "synthetic",
+    "input": "That analysis convinced me. Dropping my objection.",
+    "reference": "That analysis convinced me. Dropping my objection."
+  },
+  {
+    "id": "clean-146",
+    "kind": "punctuation",
+    "source": "synthetic",
+    "input": "seller support tickets doubled after the catalogue change, worth a look",
+    "reference": "Seller support tickets doubled after the catalogue change, worth a look.",
+    "note": "Reclassified from clean 2026-08-16: missing terminal punctuation is an error."
+  },
+  {
+    "id": "clean-147",
+    "kind": "clean",
+    "source": "synthetic",
+    "input": "We'll pilot verified badges with 50 Chennai merchants first.",
+    "reference": "We'll pilot verified badges with 50 Chennai merchants first."
+  },
+  {
+    "id": "clean-148",
+    "kind": "punctuation",
+    "source": "synthetic",
+    "input": "the spec is deliberately silent on pricing; that part is not decided",
+    "reference": "The spec is deliberately silent on pricing; that part is not decided.",
+    "note": "Reclassified from clean 2026-08-16: missing terminal punctuation is an error."
+  },
+  {
+    "id": "clean-149",
+    "kind": "clean",
+    "source": "synthetic",
+    "input": "Both variants beat control. Picking the cheaper one to build.",
+    "reference": "Both variants beat control. Picking the cheaper one to build."
+  },
+  {
+    "id": "clean-150",
+    "kind": "punctuation",
+    "source": "synthetic",
+    "input": "reviewed, no comments, good to merge",
+    "reference": "Reviewed, no comments, good to merge.",
+    "note": "Reclassified from clean 2026-08-16: missing terminal punctuation is an error."
+  }
+]

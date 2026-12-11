@@ -16,21 +16,19 @@ final class CorrectionPipeline {
     /// rather than a slow answer, and the right response to a hang is to fail.
     private static let modelTimeout = Duration.seconds(6)
 
-    private let corrector = Corrector()
+    private let editor = ModelEditor()
     private let panel = ProgressPanel()
     private var isRunning = false
 
     /// Reported to the menu bar so the icon can reflect what is happening.
     var onStatusChange: ((AppDelegate.Status) -> Void)?
 
-    /// Deliberately does nothing now.
-    ///
-    /// This used to load the on-device model at launch so the first correction did not
-    /// pay a 1281ms cold start. With no model in the correction path, prewarming would
-    /// hold several hundred megabytes of model weights resident all day for something
-    /// nothing calls. Kept as a hook because the voted-merge experiment may bring a
-    /// model back for a second stage.
-    func prewarm() {}
+    /// Loads model assets so the first correction does not pay the 1281ms cold start.
+    /// Worth it again now the model is back in the path, and it costs little resident
+    /// memory because the model lives out of process in ModelManagerServices.
+    func prewarm() {
+        editor.prewarm()
+    }
 
     func run() async {
         // A second double-tap while one correction is in flight would race the first
@@ -64,22 +62,42 @@ final class CorrectionPipeline {
                 \(captured.usedClipboard ? "clipboard" : "accessibility", privacy: .public)
                 """)
 
-            // No model in the correction path. This is the whole architecture, and it
-            // is what makes deletion and truncation impossible rather than guarded:
-            // nothing here writes prose, it only substitutes over ranges a checker
-            // identified. Measured at 156 exact of 261 against the best prompt's 58,
-            // with zero damaged fixtures, in about 3ms with no model call at all.
             let modelStarted = ContinuousClock.now
 
+            // Cheapest and most certain first, so the model only sees what the earlier
+            // stages could not settle.
             let contracted = TextRules.applyContractions(to: captured.text)
             let candidates = SpellDetector.detect(in: contracted)
-            let substituted = SpellDetector.apply(candidates, to: contracted) { $0.options.first }
-            // Terminal punctuation last, so it cannot shift the offsets the detector
-            // reported against the pre-substitution string.
-            let corrected = TextRules.applyTerminalPunctuation(to: substituted)
+            var working = SpellDetector.apply(candidates, to: contracted) { $0.options.first }
+            Log.capture.notice("\(candidates.count, privacy: .public) candidates from the checker")
+
+            // The model proposes bounded edits, never prose. It exists for the classes
+            // the earlier stages structurally cannot reach: real-word errors like
+            // `rite` for `right`, and agreement like `it dont` needing `doesn't` where
+            // a context-free contraction rule confidently produces `don't`.
+            if editor.isAvailable,
+               ModelEditor.isWorthCalling(original: captured.text, afterDeterministic: working) {
+                do {
+                    let deterministicResult = working
+                    let edits = try await withTimeout(Self.modelTimeout) { [editor] in
+                        try await editor.proposedEdits(for: deterministicResult)
+                    }
+                    if !edits.isEmpty {
+                        working = ModelEditor.apply(edits, to: working)
+                        Log.model.notice("applied \(edits.count, privacy: .public) model edits")
+                    }
+                } catch {
+                    // Degrade rather than fail. A model that times out or refuses must
+                    // never cost the user the deterministic corrections already made.
+                    Log.model.error("model stage skipped: \(String(describing: error), privacy: .public)")
+                }
+            }
+
+            // Terminal punctuation last, so it cannot shift offsets any earlier stage
+            // computed against the pre-substitution string.
+            let corrected = TextRules.applyTerminalPunctuation(to: working)
 
             let modelTook = modelStarted.duration(to: .now)
-            Log.capture.notice("\(candidates.count, privacy: .public) candidates from the checker")
 
             // Nothing changed. Pasting anyway would dirty the undo stack and the
             // clipboard to achieve exactly nothing.
@@ -154,20 +172,15 @@ final class CorrectionPipeline {
         case TextCapture.Failure.copyProducedNothing, TextCapture.Failure.noFocusedElement:
             fail("Couldn't read the text", near: bounds)
 
-        case Corrector.Failure.instructionsMissing:
+        // Model failures no longer reach here. They are caught inside the pipeline and
+        // degraded, so a timeout or a refusal costs the model's contribution but never
+        // the deterministic corrections already made. These cases remain for anything
+        // that escapes that handling.
+        case ModelEditor.Failure.instructionsMissing:
             fail("Prompt file missing from the app", near: bounds)
-
-        case Corrector.Failure.modelUnavailable(let state):
-            fail("Apple Intelligence: \(state.label)", near: bounds)
 
         case is TimedOut:
             fail("Timed out, nothing changed", near: bounds)
-
-        case Corrector.Failure.refused:
-            fail("The model declined this text", near: bounds)
-
-        case Corrector.Failure.truncated(let from, let to):
-            fail("Model dropped text (\(from) to \(to)), nothing changed", near: bounds)
 
         default:
             fail("Correction failed", near: bounds)

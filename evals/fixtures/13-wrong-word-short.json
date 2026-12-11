@@ -1,0 +1,202 @@
+[
+  {
+    "id": "ww-101",
+    "kind": "wrong-word",
+    "source": "synthetic",
+    "input": "we got the numbers form the analytics team",
+    "reference": "We got the numbers from the analytics team.",
+    "note": "form/from real-word typo; 'got X form Y' only parses as from"
+  },
+  {
+    "id": "ww-102",
+    "kind": "wrong-word",
+    "source": "synthetic",
+    "input": "the pilot merchants are wining more repeat orders",
+    "reference": "The pilot merchants are winning more repeat orders.",
+    "note": "wining is a dictionary word; context is orders won"
+  },
+  {
+    "id": "ww-103",
+    "kind": "wrong-word",
+    "source": "synthetic",
+    "input": "the free trail ends after 14 days",
+    "reference": "The free trial ends after 14 days.",
+    "note": "trail/trial; 'free trail' in a product context means trial"
+  },
+  {
+    "id": "ww-104",
+    "kind": "wrong-word",
+    "source": "synthetic",
+    "input": "keep the channel quite until the announcement",
+    "reference": "Keep the channel quiet until the announcement.",
+    "note": "quite/quiet; 'keep X quite' is ungrammatical, quiet intended"
+  },
+  {
+    "id": "ww-105",
+    "kind": "wrong-word",
+    "source": "synthetic",
+    "input": "the store manger approved the catalogue changes",
+    "reference": "The store manager approved the catalogue changes.",
+    "note": "manger is a dictionary word; role context means manager"
+  },
+  {
+    "id": "ww-106",
+    "kind": "wrong-word",
+    "source": "synthetic",
+    "input": "this looks correlational, not a casual effect",
+    "reference": "This looks correlational, not a causal effect.",
+    "note": "casual/causal; the correlation-vs-causation contrast forces causal"
+  },
+  {
+    "id": "ww-107",
+    "kind": "wrong-word",
+    "source": "synthetic",
+    "input": "I defiantly think we should ship Friday",
+    "reference": "I definitely think we should ship Friday.",
+    "note": "defiantly/definitely; common autocorrect of definately"
+  },
+  {
+    "id": "ww-108",
+    "kind": "wrong-word",
+    "source": "synthetic",
+    "input": "the offer runs unit the end of the month",
+    "reference": "The offer runs until the end of the month.",
+    "note": "unit/until; 'runs unit the end' only parses as until"
+  },
+  {
+    "id": "ww-109",
+    "kind": "wrong-word",
+    "source": "synthetic",
+    "input": "the city filed is optional on the KYC form",
+    "reference": "The city field is optional on the KYC form.",
+    "note": "filed/field; form context means field"
+  },
+  {
+    "id": "ww-110",
+    "kind": "wrong-word",
+    "source": "synthetic",
+    "input": "we can't afford to loose the Hyderabad merchants",
+    "reference": "We can't afford to lose the Hyderabad merchants.",
+    "note": "loose/lose; 'afford to loose' means lose"
+  },
+  {
+    "id": "ww-111",
+    "kind": "wrong-word",
+    "source": "synthetic",
+    "input": "the new flow converts better then the old one",
+    "reference": "The new flow converts better than the old one.",
+    "note": "then/than; comparative after 'better' forces than"
+  },
+  {
+    "id": "ww-112",
+    "kind": "wrong-word",
+    "source": "synthetic",
+    "input": "the change had no measurable affect on retention",
+    "reference": "The change had no measurable effect on retention.",
+    "note": "affect/effect; noun position after 'no measurable' forces effect"
+  },
+  {
+    "id": "ww-113",
+    "kind": "wrong-word",
+    "source": "synthetic",
+    "input": "please except the calendar invite when it comes",
+    "reference": "Please accept the calendar invite when it comes.",
+    "note": "except/accept; you accept an invite"
+  },
+  {
+    "id": "ww-114",
+    "kind": "wrong-word",
+    "source": "synthetic",
+    "input": "their shipping the fix tonight",
+    "reference": "They're shipping the fix tonight.",
+    "note": "their/they're; subject position before a verb phrase forces they're"
+  },
+  {
+    "id": "ww-115",
+    "kind": "wrong-word",
+    "source": "synthetic",
+    "input": "storefront sails dipped 5% this week",
+    "reference": "Storefront sales dipped 5% this week.",
+    "note": "sails/sales; commerce context means sales"
+  },
+  {
+    "id": "ww-116",
+    "kind": "wrong-word",
+    "source": "synthetic",
+    "input": "wat time is the design review?",
+    "reference": "What time is the design review?",
+    "note": "truncation wat; interrogative context means what"
+  },
+  {
+    "id": "ww-117",
+    "kind": "wrong-word",
+    "source": "synthetic",
+    "input": "we wnt to pilot this in Chennai first",
+    "reference": "We want to pilot this in Chennai first.",
+    "note": "truncation wnt could be want or went; the infinitive 'to pilot' requires want"
+  },
+  {
+    "id": "ww-118",
+    "kind": "wrong-word",
+    "source": "synthetic",
+    "input": "we hd a long call with the payments team",
+    "reference": "We had a long call with the payments team.",
+    "note": "truncation hd; past-tense verb slot means had"
+  },
+  {
+    "id": "ww-119",
+    "kind": "wrong-word",
+    "source": "synthetic",
+    "input": "ther is no fallback for failed uploads",
+    "reference": "There is no fallback for failed uploads.",
+    "note": "truncation ther could be there or their; existential 'is no fallback' requires there"
+  },
+  {
+    "id": "ww-120",
+    "kind": "wrong-word",
+    "source": "synthetic",
+    "input": "the rollout is gong live at 6",
+    "reference": "The rollout is going live at 6.",
+    "note": "gong is a dictionary word; 'is gong live' only parses as going"
+  },
+  {
+    "id": "ww-121",
+    "kind": "wrong-word",
+    "source": "synthetic",
+    "input": "faster thn the old flow by a wide margin",
+    "reference": "Faster than the old flow by a wide margin.",
+    "note": "truncation thn could be then or than; comparative after 'faster' forces than"
+  },
+  {
+    "id": "ww-122",
+    "kind": "wrong-word",
+    "source": "synthetic",
+    "input": "alos loop in Karthik on this thread",
+    "reference": "Also loop in Karthik on this thread.",
+    "note": "truncation alos; sentence-initial adverb slot means also"
+  },
+  {
+    "id": "ww-123",
+    "kind": "wrong-word",
+    "source": "synthetic",
+    "input": "the merchant was locked out fr two days",
+    "reference": "The merchant was locked out for two days.",
+    "note": "truncation fr could be for or from; duration 'two days' requires for"
+  },
+  {
+    "id": "ww-124",
+    "kind": "wrong-word",
+    "source": "synthetic",
+    "input": "we will knw by Friday if the test is significant",
+    "reference": "We will know by Friday if the test is significant.",
+    "note": "truncation knw; verb slot after 'will' means know"
+  },
+  {
+    "id": "ww-125",
+    "kind": "wrong-word",
+    "source": "synthetic",
+    "input": "the design is dne, dev starts Monday",
+    "reference": "The design is done, dev starts Monday.",
+    "note": "truncation dne; 'the design is dne' means done; comma splice is chat voice and stays"
+  }
+]

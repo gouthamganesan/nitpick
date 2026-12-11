@@ -19,6 +19,10 @@ enum Log {
     static let pipeline = Logger(subsystem: subsystem, category: "pipeline")
 }
 
+extension String {
+    var isBlank: Bool { trimmingCharacters(in: .whitespacesAndNewlines).isEmpty }
+}
+
 extension Duration {
     /// Whole milliseconds, for log lines. There are 1e18 attoseconds in a second.
     var milliseconds: Int {

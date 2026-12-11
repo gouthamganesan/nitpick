@@ -1,0 +1,221 @@
+[
+  {
+    "id": "punct-101",
+    "kind": "punctuation",
+    "source": "synthetic",
+    "input": "dont ship this before the design review",
+    "reference": "Don't ship this before the design review.",
+    "note": "apostrophe only; lowercase start is voice and stays"
+  },
+  {
+    "id": "punct-102",
+    "kind": "punctuation",
+    "source": "synthetic",
+    "input": "its ready for QA now",
+    "reference": "It's ready for QA now."
+  },
+  {
+    "id": "punct-103",
+    "kind": "punctuation",
+    "source": "synthetic",
+    "input": "the merchants cant edit their catalogue after publishing",
+    "reference": "The merchants can't edit their catalogue after publishing."
+  },
+  {
+    "id": "punct-104",
+    "kind": "punctuation",
+    "source": "synthetic",
+    "input": "we wont make the Friday cutoff",
+    "reference": "We won't make the Friday cutoff."
+  },
+  {
+    "id": "punct-105",
+    "kind": "punctuation",
+    "source": "synthetic",
+    "input": "lets move standup to 11",
+    "reference": "Let's move standup to 11."
+  },
+  {
+    "id": "punct-106",
+    "kind": "punctuation",
+    "source": "synthetic",
+    "input": "whats blocking the storefront release",
+    "reference": "What's blocking the storefront release?",
+    "note": "apostrophe plus missing question mark"
+  },
+  {
+    "id": "punct-107",
+    "kind": "punctuation",
+    "source": "synthetic",
+    "input": "Priyas deck is in the shared folder",
+    "reference": "Priya's deck is in the shared folder."
+  },
+  {
+    "id": "punct-108",
+    "kind": "punctuation",
+    "source": "synthetic",
+    "input": "the pilot covers Chennai Bengaluru and Coimbatore",
+    "reference": "The pilot covers Chennai, Bengaluru and Coimbatore.",
+    "note": "only the first list comma is required; British style, no serial comma"
+  },
+  {
+    "id": "punct-109",
+    "kind": "punctuation",
+    "source": "synthetic",
+    "input": "The build passed. lets merge and move on.",
+    "reference": "The build passed. Let's merge and move on.",
+    "note": "mid-message sentence start needs a capital in an otherwise punctuated message"
+  },
+  {
+    "id": "punct-110",
+    "kind": "punctuation",
+    "source": "synthetic",
+    "input": "Can you check if i missed anything in the spec?",
+    "reference": "Can you check if I missed anything in the spec?",
+    "note": "lowercase i mid-sentence in an otherwise capitalised message"
+  },
+  {
+    "id": "punct-111",
+    "kind": "punctuation",
+    "source": "synthetic",
+    "input": "The demo went well we are ready for the pilot.",
+    "reference": "The demo went well. We are ready for the pilot.",
+    "note": "run-on needs a full stop"
+  },
+  {
+    "id": "punct-112",
+    "kind": "punctuation",
+    "source": "synthetic",
+    "input": "did the Hyderabad numbers recover after the fix",
+    "reference": "Did the Hyderabad numbers recover after the fix?"
+  },
+  {
+    "id": "punct-113",
+    "kind": "punctuation",
+    "source": "synthetic",
+    "input": "theres no empty state defined for the catalogue page",
+    "reference": "There's no empty state defined for the catalogue page."
+  },
+  {
+    "id": "punct-114",
+    "kind": "punctuation",
+    "source": "synthetic",
+    "input": "the merchants arent seeing the banner",
+    "reference": "The merchants aren't seeing the banner."
+  },
+  {
+    "id": "punct-115",
+    "kind": "punctuation",
+    "source": "synthetic",
+    "input": "youve got the wrong build on staging",
+    "reference": "You've got the wrong build on staging."
+  },
+  {
+    "id": "punct-116",
+    "kind": "punctuation",
+    "source": "synthetic",
+    "input": "Im ok with either option",
+    "reference": "I'm ok with either option.",
+    "note": "ok stays lowercase; only the apostrophe is wrong"
+  },
+  {
+    "id": "punct-117",
+    "kind": "punctuation",
+    "source": "synthetic",
+    "input": "wasnt this fixed in 4.2",
+    "reference": "Wasn't this fixed in 4.2?"
+  },
+  {
+    "id": "punct-118",
+    "kind": "punctuation",
+    "source": "synthetic",
+    "input": "the badge doesnt show on the profile screen",
+    "reference": "The badge doesn't show on the profile screen."
+  },
+  {
+    "id": "punct-119",
+    "kind": "punctuation",
+    "source": "synthetic",
+    "input": "Arvinds mockups cover the error states too",
+    "reference": "Arvind's mockups cover the error states too."
+  },
+  {
+    "id": "punct-120",
+    "kind": "punctuation",
+    "source": "synthetic",
+    "input": "We ran the pilot in three cities the results were identical.",
+    "reference": "We ran the pilot in three cities. The results were identical."
+  },
+  {
+    "id": "punct-121",
+    "kind": "punctuation",
+    "source": "synthetic",
+    "input": "who owns the payout escalation now",
+    "reference": "Who owns the payout escalation now?"
+  },
+  {
+    "id": "punct-122",
+    "kind": "punctuation",
+    "source": "synthetic",
+    "input": "shouldnt we wait for the cohort data",
+    "reference": "Shouldn't we wait for the cohort data?"
+  },
+  {
+    "id": "punct-123",
+    "kind": "punctuation",
+    "source": "synthetic",
+    "input": "The copy is final the design is not.",
+    "reference": "The copy is final. The design is not."
+  },
+  {
+    "id": "punct-124",
+    "kind": "punctuation",
+    "source": "synthetic",
+    "input": "thats fair, lets revisit after the pilot",
+    "reference": "That's fair, let's revisit after the pilot."
+  },
+  {
+    "id": "punct-125",
+    "kind": "punctuation",
+    "source": "synthetic",
+    "input": "the buyers dont see the badge, only merchants do",
+    "reference": "The buyers don't see the badge, only merchants do."
+  },
+  {
+    "id": "punct-126",
+    "kind": "punctuation",
+    "source": "synthetic",
+    "input": "havent we already tried removing the OTP step?",
+    "reference": "Haven't we already tried removing the OTP step?"
+  },
+  {
+    "id": "punct-127",
+    "kind": "punctuation",
+    "source": "synthetic",
+    "input": "Karthiks notes from the Coimbatore visit are worth reading",
+    "reference": "Karthik's notes from the Coimbatore visit are worth reading."
+  },
+  {
+    "id": "punct-128",
+    "kind": "punctuation",
+    "source": "synthetic",
+    "input": "when is the design review this week",
+    "reference": "When is the design review this week?"
+  },
+  {
+    "id": "punct-129",
+    "kind": "punctuation",
+    "source": "synthetic",
+    "input": "the design teams bandwidth is the constraint this sprint",
+    "reference": "The design team's bandwidth is the constraint this sprint.",
+    "note": "singular team is the only natural reading"
+  },
+  {
+    "id": "punct-130",
+    "kind": "punctuation",
+    "source": "synthetic",
+    "input": "It works offline now. big win for tier-two towns.",
+    "reference": "It works offline now. Big win for tier-two towns.",
+    "note": "capitalisation of a mid-message sentence in an otherwise capitalised message"
+  }
+]

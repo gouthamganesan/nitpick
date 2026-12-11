@@ -66,6 +66,9 @@ enum Report {
             if s.leftAlone == false { why.append("edited clean input") }
             if s.buckets.overEdit > 0 { why.append("\(s.buckets.overEdit) over-edit(s)") }
             if s.distinctOutputs > 1 { why.append("UNSTABLE: \(s.distinctOutputs) distinct outputs") }
+            if let p = record.proposedEdits, let kept = record.survivingEdits, p != kept {
+                why.append("edits \(p) proposed -> \(kept) kept")
+            }
 
             lines.append("""
                 ## \(record.fixtureID)  (\(record.kind)) — \(why.joined(separator: ", "))

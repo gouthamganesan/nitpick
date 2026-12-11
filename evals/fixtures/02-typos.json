@@ -4,14 +4,14 @@
     "kind": "typos",
     "source": "synthetic",
     "input": "i think we shoud ship this on friday, its mostly ready",
-    "reference": "I think we should ship this on Friday, it's mostly ready"
+    "reference": "I think we should ship this on Friday, it's mostly ready."
   },
   {
     "id": "typos-02",
     "kind": "typos",
     "source": "synthetic",
     "input": "the onbaording flow is breaking for users who dont have a profile pic set. their seeing a blank circle instead of the initials fallback",
-    "reference": "The onboarding flow is breaking for users who don't have a profile pic set. They're seeing a blank circle instead of the initials fallback"
+    "reference": "The onboarding flow is breaking for users who don't have a profile pic set. They're seeing a blank circle instead of the initials fallback."
   },
   {
     "id": "typos-03",
@@ -25,7 +25,7 @@
     "kind": "typos",
     "source": "synthetic",
     "input": "there is two issues with the current design. first the badge is to small, second nobody knows what it means",
-    "reference": "There are two issues with the current design. First, the badge is too small; second, nobody knows what it means"
+    "reference": "There are two issues with the current design. First, the badge is too small; second, nobody knows what it means."
   },
   {
     "id": "typos-05",
@@ -39,7 +39,7 @@
     "kind": "typos",
     "source": "synthetic",
     "input": "the storefront api is returning 404 for merchants with no products, which is wrong. it shoud return an empty array",
-    "reference": "The storefront API is returning 404 for merchants with no products, which is wrong. It should return an empty array"
+    "reference": "The storefront API is returning 404 for merchants with no products, which is wrong. It should return an empty array."
   },
   {
     "id": "typos-07",
@@ -53,7 +53,7 @@
     "kind": "typos",
     "source": "synthetic",
     "input": "lets move the storefront work ahead of verified accounts. the merchant side is were the growth is right now",
-    "reference": "Let's move the storefront work ahead of verified accounts. The merchant side is where the growth is right now"
+    "reference": "Let's move the storefront work ahead of verified accounts. The merchant side is where the growth is right now."
   },
   {
     "id": "typos-09",
@@ -67,14 +67,14 @@
     "kind": "typos",
     "source": "synthetic",
     "input": "the metric we chose is effecting how the team prioritises. we optimised for signups and got a lot of accounts that never send a message",
-    "reference": "The metric we chose is affecting how the team prioritises. We optimised for signups and got a lot of accounts that never send a message"
+    "reference": "The metric we chose is affecting how the team prioritises. We optimised for signups and got a lot of accounts that never send a message."
   },
   {
     "id": "typos-11",
     "kind": "typos",
     "source": "synthetic",
     "input": "i spoke to the design team yesterday and they're of the opinion that the badge should not be shown on the list screen at all only on profile",
-    "reference": "I spoke to the design team yesterday and they're of the opinion that the badge should not be shown on the list screen at all, only on profile"
+    "reference": "I spoke to the design team yesterday and they're of the opinion that the badge should not be shown on the list screen at all, only on profile."
   },
   {
     "id": "typos-12",
@@ -88,7 +88,7 @@
     "kind": "typos",
     "source": "synthetic",
     "input": "wht is the eta on the catalogue import? merchants are asking and i dont have a answer for them",
-    "reference": "What is the ETA on the catalogue import? Merchants are asking and I don't have an answer for them"
+    "reference": "What is the ETA on the catalogue import? Merchants are asking and I don't have an answer for them."
   },
   {
     "id": "typos-14",
@@ -102,7 +102,7 @@
     "kind": "typos",
     "source": "synthetic",
     "input": "adding the retry logic fixed the send failures but now the message shows as sent twice occasionaly, needs a idempotency key",
-    "reference": "Adding the retry logic fixed the send failures, but now the message occasionally shows as sent twice. It needs an idempotency key"
+    "reference": "Adding the retry logic fixed the send failures, but now the message occasionally shows as sent twice. It needs an idempotency key."
   },
   {
     "id": "typos-16",

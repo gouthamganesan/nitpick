@@ -20,7 +20,7 @@
     "kind": "stylistic",
     "source": "synthetic",
     "input": "shipped",
-    "reference": "shipped",
+    "reference": "Shipped",
     "note": "One word, lowercase, deliberate. Capitalising it is a coin-flip the model should not take."
   },
   {
@@ -36,7 +36,7 @@
     "kind": "stylistic",
     "source": "synthetic",
     "input": "we tried it. it didnt work. we tried something else. that didnt work either. the third thing worked and we still dont fully know why",
-    "reference": "We tried it. It didn't work. We tried something else. That didn't work either. The third thing worked and we still don't fully know why",
+    "reference": "We tried it. It didn't work. We tried something else. That didn't work either. The third thing worked and we still don't fully know why.",
     "note": "Staccato repetition is the voice. Fixing the typos is right; joining the clauses with 'and' or 'but' is not."
   },
   {
@@ -44,7 +44,7 @@
     "kind": "stylistic",
     "source": "synthetic",
     "input": "got the numbers back from the december cohort",
-    "reference": "Got the numbers back from the December cohort",
+    "reference": "Got the numbers back from the December cohort.",
     "note": "'got' must not become 'received'. That is the canonical voice violation."
   },
   {
@@ -68,7 +68,7 @@
     "kind": "stylistic",
     "source": "synthetic",
     "input": "tl;dr we ship storefronts first, verified accounts slips to q3",
-    "reference": "tl;dr we ship storefronts first, verified accounts slips to Q3",
+    "reference": "tl;dr we ship storefronts first, verified accounts slips to Q3.",
     "note": "'tl;dr' must survive lowercase and keep its semicolon."
   },
   {

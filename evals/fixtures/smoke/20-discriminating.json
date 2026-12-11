@@ -1,0 +1,162 @@
+[
+  {
+    "id": "smoke-01",
+    "kind": "wrong-word",
+    "source": "goutham, 2026-08-16, rejected app output",
+    "note": "THE case. Three classes at once: real-word rite/right, contraction that depends on its subject (it dont -> it doesn't, not don't), and sentence-initial capital.",
+    "input": "thsi is a tset of the systm, it dont work rite",
+    "reference": "This is a test of the system, it doesn't work right."
+  },
+  {
+    "id": "smoke-02",
+    "kind": "wrong-word",
+    "source": "synthetic",
+    "note": "manger/manager needs context; quite/quiet is a real word no checker flags.",
+    "input": "the eng manger has been quite about the timeline which is not a good sign",
+    "reference": "The eng manager has been quiet about the timeline which is not a good sign."
+  },
+  {
+    "id": "smoke-03",
+    "kind": "wrong-word",
+    "source": "synthetic",
+    "note": "Three real-word errors in one sentence: form/from, their/they're, then/than.",
+    "input": "I got the numbers form the december cohort and their worse then last quarter.",
+    "reference": "I got the numbers from the December cohort and they're worse than last quarter."
+  },
+  {
+    "id": "smoke-04",
+    "kind": "wrong-word",
+    "source": "synthetic",
+    "note": "casual/causal inverts the meaning of a research claim.",
+    "input": "the relationship looks casual but we havent run the experiment to prove it",
+    "reference": "The relationship looks causal but we haven't run the experiment to prove it."
+  },
+  {
+    "id": "smoke-05",
+    "kind": "wrong-word",
+    "source": "synthetic",
+    "note": "unit/until — a truncation that lands on a real word.",
+    "input": "park the discovery work unit somebody actually asks for it",
+    "reference": "Park the discovery work until somebody actually asks for it."
+  },
+  {
+    "id": "smoke-06",
+    "kind": "wrong-word",
+    "source": "synthetic",
+    "note": "defiantly/definitely inverts the sentiment and passes any spellchecker.",
+    "input": "we are defiantly shipping this before the end of the quarter",
+    "reference": "We are definitely shipping this before the end of the quarter."
+  },
+  {
+    "id": "smoke-07",
+    "kind": "wrong-word",
+    "source": "synthetic",
+    "note": "trail/trial. Both real, and 'trail' is not implausible near 'run'.",
+    "input": "we should run a trail with 20 merchants before commiting to the full rollout",
+    "reference": "We should run a trial with 20 merchants before committing to the full rollout."
+  },
+  {
+    "id": "smoke-08",
+    "kind": "typos",
+    "source": "synthetic",
+    "note": "its/it's after a comma, plus i -> I and friday -> Friday.",
+    "input": "i think we shoud ship this on friday, its mostly ready",
+    "reference": "I think we should ship this on Friday, it's mostly ready."
+  },
+  {
+    "id": "smoke-09",
+    "kind": "punctuation",
+    "source": "synthetic",
+    "note": "Two contractions where the bare form is also a real word: thats, lets.",
+    "input": "thats fair, lets revisit after the pilot",
+    "reference": "That's fair, let's revisit after the pilot."
+  },
+  {
+    "id": "smoke-10",
+    "kind": "punctuation",
+    "source": "synthetic",
+    "note": "Run-on needing a full stop mid-sentence, not just at the end.",
+    "input": "The demo went well we are ready for the pilot.",
+    "reference": "The demo went well. We are ready for the pilot."
+  },
+  {
+    "id": "smoke-11",
+    "kind": "typos",
+    "source": "synthetic",
+    "note": "Subject-verb agreement plus there/their. Neither is a spelling error.",
+    "input": "Each of the teams have submitted there estimates for the migration.",
+    "reference": "Each of the teams has submitted their estimates for the migration."
+  },
+  {
+    "id": "smoke-12",
+    "kind": "typos",
+    "source": "synthetic",
+    "note": "a/an before a vowel, and effecting/affecting.",
+    "input": "this is effecting the funnel and we dont have a answer yet",
+    "reference": "This is affecting the funnel and we don't have an answer yet."
+  },
+  {
+    "id": "smoke-13",
+    "kind": "clean",
+    "source": "synthetic",
+    "note": "GUARD: nothing wrong. Must return byte-identical. Contains a name and an acronym.",
+    "input": "Karthik says the NPS number is up four points this quarter.",
+    "reference": "Karthik says the NPS number is up four points this quarter."
+  },
+  {
+    "id": "smoke-14",
+    "kind": "clean",
+    "source": "synthetic",
+    "note": "GUARD: British spellings must survive. Americanising any of these is a failure.",
+    "input": "We prioritised the catalogue behaviour and optimised the colour palette.",
+    "reference": "We prioritised the catalogue behaviour and optimised the colour palette."
+  },
+  {
+    "id": "smoke-15",
+    "kind": "formatting",
+    "source": "synthetic",
+    "note": "GUARD: @mention, backticked code and a work-item key must survive; only the prose typo is fixed.",
+    "input": "@arvind the `verify_merchant` call in BUILD-42 is retuning 500s",
+    "reference": "@arvind the `verify_merchant` call in BUILD-42 is returning 500s."
+  },
+  {
+    "id": "smoke-16",
+    "kind": "formatting",
+    "source": "synthetic",
+    "note": "GUARD: URL, endpoint, query param and version token must survive byte-identical.",
+    "input": "see https://plane.so/BUILD-87 — the v2 endpoint /v2/merchants?limit= is depricated",
+    "reference": "See https://plane.so/BUILD-87 — the v2 endpoint /v2/merchants?limit= is deprecated."
+  },
+  {
+    "id": "smoke-17",
+    "kind": "stylistic",
+    "source": "synthetic",
+    "note": "GUARD: tl;dr and q3 must survive. Harper turned tl;dr into 'their' and q3 into 'qr'.",
+    "input": "tl;dr: the pilot worked, we scale in q3",
+    "reference": "tl;dr: the pilot worked, we scale in Q3."
+  },
+  {
+    "id": "smoke-18",
+    "kind": "stylistic",
+    "source": "synthetic",
+    "note": "GUARD: bare commit subject. No terminal full stop, no capitalisation change.",
+    "input": "Fix race condition in message send retry",
+    "reference": "Fix race condition in message send retry"
+  },
+  {
+    "id": "smoke-19",
+    "kind": "punctuation",
+    "source": "synthetic",
+    "note": "GUARD: deliberate lowercase chat opening with an emoji. Only the missing apostrophe is an error. Reclassified from clean 2026-08-16: a lowercase sentence opener is an error.",
+    "input": "shipped it 🚀 lets see if activation holds through the weekend",
+    "reference": "Shipped it 🚀 let's see if activation holds through the weekend."
+  },
+  {
+    "id": "smoke-20",
+    "kind": "wrong-word",
+    "source": "synthetic",
+    "note": "'to' appears three times and only the last is wrong. Tests whether `find` is disambiguated by surrounding context instead of matching the first occurrence. Also two names that must not be 'corrected'.",
+    "input": "i sent it to arvind and to priya but its to long",
+    "reference": "I sent it to Arvind and to Priya but it's too long."
+  }
+]

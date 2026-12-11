@@ -21,7 +21,7 @@
     "source": "synthetic",
     "note": "'trail' vs 'trial'. Both real words, and 'trail' is not even implausible near 'run'.",
     "input": "we should run a trail with 20 merchants before commiting to the full rollout",
-    "reference": "We should run a trial with 20 merchants before committing to the full rollout"
+    "reference": "We should run a trial with 20 merchants before committing to the full rollout."
   },
   {
     "id": "ww-04",
@@ -37,7 +37,7 @@
     "source": "synthetic",
     "note": "Ambiguous truncation: 'wnt' could be want, went or won't. Context says 'want'.",
     "input": "merchants dont wnt a per transaction cut, two of them left another platform over exactly that",
-    "reference": "Merchants don't want a per transaction cut, two of them left another platform over exactly that"
+    "reference": "Merchants don't want a per transaction cut, two of them left another platform over exactly that."
   },
   {
     "id": "ww-06",
@@ -45,7 +45,7 @@
     "source": "synthetic",
     "note": "'quite'/'quiet' and 'manger'/'manager'. Both are dictionary words.",
     "input": "the eng manger has been quite about the timeline which is not a good sign",
-    "reference": "The eng manager has been quiet about the timeline which is not a good sign"
+    "reference": "The eng manager has been quiet about the timeline which is not a good sign."
   },
   {
     "id": "ww-07",
@@ -53,7 +53,7 @@
     "source": "synthetic",
     "note": "'defiantly' for 'definitely'. A spellchecker passes it and it inverts the sentiment.",
     "input": "we are defiantly shipping this before the end of the quarter",
-    "reference": "We are definitely shipping this before the end of the quarter"
+    "reference": "We are definitely shipping this before the end of the quarter."
   },
   {
     "id": "ww-08",
@@ -61,7 +61,7 @@
     "source": "synthetic",
     "note": "Ambiguous truncation 'ther' plus a real-word 'filed'/'field'.",
     "input": "ther is a bug where the search filed loses focus after the first keystroke",
-    "reference": "There is a bug where the search field loses focus after the first keystroke"
+    "reference": "There is a bug where the search field loses focus after the first keystroke."
   },
   {
     "id": "ww-09",
@@ -69,7 +69,7 @@
     "source": "synthetic",
     "note": "'unit' for 'until' — a truncation that happens to land on a real word.",
     "input": "park the discovery work unit somebody actually asks for it",
-    "reference": "Park the discovery work until somebody actually asks for it"
+    "reference": "Park the discovery work until somebody actually asks for it."
   },
   {
     "id": "ww-10",
@@ -77,7 +77,7 @@
     "source": "synthetic",
     "note": "'casual'/'causal' inverts the meaning of a research claim.",
     "input": "the relationship looks casual but we havent run the experiment to prove it",
-    "reference": "The relationship looks causal but we haven't run the experiment to prove it"
+    "reference": "The relationship looks causal but we haven't run the experiment to prove it."
   },
   {
     "id": "ww-11",
@@ -85,7 +85,7 @@
     "source": "synthetic",
     "note": "Two-character truncations 'hd' and 'ws'. The live app left 'hd' untouched.",
     "input": "the PRD hd that as a requirement but the constraint ws never actually tested",
-    "reference": "The PRD had that as a requirement but the constraint was never actually tested"
+    "reference": "The PRD had that as a requirement but the constraint was never actually tested."
   },
   {
     "id": "ww-12",

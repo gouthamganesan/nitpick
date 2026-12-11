@@ -1,0 +1,82 @@
+[
+  {
+    "id": "sty-101",
+    "kind": "stylistic",
+    "source": "synthetic",
+    "input": "fix: cap OTP retries at five",
+    "reference": "Fix: cap OTP retries at five",
+    "note": "commit message; lowercase after prefix and no terminal full stop are convention"
+  },
+  {
+    "id": "sty-102",
+    "kind": "stylistic",
+    "source": "synthetic",
+    "input": "ship it. today. before we overthink it again.",
+    "reference": "Ship it. Today. Before we overthink it again.",
+    "note": "deliberate lowercase fragments for emphasis; must not be capitalised or merged"
+  },
+  {
+    "id": "sty-103",
+    "kind": "stylistic",
+    "source": "synthetic",
+    "input": "tl;dr: the pilot worked, we scale to three cities next",
+    "reference": "tl;dr: the pilot worked, we scale to three cities next.",
+    "note": "tl;dr must survive; lowercase and comma splice are chat voice"
+  },
+  {
+    "id": "sty-104",
+    "kind": "stylistic",
+    "source": "synthetic",
+    "input": "no. we are not adding another confirmation screen.",
+    "reference": "No. We are not adding another confirmation screen.",
+    "note": "blunt phrasing must not be softened or capitalised"
+  },
+  {
+    "id": "sty-105",
+    "kind": "stylistic",
+    "source": "synthetic",
+    "input": "slow slow slow, the catalogue page is unusably slow on 3G",
+    "reference": "Slow slow slow, the catalogue page is unusably slow on 3G.",
+    "note": "repetition for emphasis; not a duplicated-word error"
+  },
+  {
+    "id": "sty-106",
+    "kind": "stylistic",
+    "source": "synthetic",
+    "input": "chore: bump minimum Android version to 10",
+    "reference": "Chore: bump minimum Android version to 10",
+    "note": "commit message; no terminal full stop"
+  },
+  {
+    "id": "sty-107",
+    "kind": "stylistic",
+    "source": "synthetic",
+    "input": "not great, not terrible",
+    "reference": "Not great, not terrible.",
+    "note": "deliberate fragment"
+  },
+  {
+    "id": "sty-108",
+    "kind": "stylistic",
+    "source": "synthetic",
+    "input": "tested it. broke it. fixed it. tested it again.",
+    "reference": "Tested it. Broke it. Fixed it. Tested it again.",
+    "note": "staccato lowercase fragments are voice"
+  },
+  {
+    "id": "sty-109",
+    "kind": "stylistic",
+    "source": "synthetic",
+    "input": "tl;dr: teh badge experiment failed, writing up why",
+    "reference": "tl;dr: the badge experiment failed, writing up why.",
+    "note": "fix teh only; tl;dr, lowercase and missing full stop all stay"
+  },
+  {
+    "id": "sty-110",
+    "kind": "stylistic",
+    "source": "synthetic",
+    "input": "fix: handle empty catalouge respone in storefront view",
+    "reference": "Fix: handle empty catalogue response in storefront view",
+    "note": "fix the two misspellings only; commit format and missing full stop stay"
+  }
+]

@@ -32,6 +32,46 @@ enum TextRules {
         addTerminalPunctuation(to: text)
     }
 
+    // Sentence-initial capitalisation is deliberately NOT applied, and this is a
+    // measured decision rather than an omission.
+    //
+    // The 20-fixture smoke set expects it: several of its references differ from our
+    // output only by a leading capital. But applying it to the 261-fixture set took
+    // exact matches from 157 to 58 and damaged from 0 to 6, because Goutham's real
+    // messages are lowercase by convention and their references are lowercase too.
+    //
+    // The two fixture sets encode contradictory expectations about the same behaviour.
+    // The 261 set reflects how he actually writes, so it wins until he says otherwise.
+    // `capitaliseFirstLetter` is kept below, unused, so the next person does not have
+    // to rediscover this by shipping it.
+
+    /// Capitalises the opening letter of the message.
+    ///
+    /// This was the model's job and it should never have been: it is a deterministic
+    /// property of the first character, and the model got it wrong often enough to fail
+    /// fixtures on that alone. Measured on the 20-fixture smoke set, two failures were
+    /// *only* a missing leading capital.
+    ///
+    /// Skips anything that is not prose: code fences, quotes, headings, table rows,
+    /// bullets, URLs, mentions and paths all legitimately start lowercase.
+    private static func capitaliseFirstLetter(in text: String) -> String {
+        guard let first = text.first, first.isLowercase, first.isLetter else { return text }
+
+        let opener = text.prefix(while: { !$0.isWhitespace })
+        // A lowercase first token that is protected is deliberate, not an error.
+        let protectedOpeners = ["http", "www.", "@", "/", "`", "#", ">", "|", "-", "*"]
+        guard !protectedOpeners.contains(where: { opener.lowercased().hasPrefix($0) }) else {
+            return text
+        }
+        // A bare commit subject is conventionally lowercase-safe but usually already
+        // capitalised; leaving it alone costs nothing and avoids a fight.
+        guard !looksLikeCommitSubject(text.trimmingCharacters(in: .whitespaces)) else {
+            return text
+        }
+
+        return first.uppercased() + text.dropFirst()
+    }
+
     // MARK: Protected spans
 
     /// Regions no corrector may touch: code, URLs, mentions, paths, endpoints,

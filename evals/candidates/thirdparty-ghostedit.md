@@ -1,0 +1,1 @@
+Revise the following text for grammar and spelling. Use a casual, friendly, and conversational tone. Keep it natural and relaxed. Preserve all line breaks, blank lines, and paragraph spacing exactly as in the original. Return ONLY the revised text.

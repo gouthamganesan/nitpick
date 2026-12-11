@@ -9,6 +9,10 @@ enum FixtureKind: String, Codable, CaseIterable {
     case clean
     /// Real typos, real grammar errors. Correct output is `reference`.
     case typos
+    /// Words all correct, only apostrophes, commas, terminal marks or
+    /// sentence-initial capitals wrong. The most common thing this tool will
+    /// actually be asked to do.
+    case punctuation
     /// Markdown, code, URLs, @mentions, emoji that must survive verbatim.
     case formatting
     /// Real-word typos (`wining` for `winning`) and ambiguous truncations
@@ -21,7 +25,8 @@ enum FixtureKind: String, Codable, CaseIterable {
     /// Deliberate style a naive corrector would "fix". Sentence fragments,
     /// lowercase openings, em-dash habits.
     case stylistic
-    /// Near the 4000-character cap.
+    /// Retired 2026-08-16 along with the long-document fixtures. The product
+    /// is for short messages; see fixtures/retired/README.md.
     case long
 }
 

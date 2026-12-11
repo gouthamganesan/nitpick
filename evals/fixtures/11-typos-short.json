@@ -1,0 +1,464 @@
+[
+  {
+    "id": "typos-101",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "teh rollout is paused till Monday",
+    "reference": "The rollout is paused till Monday."
+  },
+  {
+    "id": "typos-102",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "we shoud cap OTP retries at five",
+    "reference": "We should cap OTP retries at five."
+  },
+  {
+    "id": "typos-103",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "did you recieve the updated spec from Priya?",
+    "reference": "Did you receive the updated spec from Priya?"
+  },
+  {
+    "id": "typos-104",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "keep the badge and storefront work seperate for now",
+    "reference": "Keep the badge and storefront work separate for now."
+  },
+  {
+    "id": "typos-105",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "the crash occured only on Android 12",
+    "reference": "The crash occurred only on Android 12."
+  },
+  {
+    "id": "typos-106",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "definately worth testing with Coimbatore merchants first",
+    "reference": "Definitely worth testing with Coimbatore merchants first."
+  },
+  {
+    "id": "typos-107",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "the metrics shows a drop after the OTP screen",
+    "reference": "The metrics show a drop after the OTP screen.",
+    "note": "subject-verb agreement"
+  },
+  {
+    "id": "typos-108",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "yesterday we deploy the fix and the crash rate fell",
+    "reference": "Yesterday we deployed the fix and the crash rate fell.",
+    "note": "tense"
+  },
+  {
+    "id": "typos-109",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "we need decision on storefront pricing by Friday",
+    "reference": "We need a decision on storefront pricing by Friday.",
+    "note": "missing article"
+  },
+  {
+    "id": "typos-110",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "Ajith have shared the mockups already",
+    "reference": "Ajith has shared the mockups already."
+  },
+  {
+    "id": "typos-111",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "there is three options on the table",
+    "reference": "There are three options on the table."
+  },
+  {
+    "id": "typos-112",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "the new flow is more better for first-time merchants",
+    "reference": "The new flow is better for first-time merchants.",
+    "note": "double comparative; minimal fix drops more"
+  },
+  {
+    "id": "typos-113",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "can you seperate the Chennai and Bengaluru cohorts in the dashboard?",
+    "reference": "Can you separate the Chennai and Bengaluru cohorts in the dashboard?"
+  },
+  {
+    "id": "typos-114",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "the calender invite still says 4pm, please update",
+    "reference": "The calendar invite still says 4pm, please update."
+  },
+  {
+    "id": "typos-115",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "tommorow's standup is cancelled",
+    "reference": "Tomorrow's standup is cancelled.",
+    "note": "cancelled stays British double-l"
+  },
+  {
+    "id": "typos-116",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "wich variant won the test?",
+    "reference": "Which variant won the test?"
+  },
+  {
+    "id": "typos-117",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "the upload fails becuase the image exceeds 5MB",
+    "reference": "The upload fails because the image exceeds 5MB."
+  },
+  {
+    "id": "typos-118",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "hold the rollout untill Priya signs off",
+    "reference": "Hold the rollout until Priya signs off."
+  },
+  {
+    "id": "typos-119",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "we finally acheived sub-second load on the catalogue page",
+    "reference": "We finally achieved sub-second load on the catalogue page."
+  },
+  {
+    "id": "typos-120",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "I beleive the drop is from the new permission prompt",
+    "reference": "I believe the drop is from the new permission prompt."
+  },
+  {
+    "id": "typos-121",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "the pilot was a clear sucess across all 50 merchants",
+    "reference": "The pilot was a clear success across all 50 merchants."
+  },
+  {
+    "id": "typos-122",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "the report will be avaliable by end of day",
+    "reference": "The report will be available by end of day."
+  },
+  {
+    "id": "typos-123",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "staging enviroment is down again",
+    "reference": "Staging environment is down again."
+  },
+  {
+    "id": "typos-124",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "the buisness messaging spec needs one more pass",
+    "reference": "The business messaging spec needs one more pass."
+  },
+  {
+    "id": "typos-125",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "move this to the bugs catagory please",
+    "reference": "Move this to the bugs category please."
+  },
+  {
+    "id": "typos-126",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "we should priortise the payout fix over the badge work",
+    "reference": "We should prioritise the payout fix over the badge work.",
+    "note": "misspelling resolves to British prioritise, not prioritize"
+  },
+  {
+    "id": "typos-127",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "merge it immediatly after the review",
+    "reference": "Merge it immediately after the review."
+  },
+  {
+    "id": "typos-128",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "is the extra confirmation step really neccessary?",
+    "reference": "Is the extra confirmation step really necessary?"
+  },
+  {
+    "id": "typos-129",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "aparently the merchants never saw the banner",
+    "reference": "Apparently the merchants never saw the banner."
+  },
+  {
+    "id": "typos-130",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "the two flows are too similiar to test separately",
+    "reference": "The two flows are too similar to test separately."
+  },
+  {
+    "id": "typos-131",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "the widget is not compatable with Android 10",
+    "reference": "The widget is not compatible with Android 10."
+  },
+  {
+    "id": "typos-132",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "no responce from the payments team yet",
+    "reference": "No response from the payments team yet."
+  },
+  {
+    "id": "typos-133",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "this happens alot on slow networks",
+    "reference": "This happens a lot on slow networks."
+  },
+  {
+    "id": "typos-134",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "thier catalogue has over 300 items",
+    "reference": "Their catalogue has over 300 items."
+  },
+  {
+    "id": "typos-135",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "the onboarding questionaire is too long",
+    "reference": "The onboarding questionnaire is too long."
+  },
+  {
+    "id": "typos-136",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "send the failure mesage to the merchant, not the buyer",
+    "reference": "Send the failure message to the merchant, not the buyer."
+  },
+  {
+    "id": "typos-137",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "did you checked the staging logs?",
+    "reference": "Did you check the staging logs?"
+  },
+  {
+    "id": "typos-138",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "she suggest we drop the step entirely",
+    "reference": "She suggests we drop the step entirely."
+  },
+  {
+    "id": "typos-139",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "the numbers looks wrong for the Hyderabad cohort",
+    "reference": "The numbers look wrong for the Hyderabad cohort."
+  },
+  {
+    "id": "typos-140",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "each merchant have their own storefront link",
+    "reference": "Each merchant has their own storefront link."
+  },
+  {
+    "id": "typos-141",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "we was planning to ship this week, now blocked on design",
+    "reference": "We were planning to ship this week, now blocked on design."
+  },
+  {
+    "id": "typos-142",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "the fix have been merged, waiting on the build",
+    "reference": "The fix has been merged, waiting on the build."
+  },
+  {
+    "id": "typos-143",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "one of the merchants were double charged",
+    "reference": "One of the merchants was double charged."
+  },
+  {
+    "id": "typos-144",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "he go through onboarding twice and dropped off both times",
+    "reference": "He went through onboarding twice and dropped off both times."
+  },
+  {
+    "id": "typos-145",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "I have saw this crash before on the Pixel",
+    "reference": "I have seen this crash before on the Pixel."
+  },
+  {
+    "id": "typos-146",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "the spec does not covers the offline case",
+    "reference": "The spec does not cover the offline case."
+  },
+  {
+    "id": "typos-147",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "we got fourty complaints since the rollout",
+    "reference": "We got forty complaints since the rollout.",
+    "note": "got must stay got, not become received"
+  },
+  {
+    "id": "typos-148",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "the badge dissapears after logout",
+    "reference": "The badge disappears after logout."
+  },
+  {
+    "id": "typos-149",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "accross all cohorts the drop is around 8%",
+    "reference": "Across all cohorts the drop is around 8%."
+  },
+  {
+    "id": "typos-150",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "the migration is finaly done",
+    "reference": "The migration is finally done."
+  },
+  {
+    "id": "typos-151",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "adress the payout delay first; everything else can wait",
+    "reference": "Address the payout delay first; everything else can wait."
+  },
+  {
+    "id": "typos-152",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "please grammer check the merchant-facing copy before we ship",
+    "reference": "Please grammar check the merchant-facing copy before we ship."
+  },
+  {
+    "id": "typos-153",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "the rollout scheduel slipped by a week",
+    "reference": "The rollout schedule slipped by a week."
+  },
+  {
+    "id": "typos-154",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "we underestimed the KYC review time",
+    "reference": "We underestimated the KYC review time."
+  },
+  {
+    "id": "typos-155",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "the funnel anlaysis is in the shared drive",
+    "reference": "The funnel analysis is in the shared drive."
+  },
+  {
+    "id": "typos-156",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "the OTP arrives twcie on some devices",
+    "reference": "The OTP arrives twice on some devices."
+  },
+  {
+    "id": "typos-157",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "the empty state desing is still pending",
+    "reference": "The empty state design is still pending."
+  },
+  {
+    "id": "typos-158",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "our stongest cohort is Coimbatore this month",
+    "reference": "Our strongest cohort is Coimbatore this month."
+  },
+  {
+    "id": "typos-159",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "the dashbord loads blank on first open",
+    "reference": "The dashboard loads blank on first open."
+  },
+  {
+    "id": "typos-160",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "verifed badges go live for the pilot group tonight",
+    "reference": "Verified badges go live for the pilot group tonight."
+  },
+  {
+    "id": "typos-161",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "the campain drove 2k installs in Chennai",
+    "reference": "The campaign drove 2k installs in Chennai."
+  },
+  {
+    "id": "typos-162",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "the onboaring drop-off is worst on step three",
+    "reference": "The onboarding drop-off is worst on step three."
+  },
+  {
+    "id": "typos-163",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "she has wrote the summary already",
+    "reference": "She has written the summary already."
+  },
+  {
+    "id": "typos-164",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "the retenion curve flattens after week four",
+    "reference": "The retention curve flattens after week four."
+  },
+  {
+    "id": "typos-165",
+    "kind": "typos",
+    "source": "synthetic",
+    "input": "do we knows why the Hyderabad numbers spiked?",
+    "reference": "Do we know why the Hyderabad numbers spiked?"
+  }
+]

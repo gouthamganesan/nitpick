@@ -1,0 +1,162 @@
+[
+  {
+    "id": "fmt-101",
+    "kind": "formatting",
+    "source": "synthetic",
+    "input": "@arvind can you reveiw the empty state today?",
+    "reference": "@arvind can you review the empty state today?",
+    "note": "@mention stays lowercase and byte-identical"
+  },
+  {
+    "id": "fmt-102",
+    "kind": "formatting",
+    "source": "synthetic",
+    "input": "the pricing doc is at https://notes.example.com/storefront-pricing, plesae read before standup",
+    "reference": "The pricing doc is at https://notes.example.com/storefront-pricing, please read before standup.",
+    "note": "URL must survive byte-identical"
+  },
+  {
+    "id": "fmt-103",
+    "kind": "formatting",
+    "source": "synthetic",
+    "input": "the crash is in `CatalogueUploader.swift`, occured after the retry fix",
+    "reference": "The crash is in `CatalogueUploader.swift`, occurred after the retry fix.",
+    "note": "backticked filename preserved"
+  },
+  {
+    "id": "fmt-104",
+    "kind": "formatting",
+    "source": "synthetic",
+    "input": "hit the /v2/merchants/verify endpoint twice and you get a 409, definately a bug",
+    "reference": "Hit the /v2/merchants/verify endpoint twice and you get a 409, definitely a bug.",
+    "note": "API endpoint path preserved"
+  },
+  {
+    "id": "fmt-105",
+    "kind": "formatting",
+    "source": "synthetic",
+    "input": "BUILD-42 is blocked untill the API contract is final",
+    "reference": "BUILD-42 is blocked until the API contract is final.",
+    "note": "work-item key preserved"
+  },
+  {
+    "id": "fmt-106",
+    "kind": "formatting",
+    "source": "synthetic",
+    "input": "shiped 🎉 the badge is live for the pilot cohort",
+    "reference": "Shipped 🎉 the badge is live for the pilot cohort.",
+    "note": "emoji preserved"
+  },
+  {
+    "id": "fmt-107",
+    "kind": "formatting",
+    "source": "synthetic",
+    "input": "the config lives in ~/arattai/config/staging.yml, chnage it only via the deploy script",
+    "reference": "The config lives in ~/arattai/config/staging.yml, change it only via the deploy script.",
+    "note": "file path preserved"
+  },
+  {
+    "id": "fmt-108",
+    "kind": "formatting",
+    "source": "synthetic",
+    "input": "**Blocker:** the KYC service is down agian",
+    "reference": "**Blocker:** the KYC service is down again.",
+    "note": "bold markdown preserved"
+  },
+  {
+    "id": "fmt-109",
+    "kind": "formatting",
+    "source": "synthetic",
+    "input": "run `npm run seed:merchants` before testing, otherwise the catalouge is empty",
+    "reference": "Run `npm run seed:merchants` before testing, otherwise the catalogue is empty.",
+    "note": "backticked command preserved"
+  },
+  {
+    "id": "fmt-110",
+    "kind": "formatting",
+    "source": "synthetic",
+    "input": "@priya the funnel numbers looks off after step two",
+    "reference": "@priya the funnel numbers look off after step two.",
+    "note": "@mention preserved; only the verb agreement is fixed"
+  },
+  {
+    "id": "fmt-111",
+    "kind": "formatting",
+    "source": "synthetic",
+    "input": "logs are in /var/log/arattai/otp.log if anyone want to dig",
+    "reference": "Logs are in /var/log/arattai/otp.log if anyone wants to dig.",
+    "note": "log path preserved"
+  },
+  {
+    "id": "fmt-112",
+    "kind": "formatting",
+    "source": "synthetic",
+    "input": "the fix is in PR #214, watiing on review from Ajith",
+    "reference": "The fix is in PR #214, waiting on review from Ajith.",
+    "note": "PR reference preserved"
+  },
+  {
+    "id": "fmt-113",
+    "kind": "formatting",
+    "source": "synthetic",
+    "input": "see BUILD-77 for context, the repro steps is there",
+    "reference": "See BUILD-77 for context, the repro steps are there.",
+    "note": "work-item key preserved"
+  },
+  {
+    "id": "fmt-114",
+    "kind": "formatting",
+    "source": "synthetic",
+    "input": "use `feature_flag.storefront_v2` to toggle, its off by default",
+    "reference": "Use `feature_flag.storefront_v2` to toggle, it's off by default.",
+    "note": "backticked flag name preserved"
+  },
+  {
+    "id": "fmt-115",
+    "kind": "formatting",
+    "source": "synthetic",
+    "input": "the staging URL is https://staging.arattai.example/store, loads blank on first opne",
+    "reference": "The staging URL is https://staging.arattai.example/store, loads blank on first open.",
+    "note": "URL preserved"
+  },
+  {
+    "id": "fmt-116",
+    "kind": "formatting",
+    "source": "synthetic",
+    "input": "📌 remider: design review at 3pm today",
+    "reference": "📌 Reminder: design review at 3pm today.",
+    "note": "leading emoji preserved"
+  },
+  {
+    "id": "fmt-117",
+    "kind": "formatting",
+    "source": "synthetic",
+    "input": "@karthik can you shaer the Coimbatore notes?",
+    "reference": "@karthik can you share the Coimbatore notes?",
+    "note": "@mention preserved"
+  },
+  {
+    "id": "fmt-118",
+    "kind": "formatting",
+    "source": "synthetic",
+    "input": "the bug is in `getMerchentDetails()`, teh response mapping is wrong",
+    "reference": "The bug is in `getMerchentDetails()`, the response mapping is wrong.",
+    "note": "the misspelling inside backticks is code and must stay byte-identical; only teh is fixed"
+  },
+  {
+    "id": "fmt-119",
+    "kind": "formatting",
+    "source": "synthetic",
+    "input": "error `E_CATALOGUE_LIMIT` shows up when merchants uplaod item 501",
+    "reference": "Error `E_CATALOGUE_LIMIT` shows up when merchants upload item 501.",
+    "note": "backticked error code preserved"
+  },
+  {
+    "id": "fmt-120",
+    "kind": "formatting",
+    "source": "synthetic",
+    "input": "check the thread in #storefront-launch, decison needed by EOD",
+    "reference": "Check the thread in #storefront-launch, decision needed by EOD.",
+    "note": "channel name preserved"
+  }
+]

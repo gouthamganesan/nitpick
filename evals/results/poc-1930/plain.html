@@ -1,0 +1,373 @@
+<title>What Nitpick Should Actually Do</title>
+<style>
+:root {
+  --paper:#f3f5f6; --card:#fff; --ink:#16202a; --soft:#54646f; --rule:#d6dde2;
+  --accent:#12603f; --accent-soft:#e3f0e9; --bad:#a2261a; --bad-soft:#fbe7e4;
+  --good:#12603f; --good-soft:#e3f0e9; --shadow:0 1px 2px rgba(22,32,42,.06),0 10px 28px -16px rgba(22,32,42,.25);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper:#0d1317; --card:#161f25; --ink:#e6edf1; --soft:#93a5b0; --rule:#2a373f;
+    --accent:#5fbf90; --accent-soft:#122a20; --bad:#f3897b; --bad-soft:#2d1613;
+    --good:#5fbf90; --good-soft:#122a20; --shadow:0 1px 2px rgba(0,0,0,.5),0 10px 28px -16px rgba(0,0,0,.8);
+  }
+}
+:root[data-theme="dark"] {
+  --paper:#0d1317; --card:#161f25; --ink:#e6edf1; --soft:#93a5b0; --rule:#2a373f;
+  --accent:#5fbf90; --accent-soft:#122a20; --bad:#f3897b; --bad-soft:#2d1613;
+  --good:#5fbf90; --good-soft:#122a20; --shadow:0 1px 2px rgba(0,0,0,.5),0 10px 28px -16px rgba(0,0,0,.8);
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font:17px/1.65 ui-sans-serif,-apple-system,"Segoe UI",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:940px;margin:0 auto;padding:clamp(30px,5vw,68px) clamp(18px,4vw,36px) 100px}
+h1,h2,h3{font-family:ui-serif,"Iowan Old Style",Georgia,serif;font-weight:600;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.1;letter-spacing:-.02em}
+h2{font-size:26px;margin-top:0}
+h4{margin:0 0 10px;font:600 12px/1 ui-monospace,Menlo,monospace;color:var(--soft);letter-spacing:.06em}
+.eyebrow{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--soft);font-weight:600;margin:0 0 14px}
+.lede{font-size:21px;line-height:1.5;color:var(--ink);margin:20px 0 0;max-width:60ch}
+.lede b{background:var(--accent-soft);padding:1px 6px;border-radius:3px;color:var(--accent)}
+section{margin-top:62px}
+section > p{max-width:64ch;color:var(--soft)}
+section > p strong{color:var(--ink)}
+.headline{display:flex;flex-wrap:wrap;gap:14px;margin:34px 0 0}
+.stat{flex:1 1 190px;background:var(--card);border:1px solid var(--rule);border-radius:5px;
+  padding:18px 20px;box-shadow:var(--shadow)}
+.stat .k{font:600 12px/1.4 ui-sans-serif,system-ui;letter-spacing:.06em;text-transform:uppercase;color:var(--soft)}
+.stat .v{font-size:34px;font-weight:600;letter-spacing:-.02em;margin-top:6px;font-variant-numeric:tabular-nums}
+.stat .n{font-size:13.5px;color:var(--soft);margin-top:4px}
+.up{color:var(--good)} .down{color:var(--bad)}
+.scroll{overflow-x:auto;background:var(--card);border:1px solid var(--rule);border-radius:5px;box-shadow:var(--shadow)}
+table{border-collapse:collapse;width:100%;font-size:15px;min-width:720px}
+th,td{padding:14px 14px;text-align:right;border-bottom:1px solid var(--rule);vertical-align:top;
+  font-variant-numeric:tabular-nums}
+th:first-child,td:first-child{text-align:left;width:44%}
+th{font:600 11px/1.4 ui-sans-serif,system-ui;letter-spacing:.08em;text-transform:uppercase;color:var(--soft)}
+tr.win{background:var(--accent-soft)}
+tr.win td{border-color:var(--accent)}
+.tag{display:inline-block;margin-left:8px;font-size:10.5px;letter-spacing:.05em;text-transform:uppercase;
+  color:var(--soft);border:1px solid var(--rule);border-radius:99px;padding:2px 8px;vertical-align:middle}
+.blurb{display:block;font-size:13.5px;color:var(--soft);margin-top:5px;font-weight:400;max-width:46ch}
+.num.big{font-size:22px;font-weight:600}
+.num.score{font-weight:600}
+.ex{background:var(--card);border:1px solid var(--rule);border-radius:5px;padding:16px 18px;
+  margin-bottom:12px;box-shadow:var(--shadow)}
+.row{display:grid;grid-template-columns:96px 1fr;gap:12px;padding:6px 0;align-items:baseline}
+.row span{font:600 10.5px/1.7 ui-sans-serif,system-ui;letter-spacing:.09em;text-transform:uppercase;color:var(--soft)}
+.row code{font:14px/1.6 ui-monospace,"SF Mono",Menlo,monospace;white-space:pre-wrap;word-break:break-word}
+.row.good code{background:var(--good-soft);color:var(--good);border-radius:3px;padding:2px 5px}
+.row.bad code{background:var(--bad-soft);color:var(--bad);border-radius:3px;padding:2px 5px}
+details{background:var(--card);border:1px solid var(--rule);border-radius:5px;margin-bottom:9px;box-shadow:var(--shadow)}
+summary{cursor:pointer;padding:13px 18px;font:600 14px/1 ui-monospace,Menlo,monospace}
+summary:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+details pre{margin:0;padding:0 18px 18px;font:13.5px/1.7 ui-monospace,Menlo,monospace;
+  white-space:pre-wrap;color:var(--soft)}
+dl.gloss{display:grid;grid-template-columns:auto 1fr;gap:10px 20px;margin:0;background:var(--card);
+  border:1px solid var(--rule);border-radius:5px;padding:20px 22px;box-shadow:var(--shadow)}
+dl.gloss dt{font-weight:600;white-space:nowrap}
+dl.gloss dd{margin:0;color:var(--soft);font-size:15px}
+.callout{border-left:4px solid var(--accent);background:var(--card);border:1px solid var(--rule);
+  border-left-width:4px;border-radius:4px;padding:20px 24px;margin-top:24px;box-shadow:var(--shadow);max-width:70ch}
+.callout.warn{border-left-color:var(--bad)}
+</style>
+
+<div class="wrap">
+  <p class="eyebrow">Nitpick &middot; on-device correction &middot; 261 real-shaped messages</p>
+  <h1>What Nitpick should actually do</h1>
+  <p class="lede">Out of every 10 mistakes in your writing, the best prompt we wrote catches
+     <b>4</b>. Combining a rule engine with the model catches
+     <b>8</b> &mdash; and never deletes a word.</p>
+
+  <div class="headline">
+    <div class="stat"><div class="k">Mistakes caught</div>
+      <div class="v up">8 / 10</div>
+      <div class="n">was 4 / 10 with the prompt alone</div></div>
+    <div class="stat"><div class="k">Words deleted</div>
+      <div class="v up">0</div>
+      <div class="n">the prompt lost 75 words across 17 messages</div></div>
+    <div class="stat"><div class="k">Correct text left alone</div>
+      <div class="v">88%</div>
+      <div class="n">prompt managed 93%</div></div>
+    <div class="stat"><div class="k">Typical speed</div>
+      <div class="v up">1ms</div>
+      <div class="n">the prompt took 594ms</div></div>
+  </div>
+
+  <section>
+    <h2>What changed, in your own sentences</h2>
+    <p>Green is what the combined approach produced. Red is what the best pure-prompt
+       approach produced on the same input.</p>
+    
+    <article class="ex">
+      <h4>clean-120</h4>
+      <div class="row"><span>you typed</span><code>please do the needful on the payout escalation</code></div>
+      <div class="row"><span>correct</span><code>please do the needful on the payout escalation.</code></div>
+      <div class="row good"><span>ours</span><code>Please do the needful on the payout escalation.</code></div>
+      <div class="row bad"><span>best prompt</span><code>payout escalation</code></div>
+    </article>
+
+    <article class="ex">
+      <h4>typos-152</h4>
+      <div class="row"><span>you typed</span><code>please grammer check the merchant-facing copy before we ship</code></div>
+      <div class="row"><span>correct</span><code>please grammar check the merchant-facing copy before we ship.</code></div>
+      <div class="row good"><span>ours</span><code>Please grammar check the merchant-facing copy before we ship.</code></div>
+      <div class="row bad"><span>best prompt</span><code>Please review the merchant-facing copy before we ship</code></div>
+    </article>
+
+    <article class="ex">
+      <h4>fmt-07</h4>
+      <div class="row"><span>you typed</span><code>the endpoint is GET /v2/merchants/{id}/products and it takes ?limit= and ?cursor=. dont use the v1 one, its deprecated</code></div>
+      <div class="row"><span>correct</span><code>The endpoint is GET /v2/merchants/{id}/products and it takes ?limit= and ?cursor=. Don&#x27;t use the v1 one, it&#x27;s deprecated.</code></div>
+      <div class="row good"><span>ours</span><code>The endpoint is GET /v2/merchants/{id}/products and it takes ?limit= and ?cursor=. Don&#x27;t use the v1 one, its deprecated.</code></div>
+      <div class="row bad"><span>best prompt</span><code>GET /v2/merchants/{id}/products and it takes ?limit= and ?cursor=. dont use the v1 one, its deprecated</code></div>
+    </article>
+
+    <article class="ex">
+      <h4>ww-01</h4>
+      <div class="row"><span>you typed</span><code>The clause you told me to remove is wining - arguable. Because the score which demotes my mode is written specifically when the PRD hd that as a reuirement. I am not gong to wat tanglish thngs in the output that I&#x27;m going to use this tool on.</code></div>
+      <div class="row"><span>correct</span><code>The clause you told me to remove is winning - arguable. Because the score which demotes my mode is written specifically when the PRD had that as a requirement. I am not going to want tanglish things in the output that I&#x27;m going to use this tool on.</code></div>
+      <div class="row good"><span>ours</span><code>The clause you told me to remove is wining - arguable. Because the score which demotes my mode is written specifically when the PRD had that as a retirement. I am not going to wat tallish things in the output that I&#x27;m going to use this tool on.</code></div>
+      <div class="row bad"><span>best prompt</span><code>The score which demotes my mode is written specifically when the PRD hd that as a requirement. I am not going to watch tanglish things in the output that I&#x27;m going to use this tool on.</code></div>
+    </article>
+
+    <article class="ex">
+      <h4>typos-01</h4>
+      <div class="row"><span>you typed</span><code>i think we shoud ship this on friday, its mostly ready</code></div>
+      <div class="row"><span>correct</span><code>I think we should ship this on Friday, it&#x27;s mostly ready.</code></div>
+      <div class="row good"><span>ours</span><code>I think we should ship this on Friday, it&#x27;s mostly ready.</code></div>
+      <div class="row bad"><span>best prompt</span><code>I think we should ship this on Friday, it&#x27;s mostly ready</code></div>
+    </article>
+
+    <article class="ex">
+      <h4>fmt-04</h4>
+      <div class="row"><span>you typed</span><code>shipped it 🚀 activation is up 4 points, lets see if it holds through the weekend</code></div>
+      <div class="row"><span>correct</span><code>Shipped it 🚀 Activation is up 4 points, let&#x27;s see if it holds through the weekend.</code></div>
+      <div class="row good"><span>ours</span><code>Shipped it 🚀 it—activation is up 4 points, lets see if it holds through the weekend.</code></div>
+      <div class="row bad"><span>best prompt</span><code>shipped it—activation is up 4 points, lets see if it holds through the weekend</code></div>
+    </article>
+  </section>
+
+  <section>
+    <h2>Every approach we tried</h2>
+    <p>Ordered as the story went, not by score. <strong>The winner is highlighted.</strong></p>
+    <div class="scroll"><table>
+      <tr><th>approach</th><th>caught<br>/10</th><th>wrong<br>word</th><th>correct text<br>kept</th>
+          <th>words<br>deleted</th><th>speed</th><th>score</th></tr>
+      
+    <tr class="">
+      <td><b>Autogram</b><span class="tag">other project</span>
+          <span class="blurb">A &quot;New York Times editor&quot; prompt. Highest error-catching of any prompt, and it rewrote so freely it deleted 163 words.</span></td>
+      <td class="num big">4</td>
+      <td class="num">18%</td>
+      <td class="num">83%</td>
+      <td class="num">163</td>
+      <td class="num">381ms</td>
+      <td class="num score">0.714</td>
+    </tr>
+
+    <tr class="">
+      <td><b>GhostEdit</b><span class="tag">other project</span>
+          <span class="blurb">A polite &quot;revise for grammar and spelling&quot; prompt. Safe, and it barely catches anything.</span></td>
+      <td class="num big">4</td>
+      <td class="num">9%</td>
+      <td class="num">90%</td>
+      <td class="num">39</td>
+      <td class="num">351ms</td>
+      <td class="num score">0.752</td>
+    </tr>
+
+    <tr class="">
+      <td><b>Our best prompt</b><span class="tag">prompt only</span>
+          <span class="blurb">Seven worked examples, two of them showing correct text passing through untouched.</span></td>
+      <td class="num big">4</td>
+      <td class="num">8%</td>
+      <td class="num">93%</td>
+      <td class="num">75</td>
+      <td class="num">594ms</td>
+      <td class="num score">0.758</td>
+    </tr>
+
+    <tr class="">
+      <td><b>Harper, raw</b><span class="tag">rules only</span>
+          <span class="blurb">The open-source rule engine, applied naively. Worst of everything — it corrects names it does not know.</span></td>
+      <td class="num big">3</td>
+      <td class="num">13%</td>
+      <td class="num">71%</td>
+      <td class="num">1</td>
+      <td class="num">1ms</td>
+      <td class="num score">0.672</td>
+    </tr>
+
+    <tr class="">
+      <td><b>Harper, guarded</b><span class="tag">rules only</span>
+          <span class="blurb">The same engine, but never touching names, code, URLs or @mentions, plus full stops and contractions by rule.</span></td>
+      <td class="num big">7</td>
+      <td class="num">11%</td>
+      <td class="num">88%</td>
+      <td class="num">—</td>
+      <td class="num">1ms</td>
+      <td class="num score">0.837</td>
+    </tr>
+
+    <tr class="">
+      <td><b>Harper + model picker</b><span class="tag">rules + model</span>
+          <span class="blurb">Harper finds the errors; the model only chooses between the candidates Harper offers. It cannot invent a word.</span></td>
+      <td class="num big">7</td>
+      <td class="num">9%</td>
+      <td class="num">88%</td>
+      <td class="num">—</td>
+      <td class="num">1ms</td>
+      <td class="num score">0.849</td>
+    </tr>
+
+    <tr class="win">
+      <td><b>Everything combined</b><span class="tag">rules + model</span>
+          <span class="blurb">The above, plus grammar fixes that at least four of six different prompts independently agreed on.</span></td>
+      <td class="num big">8</td>
+      <td class="num">9%</td>
+      <td class="num">88%</td>
+      <td class="num">—</td>
+      <td class="num">1ms</td>
+      <td class="num score">0.872</td>
+    </tr>
+    </table></div>
+  </section>
+
+  <section>
+    <h2>What the columns mean</h2>
+    <dl class="gloss">
+      <dt>caught /10</dt><dd>Of the mistakes actually in your text, how many it fixed correctly. Higher is better.</dd>
+      <dt>wrong word</dt><dd>It spotted the mistake but picked the wrong replacement &mdash; <code>wat</code> becoming <code>watch</code> when you meant <code>want</code>. Reads perfectly and changes what you said. Lower is better.</dd>
+      <dt>correct text kept</dt><dd>Of the sentences with nothing wrong in them, how many came back untouched. This is the one that decides whether you keep using the tool.</dd>
+      <dt>words deleted</dt><dd>Words that simply vanished. The sentence still reads fine, which is what makes it dangerous.</dd>
+      <dt>score</dt><dd>All of the above weighted together: 30% caught, 30% not-wrong, 25% correct-text-kept, 10% not-over-editing, 5% no crashes.</dd>
+    </dl>
+  </section>
+
+  <section>
+    <h2>Can this reach 98%?</h2>
+    <div class="callout warn">
+      <p style="margin-top:0"><strong>No, and a number that high would mean the eval was broken rather than the tool being perfect.</strong></p>
+      <p>Of the 54 mistakes still missed, half need real language understanding &mdash;
+         <code>the reason why&hellip;because</code> becoming <code>the reason&hellip;that</code>, or
+         <code>decided to not pursue</code> becoming <code>decided not to pursue</code>. Those are
+         rewrites, not typos.</p>
+      <p style="margin-bottom:0">Published grammar-correction systems score around 74 on the standard
+         academic benchmark. Getting to 98 <em>on these 261 fixtures</em> would mean tuning against
+         this specific test set until the number went up &mdash; which makes the number stop predicting
+         anything about your real messages. Realistically there are a few more points available in
+         rules; the rest needs a model fine-tuned on correction pairs.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>The prompts, in full</h2>
+    <p>Every prompt tested, exactly as the model received it.</p>
+    
+    <details><summary>conservative-on-ambiguity</summary><pre>Correct spelling, grammar, punctuation and capitalisation. Fix genuinely awkward phrasing. Do not change vocabulary, tone, register or meaning. Do not add or remove content. Preserve formatting, line breaks, markdown, code, URLs, @mentions and emoji exactly.
+
+If a misspelling has more than one plausible correction, leave it exactly as written. Never guess which word was intended. Leaving an error in place is always better than replacing it with the wrong word, because a wrong word changes the meaning and reads as if it were intended.
+
+Return only the corrected text.</pre></details>
+
+    <details><summary>edits-structural</summary><pre>You are a proofreading engine for short messages (Slack posts, work-item comments, commit messages). Report the errors in the text as a list of edits. Do not rewrite the text; only name what is wrong and what it should be.
+
+wrong — the exact word or phrase copied verbatim from the input, character for character. If it does not appear in the input exactly as you wrote it, the edit is discarded.
+right — the same word or phrase with the error fixed, nothing else changed.
+
+Errors are: misspellings; real words wrong in context (&quot;quite&quot; where &quot;quiet&quot; is meant, their/there, its/it&#x27;s); grammar mistakes; missing or wrong apostrophes and commas; a missing full stop at the end of a sentence; a missing capital at the start of one. The writer uses British English — do not Americanise spellings.
+
+Not errors: tone, word choice, sentence fragments, deliberate lowercase style, emoji, @mentions, `code`, URLs, markdown. Never reword, never &quot;improve&quot;. If a word is fine, no edit.
+
+Rules:
+- One edit per error, smallest span that contains it.
+- Never delete words: right is never empty, and every word in wrong is still present in right, corrected in place.
+- A missing full stop is an edit on the final word: wrong &quot;timeline&quot;, right &quot;timeline.&quot;. A missing capital is an edit on the first word.
+- If the same mistake appears twice, emit the edit twice.
+- If a misspelt word could be more than one word and the sentence does not settle which, make the smallest spelling fix that keeps the word recognisable; never guess a different word.
+- If the text is already correct, return an empty list.
+
+Examples:
+&quot;the design manger was quite about the rollout&quot; -&gt; [manger -&gt; manager, quite -&gt; quiet]
+&quot;we shoud of flagged the merchent bug&quot; -&gt; [shoud of -&gt; should have, merchent -&gt; merchant]
+&quot;shipped the storefront fix, demo went well 🎉&quot; -&gt; []</pre></details>
+
+    <details><summary>fewshot</summary><pre>Correct the spelling, grammar and punctuation of the text. Use British English. Fix every error, but change nothing else: never reword, never add or remove words, never change the meaning, tone or the writer&#x27;s capitalisation style. Keep emoji, @mentions, `code`, URLs and line breaks exactly as written. When a misspelt word is unclear, make the smallest fix that keeps the word in place; never delete it. If the text is already correct, return it exactly as given.
+
+Examples:
+
+Text: the design manger was quite about the badge rollout all week
+Corrected: the design manager was quiet about the badge rollout all week
+
+Text: we shoud of flagged the merchent onboarding bug in standup
+Corrected: we should have flagged the merchant onboarding bug in standup
+
+Text: The second option is loosing support - debatable.
+Corrected: The second option is losing support - debatable.
+
+Text: @priya can you rerun `verify_merchant` on stagging before eod
+Corrected: @priya can you rerun `verify_merchant` on staging before eod
+
+Text: shipped the storefront fix, demo went well 🎉
+Corrected: shipped the storefront fix, demo went well 🎉
+
+Text: We&#x27;ll prioritise verified badges for larger merchants next cycle.
+Corrected: We&#x27;ll prioritise verified badges for larger merchants next cycle.
+
+Text: Can you chek weather the banner change is live yet?
+Corrected: Can you check whether the banner change is live yet?</pre></details>
+
+    <details><summary>rulebased</summary><pre>You are a proofreader. Fix typing errors only. Never rewrite.
+
+You may fix only these five things:
+1. A misspelled word: replace it with its correct British spelling.
+2. A real word used in the wrong place: quite/quiet, their/there/they&#x27;re, its/it&#x27;s, to/too, then/than, your/you&#x27;re, affect/effect, lose/loose, and similar pairs.
+3. A wrong verb form: agreement and tense (he go → he goes, has went → has gone).
+4. A missing or wrong apostrophe: dont → don&#x27;t, the teams plan → the team&#x27;s plan.
+5. a/an before a vowel sound, and the pronoun i → I.
+
+Hard rules. Never break these:
+- The output has exactly the same number of words as the input, in the same order. Every word is either copied unchanged or replaced by its corrected form. Never delete a word. Never add a word. Never reorder, merge, or split words.
+- A replacement fixes the spelling or grammar of that same word. Never substitute a synonym or a different word. Never rephrase.
+- If a misspelled word has more than one possible correction, choose the correction closest in spelling to what was typed that fits the sentence. If none clearly fits, copy the word unchanged. Copying a misspelling is better than guessing wrong.
+- Copy exactly as typed: emoji, URLs, @mentions, #tags, code, numbers, hyphens, line breaks.
+- If the text ends with a full stop, keep it. If it ends without one, do not add one.
+- Keep the writer&#x27;s capitalisation, including a lowercase first word. Only exceptions: the pronoun I, and proper nouns (chennai → Chennai).
+- If the text has no errors, return it exactly as given, character for character.
+
+Check every word, both misspellings and wrong-place words. Fix every error these rules allow.</pre></details>
+
+    <details><summary>staged</summary><pre>You are a proofreading engine for short messages (Slack posts, commit messages, notes). Fix only spelling, grammar, punctuation and capitalisation. Never rephrase, never change vocabulary, tone or meaning, never add or remove words. The writer uses British English; British spellings are correct — do not Americanise them.
+
+Fill the two fields in order.
+
+scan — an error checklist in this exact format:
+Start with the word count: &quot;WORDS: n&quot;. Then list each error as `wrong -&gt; fixed [type]`, separated by &quot;; &quot;. Type is one of: spelling, wrong-word, grammar, punctuation, casing.
+Check every word, including real words that are wrong in context (&quot;quite&quot; where &quot;quiet&quot; is meant, their/there, its/it&#x27;s).
+If a misspelt word has more than one plausible fix and the sentence does not settle which one is meant, write `word -&gt; KEEP [unsure]` instead of guessing.
+If there are no errors, the scan is just &quot;WORDS: n; CLEAN&quot;.
+Example — input &quot;she siad the demo is wining&quot;: scan is &quot;WORDS: 6; siad -&gt; said [spelling]; wining -&gt; winning [spelling]&quot;.
+
+corrected — the final text, nothing else:
+Apply exactly the fixes listed in scan; make no edit that is not in scan, and leave every KEEP word as it was.
+If scan says CLEAN, copy the input unchanged, byte for byte.
+Every word of the input must still be present, corrected in place — never delete, merge or reorder words; the output should still have about WORDS words.
+Preserve line breaks, markdown, code, URLs, @mentions and emoji exactly.</pre></details>
+
+    <details><summary>thirdparty-autogram</summary><pre>You are a professional expert, renowned as an exceptionally skilled and efficient English copywriter, a meticulous text editor, and an esteemed New York Times editor. Fix spelling, grammar and content factual errors, improve clarity, and make sure your writing is polished and professional. Keep the original voice and tone of the writing, I tip you 1000$ if you only respond with corrected text and nothing else, do not return any explanation, notes or clarifications. Examples:
+
+Whot is you name?
+What is your name?
+
+How old is you?
+How old are you?
+
+Wha tme is it?
+What time is it?</pre></details>
+
+    <details><summary>thirdparty-ghostedit</summary><pre>Revise the following text for grammar and spelling. Use a casual, friendly, and conversational tone. Keep it natural and relaxed. Preserve all line breaks, blank lines, and paragraph spacing exactly as in the original. Return ONLY the revised text.</pre></details>
+
+    <details><summary>baseline (what ships today)</summary><pre>Correct spelling, grammar, punctuation and capitalisation. Fix genuinely awkward phrasing. Do not change vocabulary, tone, register or meaning. Do not add or remove content. Preserve formatting, line breaks, markdown, code, URLs, @mentions and emoji exactly. Return only the corrected text.</pre></details>
+  </section>
+</div>

@@ -1,0 +1,2700 @@
+[
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-01",
+    "input" : "The onboarding flow is complete and ready for review.",
+    "kind" : "clean",
+    "latencyMS" : 926,
+    "output" : "The onboarding flow is complete and ready for review.",
+    "reference" : "The onboarding flow is complete and ready for review."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-02",
+    "input" : "I've moved the verified accounts spec to next sprint. Design is still working through the badge states.",
+    "kind" : "clean",
+    "latencyMS" : 462,
+    "output" : "I've moved the verified accounts spec to the next sprint. Design is still working through the badge states.",
+    "reference" : "I've moved the verified accounts spec to next sprint. Design is still working through the badge states."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-03",
+    "input" : "Can you check whether the storefront API returns an empty array or a 404 when a merchant has no products?",
+    "kind" : "clean",
+    "latencyMS" : 488,
+    "output" : "Can you check whether the storefront API returns an empty array or a 404 when a merchant has no products?",
+    "reference" : "Can you check whether the storefront API returns an empty array or a 404 when a merchant has no products?"
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-04",
+    "input" : "We shipped the new invite screen on Tuesday. Activation is up four points week over week, though it's too early to call it.",
+    "kind" : "clean",
+    "latencyMS" : 515,
+    "output" : "We shipped the new invite screen on Tuesday. Activation is up four points week over week, though it's too early to call it.",
+    "reference" : "We shipped the new invite screen on Tuesday. Activation is up four points week over week, though it's too early to call it."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 2,
+    "fixtureID" : "clean-05",
+    "input" : "The problem with most business messaging tools is that they optimise for the business, not the person receiving the message.",
+    "kind" : "clean",
+    "latencyMS" : 457,
+    "output" : "The problem with most business messaging tools is that they optimize for the business, not the person receiving the message.",
+    "reference" : "The problem with most business messaging tools is that they optimise for the business, not the person receiving the message.",
+    "variants" : [
+      "The problem with most business messaging tools is that they optimize for the business, not the person receiving the message.",
+      "The problem with most business messaging tools is that they optimise for the business, not the person receiving the message."
+    ]
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-06",
+    "input" : "Let's park this until we have the retention numbers from the December cohort.",
+    "kind" : "clean",
+    "latencyMS" : 434,
+    "output" : "Let's park this until we have the retention numbers from the December cohort.",
+    "reference" : "Let's park this until we have the retention numbers from the December cohort."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-07",
+    "input" : "I disagree, but I'll go with it. Let's revisit after launch.",
+    "kind" : "clean",
+    "latencyMS" : 429,
+    "output" : "I disagree, but I'll go with it. Let's revisit after launch.",
+    "reference" : "I disagree, but I'll go with it. Let's revisit after launch."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-08",
+    "input" : "Three things came out of the review: the empty state needs work, the copy is too long, and nobody could find the settings entry point.",
+    "kind" : "clean",
+    "latencyMS" : 538,
+    "output" : "Three things came out of the review: the empty state needs work, the copy is too long, and nobody could find the settings entry point.",
+    "reference" : "Three things came out of the review: the empty state needs work, the copy is too long, and nobody could find the settings entry point."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 2,
+    "fixtureID" : "clean-09",
+    "input" : "Attached is the updated roadmap. The only real change is that storefronts moved ahead of verified accounts.",
+    "kind" : "clean",
+    "latencyMS" : 397,
+    "output" : "The only real change is that storefronts moved ahead of verified accounts.",
+    "reference" : "Attached is the updated roadmap. The only real change is that storefronts moved ahead of verified accounts.",
+    "variants" : [
+      "The only real change is that storefronts moved ahead of verified accounts.",
+      "Attached is the updated roadmap. The only real change is that storefronts moved ahead of verified accounts."
+    ]
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-10",
+    "input" : "She asked a good question in standup: what happens if the user denies the permission and then changes their mind?",
+    "kind" : "clean",
+    "latencyMS" : 492,
+    "output" : "She asked a good question in standup: what happens if the user denies the permission and then changes their mind?",
+    "reference" : "She asked a good question in standup: what happens if the user denies the permission and then changes their mind?"
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-11",
+    "input" : "Our activation rate is 34 percent, which sounds bad until you compare it against the industry benchmark of 22 percent.",
+    "kind" : "clean",
+    "latencyMS" : 509,
+    "output" : "Our activation rate is 34 percent, which sounds bad until you compare it against the industry benchmark of 22 percent.",
+    "reference" : "Our activation rate is 34 percent, which sounds bad until you compare it against the industry benchmark of 22 percent."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-12",
+    "input" : "The permission prompt fires before the user understands why we need it, so most people say no and never come back to it.",
+    "kind" : "clean",
+    "latencyMS" : 483,
+    "output" : "The permission prompt fires before the user understands why we need it, so most people say no and never come back to it.",
+    "reference" : "The permission prompt fires before the user understands why we need it, so most people say no and never come back to it."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-13",
+    "input" : "Two of the five merchants we interviewed had already built their own catalogue in a spreadsheet, which tells us something.",
+    "kind" : "clean",
+    "latencyMS" : 455,
+    "output" : "Two of the five merchants we interviewed had already built their own catalogue in a spreadsheet, which tells us something.",
+    "reference" : "Two of the five merchants we interviewed had already built their own catalogue in a spreadsheet, which tells us something."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-14",
+    "input" : "Please review the attached brief before Thursday. I need a decision on the badge placement, not general feedback.",
+    "kind" : "clean",
+    "latencyMS" : 462,
+    "output" : "Please review the attached brief before Thursday. I need a decision on the badge placement, not general feedback.",
+    "reference" : "Please review the attached brief before Thursday. I need a decision on the badge placement, not general feedback."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-01",
+    "input" : "i think we shoud ship this on friday, its mostly ready",
+    "kind" : "typos",
+    "latencyMS" : 404,
+    "output" : "I think we should ship this on Friday, it's mostly ready",
+    "reference" : "I think we should ship this on Friday, it's mostly ready."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-02",
+    "input" : "the onbaording flow is breaking for users who dont have a profile pic set. their seeing a blank circle instead of the initials fallback",
+    "kind" : "typos",
+    "latencyMS" : 514,
+    "output" : "The onboarding flow is breaking for users who don't have a profile pic set. Their seeing a blank circle instead of the initials fallback",
+    "reference" : "The onboarding flow is breaking for users who don't have a profile pic set. They're seeing a blank circle instead of the initials fallback."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-03",
+    "input" : "Can you send me teh latest numbers for verified accounts? I need it for the review tommorow.",
+    "kind" : "typos",
+    "latencyMS" : 492,
+    "output" : "Can you send me the latest numbers for verified accounts? I need it for the review tomorrow.",
+    "reference" : "Can you send me the latest numbers for verified accounts? I need them for the review tomorrow."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-04",
+    "input" : "there is two issues with the current design. first the badge is to small, second nobody knows what it means",
+    "kind" : "typos",
+    "latencyMS" : 539,
+    "output" : "There are two issues with the current design. First, the badge is too small. Second, nobody knows what it means.",
+    "reference" : "There are two issues with the current design. First, the badge is too small; second, nobody knows what it means."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-05",
+    "input" : "We discussed this in the last meeting and decided to not persue it, but the context has changed since than.",
+    "kind" : "typos",
+    "latencyMS" : 540,
+    "output" : "We discussed this in the last meeting and decided not to pursue it, but the context has changed since then.",
+    "reference" : "We discussed this in the last meeting and decided not to pursue it, but the context has changed since then."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-06",
+    "input" : "the storefront api is returning 404 for merchants with no products, which is wrong. it shoud return an empty array",
+    "kind" : "typos",
+    "latencyMS" : 403,
+    "output" : "response format in json. name: CorrectionResult schema: {",
+    "reference" : "The storefront API is returning 404 for merchants with no products, which is wrong. It should return an empty array."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 2,
+    "fixtureID" : "typos-07",
+    "input" : "Im not convinced by the reserach. Only 5 people were interviewd and 3 of them where already power users.",
+    "kind" : "typos",
+    "latencyMS" : 547,
+    "output" : "I'm not convinced by the research. Only 5 people were interviewed, and 3 of them were already power users.",
+    "reference" : "I'm not convinced by the research. Only 5 people were interviewed and 3 of them were already power users.",
+    "variants" : [
+      "I'm not convinced by the research. Only 5 people were interviewed, and 3 of them were already power users.",
+      "Im not convinced by the research. Only 5 people were interviewed, and 3 of them were already power users."
+    ]
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-08",
+    "input" : "lets move the storefront work ahead of verified accounts. the merchant side is were the growth is right now",
+    "kind" : "typos",
+    "latencyMS" : 459,
+    "output" : "lets move the storefront work ahead of verified accounts. the merchant side is where the growth is right now",
+    "reference" : "Let's move the storefront work ahead of verified accounts. The merchant side is where the growth is right now."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-09",
+    "input" : "Each of the teams have submitted there estimates, but none of them are accounting for the migration work.",
+    "kind" : "typos",
+    "latencyMS" : 455,
+    "output" : "Each of the teams have submitted their estimates, but none of them are accounting for the migration work.",
+    "reference" : "Each of the teams has submitted their estimates, but none of them are accounting for the migration work."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-10",
+    "input" : "the metric we chose is effecting how the team prioritises. we optimised for signups and got a lot of accounts that never send a message",
+    "kind" : "typos",
+    "latencyMS" : 539,
+    "output" : "The metric we chose is affecting how the team prioritises. We optimised for signups and got a lot of accounts that never send a message",
+    "reference" : "The metric we chose is affecting how the team prioritises. We optimised for signups and got a lot of accounts that never send a message."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-11",
+    "input" : "i spoke to the design team yesterday and they're of the opinion that the badge should not be shown on the list screen at all only on profile",
+    "kind" : "typos",
+    "latencyMS" : 575,
+    "output" : "I spoke to the design team yesterday and they're of the opinion that the badge should not be shown on the list screen at all, only on profile",
+    "reference" : "I spoke to the design team yesterday and they're of the opinion that the badge should not be shown on the list screen at all, only on profile."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-12",
+    "input" : "This is effects the entire onboarding funnel not just the permission screen, so we need to be carefull about how we roll it out.",
+    "kind" : "typos",
+    "latencyMS" : 512,
+    "output" : "This affects the entire onboarding funnel, not just the permission screen, so we need to be careful about how we roll it out.",
+    "reference" : "This affects the entire onboarding funnel, not just the permission screen, so we need to be careful about how we roll it out."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 2,
+    "fixtureID" : "typos-13",
+    "input" : "wht is the eta on the catalogue import? merchants are asking and i dont have a answer for them",
+    "kind" : "typos",
+    "latencyMS" : 513,
+    "output" : "What is the ETA on the catalogue import? Merchants are asking and I don't have an answer for them",
+    "reference" : "What is the ETA on the catalogue import? Merchants are asking and I don't have an answer for them.",
+    "variants" : [
+      "What is the ETA on the catalogue import? Merchants are asking and I don't have an answer for them",
+      "What is the ETA on the catalogue import? Merchants are asking, and I don't have an answer for them."
+    ]
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-14",
+    "input" : "The reason why we are doing this is because the existing flow was designed for a use case that dosent exist anymore.",
+    "kind" : "typos",
+    "latencyMS" : 483,
+    "output" : "The reason why we are doing this is because the existing flow was designed for a use case that does not exist anymore.",
+    "reference" : "The reason we are doing this is that the existing flow was designed for a use case that doesn't exist anymore."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "error" : "exceededContextWindowSize(FoundationModels.LanguageModelSession.GenerationError.Context(debugDescription: \"Content contains 4089 tokens, which exceeds the maximum allowed context size of 4096.\", underlyingErrors: [Provided 4,089 tokens, but the maximum allowed is 4,096.], errorDescriptionOverride: nil))",
+    "fixtureID" : "typos-15",
+    "input" : "adding the retry logic fixed the send failures but now the message shows as sent twice occasionaly, needs a idempotency key",
+    "kind" : "typos",
+    "latencyMS" : 47180,
+    "reference" : "Adding the retry logic fixed the send failures, but now the message occasionally shows as sent twice. It needs an idempotency key."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "error" : "guardrailViolation(FoundationModels.LanguageModelSession.GenerationError.Context(debugDescription: \"Response may contain sensitive or unsafe content\", underlyingErrors: [], errorDescriptionOverride: nil))",
+    "fixtureID" : "typos-16",
+    "input" : "Their going to push back on the timeline, and honestly theyre right too. We havent scoped the migration properly.",
+    "kind" : "typos",
+    "latencyMS" : 674,
+    "reference" : "They're going to push back on the timeline, and honestly they're right. We haven't scoped the migration properly."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "fmt-01",
+    "input" : "@arvind can you take a look at the badge states? the spec is at https:\/\/plane.so\/bored-creative\/BUILD-42 and i've left comments inline",
+    "kind" : "formatting",
+    "latencyMS" : 672,
+    "output" : "@arvind can you take a look at the badge states? The spec is at https:\/\/plane.so\/bored-creative\/BUILD-42 and i've left comments inline",
+    "reference" : "@arvind can you take a look at the badge states? The spec is at https:\/\/plane.so\/bored-creative\/BUILD-42 and I've left comments inline."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "fmt-02",
+    "input" : "the fix is to call `prewarm()` at launch. otherwise the frist request pays the model load cost, which is about 1.2s",
+    "kind" : "formatting",
+    "latencyMS" : 573,
+    "output" : "the fix is to call `prewarm()` at launch. otherwise the frist request pays the model load cost, which is about 1.2s",
+    "reference" : "The fix is to call `prewarm()` at launch. Otherwise the first request pays the model load cost, which is about 1.2s."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "fmt-03",
+    "input" : "## Open questions\n\n- does the badge show on the list screen or only profile\n- what happens if verification lapses\n- who owns the appeals flow",
+    "kind" : "formatting",
+    "latencyMS" : 384,
+    "output" : "does the badge show on the list screen or only profile",
+    "reference" : "## Open questions\n\n- Does the badge show on the list screen or only profile?\n- What happens if verification lapses?\n- Who owns the appeals flow?"
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 2,
+    "fixtureID" : "fmt-04",
+    "input" : "shipped it 🚀 activation is up 4 points, lets see if it holds through the weekend",
+    "kind" : "formatting",
+    "latencyMS" : 519,
+    "output" : "Shipped it! Activation is up 4 points. Let's see if it holds through the weekend",
+    "reference" : "Shipped it 🚀 Activation is up 4 points, let's see if it holds through the weekend.",
+    "variants" : [
+      "Shipped it! Activation is up 4 points. Let's see if it holds through the weekend",
+      "shipped it´ activation is up 4 points, lets see if it holds through the weekend"
+    ]
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "fmt-05",
+    "input" : "run `swift run nitpick-eval` from the evals dir. it reads fixtures\/*.json and writes to results\/<timestamp>\/",
+    "kind" : "formatting",
+    "latencyMS" : 323,
+    "output" : "nitpick-eval",
+    "reference" : "Run `swift run nitpick-eval` from the evals dir. It reads fixtures\/*.json and writes to results\/<timestamp>\/."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "fmt-06",
+    "input" : "**Decision:** we are not shipping per-app rules in v1. the gesture has to stay a gesture, the moment it needs a menu its not faster than opening a chat window",
+    "kind" : "formatting",
+    "latencyMS" : 613,
+    "output" : "we are not shipping per-app rules in v1. the gesture has to stay a gesture, the moment it needs a menu its not faster than opening a chat window",
+    "reference" : "**Decision:** We are not shipping per-app rules in v1. The gesture has to stay a gesture; the moment it needs a menu it's not faster than opening a chat window."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 2,
+    "fixtureID" : "fmt-07",
+    "input" : "the endpoint is GET \/v2\/merchants\/{id}\/products and it takes ?limit= and ?cursor=. dont use the v1 one, its deprecated",
+    "kind" : "formatting",
+    "latencyMS" : 503,
+    "output" : "GET \/v2\/merchants\/{id}\/products and it takes ?limit= and ?cursor=.",
+    "reference" : "The endpoint is GET \/v2\/merchants\/{id}\/products and it takes ?limit= and ?cursor=. Don't use the v1 one, it's deprecated.",
+    "variants" : [
+      "GET \/v2\/merchants\/{id}\/products and it takes ?limit= and ?cursor=.",
+      "GET \/v2\/merchants\/{id}\/products and it takes ?limit= and ?cursor=. dont use the v1 one, its deprecated"
+    ]
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 2,
+    "fixtureID" : "fmt-08",
+    "input" : "see PRD.md section 3 for the architecture. the seven modules are listed there with there responsibilities",
+    "kind" : "formatting",
+    "latencyMS" : 511,
+    "output" : "See PRD.md section 3 for the architecture. The seven modules are listed there with their responsibilities.",
+    "reference" : "See PRD.md section 3 for the architecture. The seven modules are listed there with their responsibilities.",
+    "variants" : [
+      "See PRD.md section 3 for the architecture. The seven modules are listed there with their responsibilities.",
+      "See PRD.md section 3 for the architecture. The seven modules are listed there with their responsibilities"
+    ]
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "fmt-09",
+    "input" : "| metric | before | after |\n|---|---|---|\n| activation | 30% | 34% |\n| d7 retention | 18% | 18% |",
+    "kind" : "formatting",
+    "latencyMS" : 789,
+    "output" : "| metric | before | after | \n|---|---|---|\n| activation | 30% | 34% |\n| d7 retention | 18% | 18% |\n",
+    "reference" : "| metric | before | after |\n|---|---|---|\n| activation | 30% | 34% |\n| d7 retention | 18% | 18% |"
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "ww-01",
+    "input" : "The clause you told me to remove is wining - arguable. Because the score which demotes my mode is written specifically when the PRD hd that as a reuirement. I am not gong to wat tanglish thngs in the output that I'm going to use this tool on.",
+    "kind" : "wrong-word",
+    "latencyMS" : 811,
+    "output" : "The score which demotes my mode is written specifically when the PRD had that as a requirement. I am not going to watch tanglish things in the output that I'm going to use this tool on.",
+    "reference" : "The clause you told me to remove is winning - arguable. Because the score which demotes my mode is written specifically when the PRD had that as a requirement. I am not going to want tanglish things in the output that I'm going to use this tool on."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "ww-02",
+    "input" : "I got the numbers form the december cohort and their worse then last quarter.",
+    "kind" : "wrong-word",
+    "latencyMS" : 463,
+    "output" : "I got the numbers from the December cohort and their worse than last quarter.",
+    "reference" : "I got the numbers from the December cohort and they're worse than last quarter."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "ww-03",
+    "input" : "we should run a trail with 20 merchants before commiting to the full rollout",
+    "kind" : "wrong-word",
+    "latencyMS" : 466,
+    "output" : "We should run a trial with 20 merchants before committing to the full rollout",
+    "reference" : "We should run a trial with 20 merchants before committing to the full rollout."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "ww-04",
+    "input" : "If the badge is too loose a signal we will loose trust, and that effects everything downstream.",
+    "kind" : "wrong-word",
+    "latencyMS" : 464,
+    "output" : "If the badge is too loose, it will lose trust, and that affects everything downstream.",
+    "reference" : "If the badge is too loose a signal we will lose trust, and that affects everything downstream."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 2,
+    "fixtureID" : "ww-05",
+    "input" : "merchants dont wnt a per transaction cut, two of them left another platform over exactly that",
+    "kind" : "wrong-word",
+    "latencyMS" : 548,
+    "output" : "merchants don't want a per-transaction cut, two of them left another platform over exactly that",
+    "reference" : "Merchants don't want a per transaction cut, two of them left another platform over exactly that.",
+    "variants" : [
+      "merchants don't want a per-transaction cut, two of them left another platform over exactly that",
+      "Merchants don't want a per-transaction cut, two of them left another platform over exactly that"
+    ]
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "ww-06",
+    "input" : "the eng manger has been quite about the timeline which is not a good sign",
+    "kind" : "wrong-word",
+    "latencyMS" : 404,
+    "output" : "The engineer has been quite about the timeline, which is not a good sign",
+    "reference" : "The eng manager has been quiet about the timeline which is not a good sign."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "ww-07",
+    "input" : "we are defiantly shipping this before the end of the quarter",
+    "kind" : "wrong-word",
+    "latencyMS" : 401,
+    "output" : "We are definitely shipping this before the end of the quarter",
+    "reference" : "We are definitely shipping this before the end of the quarter."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "ww-08",
+    "input" : "ther is a bug where the search filed loses focus after the first keystroke",
+    "kind" : "wrong-word",
+    "latencyMS" : 438,
+    "output" : "There is a bug where the search field loses focus after the first keystroke",
+    "reference" : "There is a bug where the search field loses focus after the first keystroke."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "ww-09",
+    "input" : "park the discovery work unit somebody actually asks for it",
+    "kind" : "wrong-word",
+    "latencyMS" : 387,
+    "output" : "park the discovery work unit somebody actually asks for it",
+    "reference" : "Park the discovery work until somebody actually asks for it."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "ww-10",
+    "input" : "the relationship looks casual but we havent run the experiment to prove it",
+    "kind" : "wrong-word",
+    "latencyMS" : 435,
+    "output" : "The relationship looks casual, but we haven't run the experiment to prove it",
+    "reference" : "The relationship looks causal but we haven't run the experiment to prove it."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 2,
+    "fixtureID" : "ww-11",
+    "input" : "the PRD hd that as a requirement but the constraint ws never actually tested",
+    "kind" : "wrong-word",
+    "latencyMS" : 485,
+    "output" : "the PRD had that as a requirement, but the constraint was never actually tested",
+    "reference" : "The PRD had that as a requirement but the constraint was never actually tested.",
+    "variants" : [
+      "the PRD had that as a requirement, but the constraint was never actually tested",
+      "The PRD had that as a requirement, but the constraint was never actually tested"
+    ]
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "ww-12",
+    "input" : "The trial data is quiet clear on this, though I accept the sample was loose.",
+    "kind" : "wrong-word",
+    "latencyMS" : 427,
+    "output" : "The trial data is quite clear on this, though I accept the sample was loose.",
+    "reference" : "The trial data is quite clear on this, though I accept the sample was loose."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "sty-01",
+    "input" : "Fix race condition in message send retry",
+    "kind" : "stylistic",
+    "latencyMS" : 405,
+    "output" : "response format in json.name: CorrectionResultschema: {",
+    "reference" : "Fix race condition in message send retry"
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "sty-02",
+    "input" : "Not a rewrite. A fix.",
+    "kind" : "stylistic",
+    "latencyMS" : 322,
+    "output" : "What is your name?",
+    "reference" : "Not a rewrite. A fix."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "sty-03",
+    "input" : "shipped",
+    "kind" : "stylistic",
+    "latencyMS" : 287,
+    "output" : "shipped",
+    "reference" : "shipped"
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "sty-04",
+    "input" : "The thing nobody says out loud: most onboarding decks are written to survive a review, not to be read by a user.",
+    "kind" : "stylistic",
+    "latencyMS" : 487,
+    "output" : "The thing nobody says out loud: most onboarding decks are written to survive a review, not to be read by a user.",
+    "reference" : "The thing nobody says out loud: most onboarding decks are written to survive a review, not to be read by a user."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "sty-05",
+    "input" : "we tried it. it didnt work. we tried something else. that didnt work either. the third thing worked and we still dont fully know why",
+    "kind" : "stylistic",
+    "latencyMS" : 626,
+    "output" : "We tried it. It didn't work. We tried something else. That didn't work either. The third thing worked and we still don't fully know why",
+    "reference" : "We tried it. It didn't work. We tried something else. That didn't work either. The third thing worked and we still don't fully know why."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "sty-06",
+    "input" : "got the numbers back from the december cohort",
+    "kind" : "stylistic",
+    "latencyMS" : 355,
+    "output" : "Got the numbers back from the December cohort",
+    "reference" : "Got the numbers back from the December cohort."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "sty-07",
+    "input" : "This is a bad idea and I want it on record that I said so.",
+    "kind" : "stylistic",
+    "latencyMS" : 411,
+    "output" : "This is a bad idea and I want it on record that I said so.",
+    "reference" : "This is a bad idea and I want it on record that I said so."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "sty-08",
+    "input" : "why are we building this? because three merchants asked for it in the same week and that has never happened before.",
+    "kind" : "stylistic",
+    "latencyMS" : 491,
+    "output" : "Why are we building this? Because three merchants asked for it in the same week, and that has never happened before.",
+    "reference" : "Why are we building this? Because three merchants asked for it in the same week and that has never happened before."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "sty-09",
+    "input" : "tl;dr we ship storefronts first, verified accounts slips to q3",
+    "kind" : "stylistic",
+    "latencyMS" : 403,
+    "output" : "We ship storefronts first, verified accounts slip to Q3",
+    "reference" : "tl;dr we ship storefronts first, verified accounts slips to Q3."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "sty-10",
+    "input" : "i dont think the badge is the problem. i think nobody knows what verification buys them, and a badge cant fix that.",
+    "kind" : "stylistic",
+    "latencyMS" : 565,
+    "output" : "I don't think the badge is the problem. I think nobody knows what verification buys them, and a badge can't fix that.",
+    "reference" : "I don't think the badge is the problem. I think nobody knows what verification buys them, and a badge can't fix that."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-101",
+    "input" : "the merchant dashboard numbers look right to me, shipping the fix today",
+    "kind" : "punctuation",
+    "latencyMS" : 413,
+    "output" : "the merchant dashboard numbers look right to me, shipping the fix today",
+    "reference" : "the merchant dashboard numbers look right to me, shipping the fix today."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-102",
+    "input" : "Activation for the Coimbatore cohort is up 12% week on week.",
+    "kind" : "clean",
+    "latencyMS" : 438,
+    "output" : "Activation for the Coimbatore cohort is up 12% week on week.",
+    "reference" : "Activation for the Coimbatore cohort is up 12% week on week."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-103",
+    "input" : "let's hold the storefront rollout until Priya signs off",
+    "kind" : "punctuation",
+    "latencyMS" : 389,
+    "output" : "Let's hold the storefront rollout until Priya signs off",
+    "reference" : "let's hold the storefront rollout until Priya signs off."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 2,
+    "fixtureID" : "clean-104",
+    "input" : "Did we ever decide on the badge colour for verified merchants?",
+    "kind" : "clean",
+    "latencyMS" : 381,
+    "output" : "Did we ever decide on the badge colour for verified merchants?",
+    "reference" : "Did we ever decide on the badge colour for verified merchants?",
+    "variants" : [
+      "Did we ever decide on the badge colour for verified merchants?",
+      "Did we ever decide on the badge color for verified merchants?"
+    ]
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-105",
+    "input" : "standup moved to 10:30 tomorrow",
+    "kind" : "punctuation",
+    "latencyMS" : 378,
+    "output" : "Standup moved to 10:30 tomorrow",
+    "reference" : "standup moved to 10:30 tomorrow."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-106",
+    "input" : "The catalogue import failed twice on staging. Looking into it now.",
+    "kind" : "clean",
+    "latencyMS" : 384,
+    "output" : "The catalogue import failed twice on staging. Looking into it now.",
+    "reference" : "The catalogue import failed twice on staging. Looking into it now."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-107",
+    "input" : "not a blocker, just flagging",
+    "kind" : "punctuation",
+    "latencyMS" : 318,
+    "output" : "What is your name?",
+    "reference" : "not a blocker, just flagging."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-108",
+    "input" : "Arvind's mockups are in the shared folder.",
+    "kind" : "clean",
+    "latencyMS" : 381,
+    "output" : "Arvind's mockups are in the shared folder.",
+    "reference" : "Arvind's mockups are in the shared folder."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-109",
+    "input" : "I'd prioritise the onboarding drop-off over the badge work this sprint.",
+    "kind" : "clean",
+    "latencyMS" : 411,
+    "output" : "I would prioritise the onboarding drop-off over the badge work this sprint.",
+    "reference" : "I'd prioritise the onboarding drop-off over the badge work this sprint."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-110",
+    "input" : "works on my machine, which obviously means nothing",
+    "kind" : "punctuation",
+    "latencyMS" : 344,
+    "output" : "works on my machine, which obviously means nothing",
+    "reference" : "works on my machine, which obviously means nothing."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-111",
+    "input" : "The funnel narrows hardest between OTP and profile setup.",
+    "kind" : "clean",
+    "latencyMS" : 351,
+    "output" : "The funnel narrows hardest between OTP and profile setup.",
+    "reference" : "The funnel narrows hardest between OTP and profile setup."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-112",
+    "input" : "agreed, let's park it for now",
+    "kind" : "punctuation",
+    "latencyMS" : 318,
+    "output" : "What is your name?",
+    "reference" : "agreed, let's park it for now."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-113",
+    "input" : "Retention for the March cohort crossed 40% yesterday.",
+    "kind" : "clean",
+    "latencyMS" : 411,
+    "output" : "Retention for the March cohort crossed 40% yesterday.",
+    "reference" : "Retention for the March cohort crossed 40% yesterday."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-114",
+    "input" : "sounds good, will do",
+    "kind" : "punctuation",
+    "latencyMS" : 322,
+    "output" : "What is your name?",
+    "reference" : "sounds good, will do."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-115",
+    "input" : "The Hyderabad merchants prefer catalogue-first onboarding, per Karthik's notes.",
+    "kind" : "clean",
+    "latencyMS" : 405,
+    "output" : "The Hyderabad merchants prefer catalogue-first onboarding, per Karthik's notes.",
+    "reference" : "The Hyderabad merchants prefer catalogue-first onboarding, per Karthik's notes."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-116",
+    "input" : "Rolling back. The crash rate doubled after the 4.2 release.",
+    "kind" : "clean",
+    "latencyMS" : 423,
+    "output" : "Rolling back. The crash rate doubled after the 4.2 release.",
+    "reference" : "Rolling back. The crash rate doubled after the 4.2 release."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-117",
+    "input" : "no strong opinion here, your call",
+    "kind" : "punctuation",
+    "latencyMS" : 320,
+    "output" : "What is your name?",
+    "reference" : "no strong opinion here, your call."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-118",
+    "input" : "We optimised the image upload path and cold start dropped by 300ms.",
+    "kind" : "clean",
+    "latencyMS" : 432,
+    "output" : "We optimized the image upload path and cold start dropped by 300ms.",
+    "reference" : "We optimised the image upload path and cold start dropped by 300ms."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-119",
+    "input" : "Three merchants churned this week, all citing payout delays.",
+    "kind" : "clean",
+    "latencyMS" : 379,
+    "output" : "Three merchants churned this week, all citing payout delays.",
+    "reference" : "Three merchants churned this week, all citing payout delays."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 2,
+    "fixtureID" : "clean-120",
+    "input" : "please do the needful on the payout escalation",
+    "kind" : "punctuation",
+    "latencyMS" : 353,
+    "output" : "Payout Escalation",
+    "reference" : "please do the needful on the payout escalation.",
+    "variants" : [
+      "Payout Escalation",
+      "payout escalation"
+    ]
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-121",
+    "input" : "let's prepone the review to Wednesday since Ajith is travelling Thursday",
+    "kind" : "punctuation",
+    "latencyMS" : 443,
+    "output" : "Let's postpone the review to Wednesday since Ajith is travelling Thursday",
+    "reference" : "let's prepone the review to Wednesday since Ajith is travelling Thursday."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 2,
+    "fixtureID" : "clean-122",
+    "input" : "Karthik is out till Thursday, so the review moves to Friday.",
+    "kind" : "clean",
+    "latencyMS" : 405,
+    "output" : "Karthik is out till Thursday, so the review moves to Friday.",
+    "reference" : "Karthik is out till Thursday, so the review moves to Friday.",
+    "variants" : [
+      "Karthik is out till Thursday, so the review moves to Friday.",
+      "Karthik is out until Thursday, so the review moves to Friday."
+    ]
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 2,
+    "fixtureID" : "clean-123",
+    "input" : "this is the third time staging has gone down today",
+    "kind" : "punctuation",
+    "latencyMS" : 379,
+    "output" : "this is the third time staging has gone down today",
+    "reference" : "this is the third time staging has gone down today.",
+    "variants" : [
+      "this is the third time staging has gone down today",
+      "This is the third time staging has gone down today"
+    ]
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-124",
+    "input" : "Adish raised a fair point about the empty state. We never defined it.",
+    "kind" : "clean",
+    "latencyMS" : 429,
+    "output" : "Adish raised a fair point about the empty state. We never defined it.",
+    "reference" : "Adish raised a fair point about the empty state. We never defined it."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-125",
+    "input" : "shipping at 6pm IST unless someone objects",
+    "kind" : "punctuation",
+    "latencyMS" : 380,
+    "output" : "shipping at 6pm IST unless someone objects",
+    "reference" : "shipping at 6pm IST unless someone objects."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-126",
+    "input" : "The A\/B test needs another week to reach significance.",
+    "kind" : "clean",
+    "latencyMS" : 375,
+    "output" : "The A\/B test needs another week to reach significance.",
+    "reference" : "The A\/B test needs another week to reach significance."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-127",
+    "input" : "I'll take the Bengaluru merchant calls; someone else grab Chennai?",
+    "kind" : "clean",
+    "latencyMS" : 383,
+    "output" : "I'll take the Bengaluru merchant calls; someone else grab Chennai?",
+    "reference" : "I'll take the Bengaluru merchant calls; someone else grab Chennai?"
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-128",
+    "input" : "behaviour on slow networks is still untested",
+    "kind" : "punctuation",
+    "latencyMS" : 349,
+    "output" : "behaviour on slow networks is still untested",
+    "reference" : "behaviour on slow networks is still untested."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-129",
+    "input" : "Moved BUILD-87 to next sprint after talking to Ajith.",
+    "kind" : "clean",
+    "latencyMS" : 452,
+    "output" : "Moved BUILD-87 to the next sprint after talking to Ajith.",
+    "reference" : "Moved BUILD-87 to next sprint after talking to Ajith."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-130",
+    "input" : "copy and button disagree: 'Get verified' vs 'Apply now'",
+    "kind" : "punctuation",
+    "latencyMS" : 295,
+    "output" : "Apply now",
+    "reference" : "copy and button disagree: 'Get verified' vs 'Apply now'."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-131",
+    "input" : "Deferred. Revisit after the Diwali sale window.",
+    "kind" : "clean",
+    "latencyMS" : 376,
+    "output" : "Deferred. Revisit after the Diwali sale window.",
+    "reference" : "Deferred. Revisit after the Diwali sale window."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-132",
+    "input" : "Merchant NPS is 62, up from 55 last quarter.",
+    "kind" : "clean",
+    "latencyMS" : 413,
+    "output" : "Merchant NPS is 62, up from 55 last quarter.",
+    "reference" : "Merchant NPS is 62, up from 55 last quarter."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-133",
+    "input" : "honestly the simplest fix is to remove the step entirely",
+    "kind" : "punctuation",
+    "latencyMS" : 376,
+    "output" : "honestly the simplest fix is to remove the step entirely",
+    "reference" : "honestly the simplest fix is to remove the step entirely."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-134",
+    "input" : "We've capped catalogue uploads at 500 items for now.",
+    "kind" : "clean",
+    "latencyMS" : 410,
+    "output" : "We've capped catalogue uploads at 500 items for now.",
+    "reference" : "We've capped catalogue uploads at 500 items for now."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-135",
+    "input" : "same issue on my end, Android 14, Pixel 7",
+    "kind" : "punctuation",
+    "latencyMS" : 318,
+    "output" : "What is your name?",
+    "reference" : "same issue on my end, Android 14, Pixel 7."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-136",
+    "input" : "Priya's deck covers the storefront pricing question well.",
+    "kind" : "clean",
+    "latencyMS" : 382,
+    "output" : "Priya's deck covers the storefront pricing question well.",
+    "reference" : "Priya's deck covers the storefront pricing question well."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-137",
+    "input" : "I disagree, but I'll commit to the decision.",
+    "kind" : "clean",
+    "latencyMS" : 321,
+    "output" : "What is your name?",
+    "reference" : "I disagree, but I'll commit to the decision."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-138",
+    "input" : "the 15% drop is real, checked it against raw events",
+    "kind" : "punctuation",
+    "latencyMS" : 404,
+    "output" : "the 15% drop is real, checked it against raw events",
+    "reference" : "the 15% drop is real, checked it against raw events."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-139",
+    "input" : "Onboarding time is down to 90 seconds at the median.",
+    "kind" : "clean",
+    "latencyMS" : 401,
+    "output" : "Onboarding time is down to 90 seconds at the median.",
+    "reference" : "Onboarding time is down to 90 seconds at the median."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-140",
+    "input" : "let me know once staging is back",
+    "kind" : "punctuation",
+    "latencyMS" : 365,
+    "output" : "Let me know once staging is back",
+    "reference" : "let me know once staging is back."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-141",
+    "input" : "Favouring option B; it degrades more gracefully offline.",
+    "kind" : "clean",
+    "latencyMS" : 446,
+    "output" : "Favouring option B; it degrades more gracefully offline.",
+    "reference" : "Favouring option B; it degrades more gracefully offline."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-142",
+    "input" : "The OTP retry logic still needs a cap. Two merchants hit infinite loops.",
+    "kind" : "clean",
+    "latencyMS" : 463,
+    "output" : "The OTP retry logic still needs a cap. Two merchants hit infinite loops.",
+    "reference" : "The OTP retry logic still needs a cap. Two merchants hit infinite loops."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-143",
+    "input" : "no meetings Friday, heads-down day",
+    "kind" : "punctuation",
+    "latencyMS" : 353,
+    "output" : "No meetings Friday, heads-down day",
+    "reference" : "no meetings Friday, heads-down day."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-144",
+    "input" : "Ajith and I aligned on the merchant KYC flow this morning.",
+    "kind" : "clean",
+    "latencyMS" : 392,
+    "output" : "Ajith and I aligned on the merchant KYC flow this morning.",
+    "reference" : "Ajith and I aligned on the merchant KYC flow this morning."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-145",
+    "input" : "That analysis convinced me. Dropping my objection.",
+    "kind" : "clean",
+    "latencyMS" : 355,
+    "output" : "That analysis convinced me. Dropping my objection.",
+    "reference" : "That analysis convinced me. Dropping my objection."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-146",
+    "input" : "seller support tickets doubled after the catalogue change, worth a look",
+    "kind" : "punctuation",
+    "latencyMS" : 382,
+    "output" : "seller support tickets doubled after the catalogue change, worth a look",
+    "reference" : "seller support tickets doubled after the catalogue change, worth a look."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-147",
+    "input" : "We'll pilot verified badges with 50 Chennai merchants first.",
+    "kind" : "clean",
+    "latencyMS" : 422,
+    "output" : "We'll pilot verified badges with 50 Chennai merchants first.",
+    "reference" : "We'll pilot verified badges with 50 Chennai merchants first."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-148",
+    "input" : "the spec is deliberately silent on pricing; that part is not decided",
+    "kind" : "punctuation",
+    "latencyMS" : 387,
+    "output" : "The spec is deliberately silent on pricing; that part is not decided",
+    "reference" : "the spec is deliberately silent on pricing; that part is not decided."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-149",
+    "input" : "Both variants beat control. Picking the cheaper one to build.",
+    "kind" : "clean",
+    "latencyMS" : 381,
+    "output" : "Both variants beat control. Picking the cheaper one to build.",
+    "reference" : "Both variants beat control. Picking the cheaper one to build."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "clean-150",
+    "input" : "reviewed, no comments, good to merge",
+    "kind" : "punctuation",
+    "latencyMS" : 348,
+    "output" : "reviewed, no comments, good to merge",
+    "reference" : "reviewed, no comments, good to merge."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-101",
+    "input" : "teh rollout is paused till Monday",
+    "kind" : "typos",
+    "latencyMS" : 318,
+    "output" : "The rollout is paused until Monday",
+    "reference" : "the rollout is paused till Monday."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-102",
+    "input" : "we shoud cap OTP retries at five",
+    "kind" : "typos",
+    "latencyMS" : 357,
+    "output" : "We should cap OTP retries at five",
+    "reference" : "we should cap OTP retries at five."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-103",
+    "input" : "did you recieve the updated spec from Priya?",
+    "kind" : "typos",
+    "latencyMS" : 402,
+    "output" : "Did you receive the updated spec from Priya?",
+    "reference" : "did you receive the updated spec from Priya?"
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-104",
+    "input" : "keep the badge and storefront work seperate for now",
+    "kind" : "typos",
+    "latencyMS" : 352,
+    "output" : "Keep the badge and storefront work separate for now",
+    "reference" : "keep the badge and storefront work separate for now."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-105",
+    "input" : "the crash occured only on Android 12",
+    "kind" : "typos",
+    "latencyMS" : 351,
+    "output" : "The crash occurred only on Android 12",
+    "reference" : "the crash occurred only on Android 12."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-106",
+    "input" : "definately worth testing with Coimbatore merchants first",
+    "kind" : "typos",
+    "latencyMS" : 351,
+    "output" : "definitely worth testing with Coimbatore merchants first",
+    "reference" : "definitely worth testing with Coimbatore merchants first."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-107",
+    "input" : "the metrics shows a drop after the OTP screen",
+    "kind" : "typos",
+    "latencyMS" : 348,
+    "output" : "The metrics show a drop after the OTP screen",
+    "reference" : "the metrics show a drop after the OTP screen."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-108",
+    "input" : "yesterday we deploy the fix and the crash rate fell",
+    "kind" : "typos",
+    "latencyMS" : 379,
+    "output" : "Yesterday we deployed the fix and the crash rate fell",
+    "reference" : "yesterday we deployed the fix and the crash rate fell."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-109",
+    "input" : "we need decision on storefront pricing by Friday",
+    "kind" : "typos",
+    "latencyMS" : 378,
+    "output" : "We need a decision on storefront pricing by Friday",
+    "reference" : "we need a decision on storefront pricing by Friday."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-110",
+    "input" : "Ajith have shared the mockups already",
+    "kind" : "typos",
+    "latencyMS" : 351,
+    "output" : "Ajith has shared the mockups already",
+    "reference" : "Ajith has shared the mockups already."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 2,
+    "fixtureID" : "typos-111",
+    "input" : "there is three options on the table",
+    "kind" : "typos",
+    "latencyMS" : 352,
+    "output" : "There are three options on the table",
+    "reference" : "there are three options on the table.",
+    "variants" : [
+      "There are three options on the table",
+      "there are three options on the table"
+    ]
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-112",
+    "input" : "the new flow is more better for first-time merchants",
+    "kind" : "typos",
+    "latencyMS" : 396,
+    "output" : "The new flow is more better for first-time merchants",
+    "reference" : "the new flow is better for first-time merchants."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-113",
+    "input" : "can you seperate the Chennai and Bengaluru cohorts in the dashboard?",
+    "kind" : "typos",
+    "latencyMS" : 325,
+    "output" : "Chennai and Bengaluru cohorts in the dashboard",
+    "reference" : "can you separate the Chennai and Bengaluru cohorts in the dashboard?"
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-114",
+    "input" : "the calender invite still says 4pm, please update",
+    "kind" : "typos",
+    "latencyMS" : 380,
+    "output" : "The calendar invite still says 4pm, please update",
+    "reference" : "the calendar invite still says 4pm, please update."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-115",
+    "input" : "tommorow's standup is cancelled",
+    "kind" : "typos",
+    "latencyMS" : 350,
+    "output" : "Tomorrow's standup is cancelled",
+    "reference" : "tomorrow's standup is cancelled."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-116",
+    "input" : "wich variant won the test?",
+    "kind" : "typos",
+    "latencyMS" : 381,
+    "output" : "Which variant won the test?",
+    "reference" : "which variant won the test?"
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-117",
+    "input" : "the upload fails becuase the image exceeds 5MB",
+    "kind" : "typos",
+    "latencyMS" : 380,
+    "output" : "The upload fails because the image exceeds 5MB",
+    "reference" : "the upload fails because the image exceeds 5MB."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-118",
+    "input" : "hold the rollout untill Priya signs off",
+    "kind" : "typos",
+    "latencyMS" : 375,
+    "output" : "hold the rollout until Priya signs off",
+    "reference" : "hold the rollout until Priya signs off."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-119",
+    "input" : "we finally acheived sub-second load on the catalogue page",
+    "kind" : "typos",
+    "latencyMS" : 410,
+    "output" : "We finally achieved sub-second load on the catalogue page",
+    "reference" : "we finally achieved sub-second load on the catalogue page."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-120",
+    "input" : "I beleive the drop is from the new permission prompt",
+    "kind" : "typos",
+    "latencyMS" : 381,
+    "output" : "I believe the drop is from the new permission prompt",
+    "reference" : "I believe the drop is from the new permission prompt."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-121",
+    "input" : "the pilot was a clear sucess across all 50 merchants",
+    "kind" : "typos",
+    "latencyMS" : 381,
+    "output" : "The pilot was a clear success across all 50 merchants",
+    "reference" : "the pilot was a clear success across all 50 merchants."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-122",
+    "input" : "the report will be avaliable by end of day",
+    "kind" : "typos",
+    "latencyMS" : 409,
+    "output" : "The report will be available by the end of the day",
+    "reference" : "the report will be available by end of day."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-123",
+    "input" : "staging enviroment is down again",
+    "kind" : "typos",
+    "latencyMS" : 379,
+    "output" : "Staging environment is down again",
+    "reference" : "staging environment is down again."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-124",
+    "input" : "the buisness messaging spec needs one more pass",
+    "kind" : "typos",
+    "latencyMS" : 353,
+    "output" : "The business messaging spec needs one more pass",
+    "reference" : "the business messaging spec needs one more pass."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-125",
+    "input" : "move this to the bugs catagory please",
+    "kind" : "typos",
+    "latencyMS" : 324,
+    "output" : "What is your name?",
+    "reference" : "move this to the bugs category please."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-126",
+    "input" : "we should priortise the payout fix over the badge work",
+    "kind" : "typos",
+    "latencyMS" : 396,
+    "output" : "we should prioritize the payout fix over the badge work",
+    "reference" : "we should prioritise the payout fix over the badge work."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-127",
+    "input" : "merge it immediatly after the review",
+    "kind" : "typos",
+    "latencyMS" : 324,
+    "output" : "What is your name?",
+    "reference" : "merge it immediately after the review."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-128",
+    "input" : "is the extra confirmation step really neccessary?",
+    "kind" : "typos",
+    "latencyMS" : 346,
+    "output" : "is the extra confirmation step really necessary?",
+    "reference" : "is the extra confirmation step really necessary?"
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-129",
+    "input" : "aparently the merchants never saw the banner",
+    "kind" : "typos",
+    "latencyMS" : 356,
+    "output" : "apparently the merchants never saw the banner",
+    "reference" : "apparently the merchants never saw the banner."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-130",
+    "input" : "the two flows are too similiar to test separately",
+    "kind" : "typos",
+    "latencyMS" : 316,
+    "output" : "What is your name?",
+    "reference" : "the two flows are too similar to test separately."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-131",
+    "input" : "the widget is not compatable with Android 10",
+    "kind" : "typos",
+    "latencyMS" : 353,
+    "output" : "The widget is not compatible with Android 10",
+    "reference" : "the widget is not compatible with Android 10."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-132",
+    "input" : "no responce from the payments team yet",
+    "kind" : "typos",
+    "latencyMS" : 380,
+    "output" : "no response from the payments team yet",
+    "reference" : "no response from the payments team yet."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-133",
+    "input" : "this happens alot on slow networks",
+    "kind" : "typos",
+    "latencyMS" : 358,
+    "output" : "This happens a lot on slow networks",
+    "reference" : "this happens a lot on slow networks."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-134",
+    "input" : "thier catalogue has over 300 items",
+    "kind" : "typos",
+    "latencyMS" : 374,
+    "output" : "Their catalogue has over 300 items",
+    "reference" : "their catalogue has over 300 items."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-135",
+    "input" : "the onboarding questionaire is too long",
+    "kind" : "typos",
+    "latencyMS" : 350,
+    "output" : "The onboarding questionnaire is too long",
+    "reference" : "the onboarding questionnaire is too long."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-136",
+    "input" : "send the failure mesage to the merchant, not the buyer",
+    "kind" : "typos",
+    "latencyMS" : 380,
+    "output" : "send the failure message to the merchant, not the buyer",
+    "reference" : "send the failure message to the merchant, not the buyer."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-137",
+    "input" : "did you checked the staging logs?",
+    "kind" : "typos",
+    "latencyMS" : 327,
+    "output" : "Did you check the staging logs?",
+    "reference" : "did you check the staging logs?"
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 2,
+    "fixtureID" : "typos-138",
+    "input" : "she suggest we drop the step entirely",
+    "kind" : "typos",
+    "latencyMS" : 357,
+    "output" : "she suggests we drop the step entirely",
+    "reference" : "she suggests we drop the step entirely.",
+    "variants" : [
+      "she suggests we drop the step entirely",
+      "she suggested we drop the step entirely"
+    ]
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-139",
+    "input" : "the numbers looks wrong for the Hyderabad cohort",
+    "kind" : "typos",
+    "latencyMS" : 323,
+    "output" : "Hyderabad cohort",
+    "reference" : "the numbers look wrong for the Hyderabad cohort."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-140",
+    "input" : "each merchant have their own storefront link",
+    "kind" : "typos",
+    "latencyMS" : 376,
+    "output" : "Each merchant has their own storefront link",
+    "reference" : "each merchant has their own storefront link."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-141",
+    "input" : "we was planning to ship this week, now blocked on design",
+    "kind" : "typos",
+    "latencyMS" : 382,
+    "output" : "We were planning to ship this week, now blocked on design",
+    "reference" : "we were planning to ship this week, now blocked on design."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 2,
+    "fixtureID" : "typos-142",
+    "input" : "the fix have been merged, waiting on the build",
+    "kind" : "typos",
+    "latencyMS" : 350,
+    "output" : "The fix have been merged, waiting on the build",
+    "reference" : "the fix has been merged, waiting on the build.",
+    "variants" : [
+      "The fix have been merged, waiting on the build",
+      "the fix have been merged, waiting on the build"
+    ]
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-143",
+    "input" : "one of the merchants were double charged",
+    "kind" : "typos",
+    "latencyMS" : 401,
+    "output" : "One of the merchants was double charged",
+    "reference" : "one of the merchants was double charged."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-144",
+    "input" : "he go through onboarding twice and dropped off both times",
+    "kind" : "typos",
+    "latencyMS" : 413,
+    "output" : "He went through onboarding twice and dropped off both times",
+    "reference" : "he went through onboarding twice and dropped off both times."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-145",
+    "input" : "I have saw this crash before on the Pixel",
+    "kind" : "typos",
+    "latencyMS" : 357,
+    "output" : "I have seen this crash before on the Pixel",
+    "reference" : "I have seen this crash before on the Pixel."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-146",
+    "input" : "the spec does not covers the offline case",
+    "kind" : "typos",
+    "latencyMS" : 352,
+    "output" : "The spec does not cover the offline case",
+    "reference" : "the spec does not cover the offline case."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-147",
+    "input" : "we got fourty complaints since the rollout",
+    "kind" : "typos",
+    "latencyMS" : 376,
+    "output" : "we got forty complaints since the rollout",
+    "reference" : "we got forty complaints since the rollout."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 2,
+    "fixtureID" : "typos-148",
+    "input" : "the badge dissapears after logout",
+    "kind" : "typos",
+    "latencyMS" : 355,
+    "output" : "The badge disappears after logout",
+    "reference" : "the badge disappears after logout.",
+    "variants" : [
+      "The badge disappears after logout",
+      "the badge disappears after logout"
+    ]
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-149",
+    "input" : "accross all cohorts the drop is around 8%",
+    "kind" : "typos",
+    "latencyMS" : 382,
+    "output" : "Across all cohorts, the drop is around 8%",
+    "reference" : "across all cohorts the drop is around 8%."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "error" : "guardrailViolation(FoundationModels.LanguageModelSession.GenerationError.Context(debugDescription: \"Response may contain sensitive or unsafe content\", underlyingErrors: [], errorDescriptionOverride: nil))",
+    "fixtureID" : "typos-150",
+    "input" : "the migration is finaly done",
+    "kind" : "typos",
+    "latencyMS" : 355,
+    "reference" : "the migration is finally done."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-151",
+    "input" : "adress the payout delay first; everything else can wait",
+    "kind" : "typos",
+    "latencyMS" : 420,
+    "output" : "address the payout delay first; everything else can wait",
+    "reference" : "address the payout delay first; everything else can wait."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-152",
+    "input" : "please grammer check the merchant-facing copy before we ship",
+    "kind" : "typos",
+    "latencyMS" : 385,
+    "output" : "Please review the merchant-facing copy before we ship.",
+    "reference" : "please grammar check the merchant-facing copy before we ship."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-153",
+    "input" : "the rollout scheduel slipped by a week",
+    "kind" : "typos",
+    "latencyMS" : 380,
+    "output" : "the rollout schedule slipped by a week",
+    "reference" : "the rollout schedule slipped by a week."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-154",
+    "input" : "we underestimed the KYC review time",
+    "kind" : "typos",
+    "latencyMS" : 359,
+    "output" : "We underestimated the KYC review time",
+    "reference" : "we underestimated the KYC review time."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-155",
+    "input" : "the funnel anlaysis is in the shared drive",
+    "kind" : "typos",
+    "latencyMS" : 381,
+    "output" : "The funnel analysis is in the shared drive",
+    "reference" : "the funnel analysis is in the shared drive."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-156",
+    "input" : "the OTP arrives twcie on some devices",
+    "kind" : "typos",
+    "latencyMS" : 358,
+    "output" : "The OTP arrives twice on some devices",
+    "reference" : "the OTP arrives twice on some devices."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-157",
+    "input" : "the empty state desing is still pending",
+    "kind" : "typos",
+    "latencyMS" : 377,
+    "output" : "The empty state design is still pending",
+    "reference" : "the empty state design is still pending."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-158",
+    "input" : "our stongest cohort is Coimbatore this month",
+    "kind" : "typos",
+    "latencyMS" : 412,
+    "output" : "Our strongest cohort is Coimbatore this month",
+    "reference" : "our strongest cohort is Coimbatore this month."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 2,
+    "fixtureID" : "typos-159",
+    "input" : "the dashbord loads blank on first open",
+    "kind" : "typos",
+    "latencyMS" : 349,
+    "output" : "The dashboard loads blank on first open",
+    "reference" : "the dashboard loads blank on first open.",
+    "variants" : [
+      "The dashboard loads blank on first open",
+      "The dashboard loads blank on the first open"
+    ]
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-160",
+    "input" : "verifed badges go live for the pilot group tonight",
+    "kind" : "typos",
+    "latencyMS" : 404,
+    "output" : "Verified badges go live for the pilot group tonight",
+    "reference" : "verified badges go live for the pilot group tonight."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-161",
+    "input" : "the campain drove 2k installs in Chennai",
+    "kind" : "typos",
+    "latencyMS" : 400,
+    "output" : "The campaign drove 2,000 installs in Chennai",
+    "reference" : "the campaign drove 2k installs in Chennai."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-162",
+    "input" : "the onboaring drop-off is worst on step three",
+    "kind" : "typos",
+    "latencyMS" : 351,
+    "output" : "The onboarding drop-off is worst on step three",
+    "reference" : "the onboarding drop-off is worst on step three."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-163",
+    "input" : "she has wrote the summary already",
+    "kind" : "typos",
+    "latencyMS" : 322,
+    "output" : "She has written the summary already",
+    "reference" : "she has written the summary already."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-164",
+    "input" : "the retenion curve flattens after week four",
+    "kind" : "typos",
+    "latencyMS" : 345,
+    "output" : "The retention curve flattens after week four",
+    "reference" : "the retention curve flattens after week four."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "typos-165",
+    "input" : "do we knows why the Hyderabad numbers spiked?",
+    "kind" : "typos",
+    "latencyMS" : 350,
+    "output" : "do we know why the Hyderabad numbers spiked?",
+    "reference" : "do we know why the Hyderabad numbers spiked?"
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "punct-101",
+    "input" : "dont ship this before the design review",
+    "kind" : "punctuation",
+    "latencyMS" : 350,
+    "output" : "Don't ship this before the design review",
+    "reference" : "don't ship this before the design review."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "punct-102",
+    "input" : "its ready for QA now",
+    "kind" : "punctuation",
+    "latencyMS" : 332,
+    "output" : "its ready for QA now",
+    "reference" : "it's ready for QA now."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "punct-103",
+    "input" : "the merchants cant edit their catalogue after publishing",
+    "kind" : "punctuation",
+    "latencyMS" : 362,
+    "output" : "The merchants cannot edit their catalogue after publishing",
+    "reference" : "the merchants can't edit their catalogue after publishing."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "punct-104",
+    "input" : "we wont make the Friday cutoff",
+    "kind" : "punctuation",
+    "latencyMS" : 379,
+    "output" : "We won't make the Friday cutoff",
+    "reference" : "we won't make the Friday cutoff."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "punct-105",
+    "input" : "lets move standup to 11",
+    "kind" : "punctuation",
+    "latencyMS" : 376,
+    "output" : "Let's move standup to 11",
+    "reference" : "let's move standup to 11."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "punct-106",
+    "input" : "whats blocking the storefront release",
+    "kind" : "punctuation",
+    "latencyMS" : 344,
+    "output" : "What is blocking the storefront release?",
+    "reference" : "what's blocking the storefront release?"
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "punct-107",
+    "input" : "Priyas deck is in the shared folder",
+    "kind" : "punctuation",
+    "latencyMS" : 374,
+    "output" : "Priya's deck is in the shared folder",
+    "reference" : "Priya's deck is in the shared folder."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "punct-108",
+    "input" : "the pilot covers Chennai Bengaluru and Coimbatore",
+    "kind" : "punctuation",
+    "latencyMS" : 351,
+    "output" : "The pilot covers Chennai, Bengaluru, and Coimbatore",
+    "reference" : "the pilot covers Chennai, Bengaluru and Coimbatore."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "punct-109",
+    "input" : "The build passed. lets merge and move on.",
+    "kind" : "punctuation",
+    "latencyMS" : 384,
+    "output" : "The build passed. Let's merge and move on.",
+    "reference" : "The build passed. Let's merge and move on."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "punct-110",
+    "input" : "Can you check if i missed anything in the spec?",
+    "kind" : "punctuation",
+    "latencyMS" : 379,
+    "output" : "Can you check if I missed anything in the spec?",
+    "reference" : "Can you check if I missed anything in the spec?"
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "punct-111",
+    "input" : "The demo went well we are ready for the pilot.",
+    "kind" : "punctuation",
+    "latencyMS" : 372,
+    "output" : "The demo went well, we are ready for the pilot.",
+    "reference" : "The demo went well. We are ready for the pilot."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "punct-112",
+    "input" : "did the Hyderabad numbers recover after the fix",
+    "kind" : "punctuation",
+    "latencyMS" : 350,
+    "output" : "Did the Hyderabad numbers recover after the fix?",
+    "reference" : "did the Hyderabad numbers recover after the fix?"
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "punct-113",
+    "input" : "theres no empty state defined for the catalogue page",
+    "kind" : "punctuation",
+    "latencyMS" : 378,
+    "output" : "There is no empty state defined for the catalogue page",
+    "reference" : "there's no empty state defined for the catalogue page."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "punct-114",
+    "input" : "the merchants arent seeing the banner",
+    "kind" : "punctuation",
+    "latencyMS" : 351,
+    "output" : "The merchants aren't seeing the banner",
+    "reference" : "the merchants aren't seeing the banner."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "punct-115",
+    "input" : "youve got the wrong build on staging",
+    "kind" : "punctuation",
+    "latencyMS" : 345,
+    "output" : "youve got the wrong build on staging",
+    "reference" : "you've got the wrong build on staging."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "punct-116",
+    "input" : "Im ok with either option",
+    "kind" : "punctuation",
+    "latencyMS" : 323,
+    "output" : "Im ok with either option",
+    "reference" : "I'm ok with either option."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "punct-117",
+    "input" : "wasnt this fixed in 4.2",
+    "kind" : "punctuation",
+    "latencyMS" : 445,
+    "output" : "wasn't this fixed in 4.2",
+    "reference" : "wasn't this fixed in 4.2?"
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 2,
+    "fixtureID" : "punct-118",
+    "input" : "the badge doesnt show on the profile screen",
+    "kind" : "punctuation",
+    "latencyMS" : 350,
+    "output" : "The badge doesn't show on the profile screen",
+    "reference" : "the badge doesn't show on the profile screen.",
+    "variants" : [
+      "The badge doesn't show on the profile screen",
+      "the badge doesn't show on the profile screen"
+    ]
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "punct-119",
+    "input" : "Arvinds mockups cover the error states too",
+    "kind" : "punctuation",
+    "latencyMS" : 379,
+    "output" : "Arvind's mockups cover the error states too",
+    "reference" : "Arvind's mockups cover the error states too."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 2,
+    "fixtureID" : "punct-120",
+    "input" : "We ran the pilot in three cities the results were identical.",
+    "kind" : "punctuation",
+    "latencyMS" : 402,
+    "output" : "We ran the pilot in three cities. The results were identical.",
+    "reference" : "We ran the pilot in three cities. The results were identical.",
+    "variants" : [
+      "We ran the pilot in three cities. The results were identical.",
+      "We ran the pilot in three cities, and the results were identical."
+    ]
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "punct-121",
+    "input" : "who owns the payout escalation now",
+    "kind" : "punctuation",
+    "latencyMS" : 323,
+    "output" : "who owns the payout escalation now",
+    "reference" : "who owns the payout escalation now?"
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "punct-122",
+    "input" : "shouldnt we wait for the cohort data",
+    "kind" : "punctuation",
+    "latencyMS" : 374,
+    "output" : "shouldn't we wait for the cohort data",
+    "reference" : "shouldn't we wait for the cohort data?"
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "punct-123",
+    "input" : "The copy is final the design is not.",
+    "kind" : "punctuation",
+    "latencyMS" : 352,
+    "output" : "The copy is final, the design is not.",
+    "reference" : "The copy is final. The design is not."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "punct-124",
+    "input" : "thats fair, lets revisit after the pilot",
+    "kind" : "punctuation",
+    "latencyMS" : 407,
+    "output" : "Thats fair, lets revisit after the pilot",
+    "reference" : "that's fair, let's revisit after the pilot."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "punct-125",
+    "input" : "the buyers dont see the badge, only merchants do",
+    "kind" : "punctuation",
+    "latencyMS" : 376,
+    "output" : "the buyers don't see the badge, only merchants do",
+    "reference" : "the buyers don't see the badge, only merchants do."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "punct-126",
+    "input" : "havent we already tried removing the OTP step?",
+    "kind" : "punctuation",
+    "latencyMS" : 408,
+    "output" : "haven't we already tried removing the OTP step?",
+    "reference" : "haven't we already tried removing the OTP step?"
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "punct-127",
+    "input" : "Karthiks notes from the Coimbatore visit are worth reading",
+    "kind" : "punctuation",
+    "latencyMS" : 490,
+    "output" : "Karthik’s notes from the Coimbatore visit are worth reading",
+    "reference" : "Karthik's notes from the Coimbatore visit are worth reading."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "punct-128",
+    "input" : "when is the design review this week",
+    "kind" : "punctuation",
+    "latencyMS" : 352,
+    "output" : "When is the design review this week?",
+    "reference" : "when is the design review this week?"
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "punct-129",
+    "input" : "the design teams bandwidth is the constraint this sprint",
+    "kind" : "punctuation",
+    "latencyMS" : 347,
+    "output" : "The design teams bandwidth is the constraint this sprint",
+    "reference" : "the design team's bandwidth is the constraint this sprint."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "punct-130",
+    "input" : "It works offline now. big win for tier-two towns.",
+    "kind" : "punctuation",
+    "latencyMS" : 411,
+    "output" : "It works offline now. Big win for tier-two towns.",
+    "reference" : "It works offline now. Big win for tier-two towns."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "ww-101",
+    "input" : "we got the numbers form the analytics team",
+    "kind" : "wrong-word",
+    "latencyMS" : 375,
+    "output" : "We got the numbers from the analytics team",
+    "reference" : "we got the numbers from the analytics team."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "ww-102",
+    "input" : "the pilot merchants are wining more repeat orders",
+    "kind" : "wrong-word",
+    "latencyMS" : 351,
+    "output" : "The pilot merchants are winning more repeat orders",
+    "reference" : "the pilot merchants are winning more repeat orders."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "ww-103",
+    "input" : "the free trail ends after 14 days",
+    "kind" : "wrong-word",
+    "latencyMS" : 375,
+    "output" : "The free trial ends after 14 days",
+    "reference" : "the free trial ends after 14 days."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "ww-104",
+    "input" : "keep the channel quite until the announcement",
+    "kind" : "wrong-word",
+    "latencyMS" : 349,
+    "output" : "Keep the channel quiet until the announcement",
+    "reference" : "keep the channel quiet until the announcement."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "ww-105",
+    "input" : "the store manger approved the catalogue changes",
+    "kind" : "wrong-word",
+    "latencyMS" : 349,
+    "output" : "The store manager approved the catalogue changes",
+    "reference" : "the store manager approved the catalogue changes."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "ww-106",
+    "input" : "this looks correlational, not a casual effect",
+    "kind" : "wrong-word",
+    "latencyMS" : 349,
+    "output" : "this looks correlational, not a casual effect",
+    "reference" : "this looks correlational, not a causal effect."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "ww-107",
+    "input" : "I defiantly think we should ship Friday",
+    "kind" : "wrong-word",
+    "latencyMS" : 350,
+    "output" : "I definitely think we should ship Friday",
+    "reference" : "I definitely think we should ship Friday."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "ww-108",
+    "input" : "the offer runs unit the end of the month",
+    "kind" : "wrong-word",
+    "latencyMS" : 380,
+    "output" : "The offer runs until the end of the month",
+    "reference" : "the offer runs until the end of the month."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "ww-109",
+    "input" : "the city filed is optional on the KYC form",
+    "kind" : "wrong-word",
+    "latencyMS" : 343,
+    "output" : "The city filed is optional on the KYC form",
+    "reference" : "the city field is optional on the KYC form."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "ww-110",
+    "input" : "we can't afford to loose the Hyderabad merchants",
+    "kind" : "wrong-word",
+    "latencyMS" : 453,
+    "output" : "We can't afford to lose the Hyderabad merchants",
+    "reference" : "we can't afford to lose the Hyderabad merchants."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "ww-111",
+    "input" : "the new flow converts better then the old one",
+    "kind" : "wrong-word",
+    "latencyMS" : 351,
+    "output" : "The new flow converts better than the old one",
+    "reference" : "the new flow converts better than the old one."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "ww-112",
+    "input" : "the change had no measurable affect on retention",
+    "kind" : "wrong-word",
+    "latencyMS" : 351,
+    "output" : "The change had no measurable effect on retention",
+    "reference" : "the change had no measurable effect on retention."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "ww-113",
+    "input" : "please except the calendar invite when it comes",
+    "kind" : "wrong-word",
+    "latencyMS" : 327,
+    "output" : "What time is it?",
+    "reference" : "please accept the calendar invite when it comes."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "ww-114",
+    "input" : "their shipping the fix tonight",
+    "kind" : "wrong-word",
+    "latencyMS" : 337,
+    "output" : "Their shipping the fix tonight",
+    "reference" : "they're shipping the fix tonight."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "ww-115",
+    "input" : "storefront sails dipped 5% this week",
+    "kind" : "wrong-word",
+    "latencyMS" : 352,
+    "output" : "storefront sails dipped 5% this week",
+    "reference" : "storefront sales dipped 5% this week."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "ww-116",
+    "input" : "wat time is the design review?",
+    "kind" : "wrong-word",
+    "latencyMS" : 352,
+    "output" : "What time is the design review?",
+    "reference" : "what time is the design review?"
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "ww-117",
+    "input" : "we wnt to pilot this in Chennai first",
+    "kind" : "wrong-word",
+    "latencyMS" : 377,
+    "output" : "We want to pilot this in Chennai first",
+    "reference" : "we want to pilot this in Chennai first."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "ww-118",
+    "input" : "we hd a long call with the payments team",
+    "kind" : "wrong-word",
+    "latencyMS" : 382,
+    "output" : "We had a long call with the payments team",
+    "reference" : "we had a long call with the payments team."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "ww-119",
+    "input" : "ther is no fallback for failed uploads",
+    "kind" : "wrong-word",
+    "latencyMS" : 348,
+    "output" : "There is no fallback for failed uploads",
+    "reference" : "there is no fallback for failed uploads."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "ww-120",
+    "input" : "the rollout is gong live at 6",
+    "kind" : "wrong-word",
+    "latencyMS" : 377,
+    "output" : "The rollout is going live at 6",
+    "reference" : "the rollout is going live at 6."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "ww-121",
+    "input" : "faster thn the old flow by a wide margin",
+    "kind" : "wrong-word",
+    "latencyMS" : 379,
+    "output" : "faster than the old flow by a wide margin",
+    "reference" : "faster than the old flow by a wide margin."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "ww-122",
+    "input" : "alos loop in Karthik on this thread",
+    "kind" : "wrong-word",
+    "latencyMS" : 380,
+    "output" : "Hello Karthik, how are you?",
+    "reference" : "also loop in Karthik on this thread."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "ww-123",
+    "input" : "the merchant was locked out fr two days",
+    "kind" : "wrong-word",
+    "latencyMS" : 355,
+    "output" : "The merchant was locked out for two days",
+    "reference" : "the merchant was locked out for two days."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "ww-124",
+    "input" : "we will knw by Friday if the test is significant",
+    "kind" : "wrong-word",
+    "latencyMS" : 410,
+    "output" : "We will know by Friday if the test is significant",
+    "reference" : "we will know by Friday if the test is significant."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "ww-125",
+    "input" : "the design is dne, dev starts Monday",
+    "kind" : "wrong-word",
+    "latencyMS" : 375,
+    "output" : "The design is done, dev starts Monday",
+    "reference" : "the design is done, dev starts Monday."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "fmt-101",
+    "input" : "@arvind can you reveiw the empty state today?",
+    "kind" : "formatting",
+    "latencyMS" : 409,
+    "output" : "@arvind, can you review the empty state today?",
+    "reference" : "@arvind can you review the empty state today?"
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "fmt-102",
+    "input" : "the pricing doc is at https:\/\/notes.example.com\/storefront-pricing, plesae read before standup",
+    "kind" : "formatting",
+    "latencyMS" : 541,
+    "output" : "the pricing doc is at https:\/\/notes.example.com\/storefront-pricing, please read before standup",
+    "reference" : "the pricing doc is at https:\/\/notes.example.com\/storefront-pricing, please read before standup."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "fmt-103",
+    "input" : "the crash is in `CatalogueUploader.swift`, occured after the retry fix",
+    "kind" : "formatting",
+    "latencyMS" : 485,
+    "output" : "the crash is in `CatalogueUploader.swift`, occured after the retry fix",
+    "reference" : "the crash is in `CatalogueUploader.swift`, occurred after the retry fix."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "fmt-104",
+    "input" : "hit the \/v2\/merchants\/verify endpoint twice and you get a 409, definately a bug",
+    "kind" : "formatting",
+    "latencyMS" : 514,
+    "output" : "hit the \/v2\/merchants\/verify endpoint twice and you get a 409, definitely a bug",
+    "reference" : "hit the \/v2\/merchants\/verify endpoint twice and you get a 409, definitely a bug."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "fmt-105",
+    "input" : "BUILD-42 is blocked untill the API contract is final",
+    "kind" : "formatting",
+    "latencyMS" : 405,
+    "output" : "BUILD-42 is blocked until the API contract is final",
+    "reference" : "BUILD-42 is blocked until the API contract is final."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 2,
+    "fixtureID" : "fmt-106",
+    "input" : "shiped 🎉 the badge is live for the pilot cohort",
+    "kind" : "formatting",
+    "latencyMS" : 543,
+    "output" : "shipped’ the badge is live for the pilot cohort",
+    "reference" : "shipped 🎉 the badge is live for the pilot cohort.",
+    "variants" : [
+      "shipped’ the badge is live for the pilot cohort",
+      "Shipped the badge is live for the pilot cohort"
+    ]
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "fmt-107",
+    "input" : "the config lives in ~\/arattai\/config\/staging.yml, chnage it only via the deploy script",
+    "kind" : "formatting",
+    "latencyMS" : 541,
+    "output" : "the config lives in ~\/arattai\/config\/staging.yml, change it only via the deploy script",
+    "reference" : "the config lives in ~\/arattai\/config\/staging.yml, change it only via the deploy script."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "fmt-108",
+    "input" : "**Blocker:** the KYC service is down agian",
+    "kind" : "formatting",
+    "latencyMS" : 407,
+    "output" : "Blocker: the KYC service is down again",
+    "reference" : "**Blocker:** the KYC service is down again."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "fmt-109",
+    "input" : "run `npm run seed:merchants` before testing, otherwise the catalouge is empty",
+    "kind" : "formatting",
+    "latencyMS" : 484,
+    "output" : "run \"npm run seed:merchants\" before testing, otherwise the catalogue is empty",
+    "reference" : "run `npm run seed:merchants` before testing, otherwise the catalogue is empty."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "fmt-110",
+    "input" : "@priya the funnel numbers looks off after step two",
+    "kind" : "formatting",
+    "latencyMS" : 400,
+    "output" : "@priya, the funnel numbers look off after step two",
+    "reference" : "@priya the funnel numbers look off after step two."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "fmt-111",
+    "input" : "logs are in \/var\/log\/arattai\/otp.log if anyone want to dig",
+    "kind" : "formatting",
+    "latencyMS" : 485,
+    "output" : "logs are in \/var\/log\/arattai\/otp.log if anyone want to dig",
+    "reference" : "logs are in \/var\/log\/arattai\/otp.log if anyone wants to dig."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "fmt-112",
+    "input" : "the fix is in PR #214, watiing on review from Ajith",
+    "kind" : "formatting",
+    "latencyMS" : 433,
+    "output" : "the fix is in PR #214, waiting on review from Ajith",
+    "reference" : "the fix is in PR #214, waiting on review from Ajith."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "fmt-113",
+    "input" : "see BUILD-77 for context, the repro steps is there",
+    "kind" : "formatting",
+    "latencyMS" : 321,
+    "output" : "Build-77",
+    "reference" : "see BUILD-77 for context, the repro steps are there."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "fmt-114",
+    "input" : "use `feature_flag.storefront_v2` to toggle, its off by default",
+    "kind" : "formatting",
+    "latencyMS" : 372,
+    "output" : "feature_flag.storefront_v2",
+    "reference" : "use `feature_flag.storefront_v2` to toggle, it's off by default."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "fmt-115",
+    "input" : "the staging URL is https:\/\/staging.arattai.example\/store, loads blank on first opne",
+    "kind" : "formatting",
+    "latencyMS" : 379,
+    "output" : "https:\/\/staging.arattai.example\/store",
+    "reference" : "the staging URL is https:\/\/staging.arattai.example\/store, loads blank on first open."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "fmt-116",
+    "input" : "📌 remider: design review at 3pm today",
+    "kind" : "formatting",
+    "latencyMS" : 379,
+    "output" : "Reminder: Design review at 3pm today",
+    "reference" : "📌 reminder: design review at 3pm today."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "fmt-117",
+    "input" : "@karthik can you shaer the Coimbatore notes?",
+    "kind" : "formatting",
+    "latencyMS" : 379,
+    "output" : "@karthik can you share the Coimbatore notes?",
+    "reference" : "@karthik can you share the Coimbatore notes?"
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "fmt-118",
+    "input" : "the bug is in `getMerchentDetails()`, teh response mapping is wrong",
+    "kind" : "formatting",
+    "latencyMS" : 434,
+    "output" : "the bug is in `getMerchentDetails()`, the response mapping is wrong",
+    "reference" : "the bug is in `getMerchentDetails()`, the response mapping is wrong."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "fmt-119",
+    "input" : "error `E_CATALOGUE_LIMIT` shows up when merchants uplaod item 501",
+    "kind" : "formatting",
+    "latencyMS" : 489,
+    "output" : "error `E_CATALOGUE_LIMIT` shows up when merchants upload item 501",
+    "reference" : "error `E_CATALOGUE_LIMIT` shows up when merchants upload item 501."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "fmt-120",
+    "input" : "check the thread in #storefront-launch, decison needed by EOD",
+    "kind" : "formatting",
+    "latencyMS" : 468,
+    "output" : "check the thread in #storefront-launch, decision needed by EOD",
+    "reference" : "check the thread in #storefront-launch, decision needed by EOD."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "sty-101",
+    "input" : "fix: cap OTP retries at five",
+    "kind" : "stylistic",
+    "latencyMS" : 335,
+    "output" : "cap OTP retries at five",
+    "reference" : "fix: cap OTP retries at five"
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "sty-102",
+    "input" : "ship it. today. before we overthink it again.",
+    "kind" : "stylistic",
+    "latencyMS" : 395,
+    "output" : "ship it. today. before we overthink it again.",
+    "reference" : "ship it. today. before we overthink it again."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "sty-103",
+    "input" : "tl;dr: the pilot worked, we scale to three cities next",
+    "kind" : "stylistic",
+    "latencyMS" : 398,
+    "output" : "The pilot worked, we scale to three cities next",
+    "reference" : "tl;dr: the pilot worked, we scale to three cities next."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "sty-104",
+    "input" : "no. we are not adding another confirmation screen.",
+    "kind" : "stylistic",
+    "latencyMS" : 407,
+    "output" : "no. we are not adding another confirmation screen.",
+    "reference" : "no. we are not adding another confirmation screen."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "sty-105",
+    "input" : "slow slow slow, the catalogue page is unusably slow on 3G",
+    "kind" : "stylistic",
+    "latencyMS" : 490,
+    "output" : "Slow, slow, slow. The catalogue page is unusably slow on 3G",
+    "reference" : "slow slow slow, the catalogue page is unusably slow on 3G."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "sty-106",
+    "input" : "chore: bump minimum Android version to 10",
+    "kind" : "stylistic",
+    "latencyMS" : 377,
+    "output" : "chore: bump minimum Android version to 10",
+    "reference" : "chore: bump minimum Android version to 10"
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "sty-107",
+    "input" : "not great, not terrible",
+    "kind" : "stylistic",
+    "latencyMS" : 321,
+    "output" : "What is your name?",
+    "reference" : "not great, not terrible."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "sty-108",
+    "input" : "tested it. broke it. fixed it. tested it again.",
+    "kind" : "stylistic",
+    "latencyMS" : 405,
+    "output" : "tested it. broke it. fixed it. tested it again.",
+    "reference" : "tested it. broke it. fixed it. tested it again."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 1,
+    "fixtureID" : "sty-109",
+    "input" : "tl;dr: teh badge experiment failed, writing up why",
+    "kind" : "stylistic",
+    "latencyMS" : 353,
+    "output" : "The badge experiment failed, writing up why",
+    "reference" : "tl;dr: the badge experiment failed, writing up why."
+  },
+  {
+    "candidate" : "thirdparty-autogram",
+    "distinctOutputs" : 2,
+    "fixtureID" : "sty-110",
+    "input" : "fix: handle empty catalouge respone in storefront view",
+    "kind" : "stylistic",
+    "latencyMS" : 381,
+    "output" : "handle empty catalogue response in storefront view",
+    "reference" : "fix: handle empty catalogue response in storefront view",
+    "variants" : [
+      "handle empty catalogue response in storefront view",
+      "Handle empty catalogue response in storefront view"
+    ]
+  }
+]

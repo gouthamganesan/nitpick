@@ -1,0 +1,9 @@
+{
+  "name": "nitpick-poc-harper",
+  "private": true,
+  "type": "module",
+  "description": "POC: score Harper's rule-based corrections against the same fixture set as the model prompts.",
+  "dependencies": {
+    "harper.js": "^2.7.0"
+  }
+}

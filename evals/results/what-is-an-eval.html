@@ -1,0 +1,319 @@
+<title>How We Knew The Prompt Was Wrong</title>
+<style>
+:root{
+  --paper:#faf9f7; --ink:#1c1b19; --soft:#63605b; --faint:#8d8983;
+  --rule:#e0ddd7; --card:#fff; --accent:#8a3324; --accent-soft:#f7eeec;
+  --good:#2f6b46; --good-soft:#eaf3ee; --bad:#8a3324; --bad-soft:#f9eceb;
+  --mark:#f0e9dc;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#131211; --ink:#e9e6e1; --soft:#a5a099; --faint:#7d7871;
+    --rule:#2e2b28; --card:#1c1a18; --accent:#e08a72; --accent-soft:#2a1a16;
+    --good:#77c096; --good-soft:#16261d; --bad:#e08a72; --bad-soft:#2a1715;
+    --mark:#302a20;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#131211; --ink:#e9e6e1; --soft:#a5a099; --faint:#7d7871;
+  --rule:#2e2b28; --card:#1c1a18; --accent:#e08a72; --accent-soft:#2a1a16;
+  --good:#77c096; --good-soft:#16261d; --bad:#e08a72; --bad-soft:#2a1715;
+  --mark:#302a20;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font:19px/1.68 ui-serif,"Iowan Old Style",Georgia,"Times New Roman",serif;
+  -webkit-font-smoothing:antialiased}
+.wrap{max-width:720px;margin:0 auto;padding:clamp(36px,6vw,84px) clamp(20px,5vw,32px) 120px}
+h1{font-size:clamp(34px,5.6vw,52px);line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h2{font-size:clamp(24px,3.4vw,30px);line-height:1.2;letter-spacing:-.012em;margin:76px 0 4px;text-wrap:balance}
+h3{font-size:20px;margin:40px 0 2px;letter-spacing:-.005em}
+.kicker{font:600 12px/1 ui-sans-serif,system-ui,sans-serif;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--accent);margin:0 0 20px}
+.standfirst{font-size:22px;line-height:1.5;color:var(--soft);margin:22px 0 0}
+p{margin:20px 0 0}
+strong{font-weight:600}
+em.term{font-style:normal;font-weight:600;background:var(--mark);padding:1px 6px;border-radius:3px}
+.deck{border-top:1px solid var(--rule);margin-top:14px;padding-top:8px;color:var(--faint);
+  font:500 13px/1.6 ui-sans-serif,system-ui,sans-serif}
+blockquote{margin:26px 0 0;padding:2px 0 2px 22px;border-left:3px solid var(--accent);
+  color:var(--soft);font-style:italic}
+.demo{background:var(--card);border:1px solid var(--rule);border-radius:4px;
+  padding:18px 20px;margin:26px 0 0;font:15px/1.75 ui-monospace,"SF Mono",Menlo,monospace}
+.demo div{display:grid;grid-template-columns:74px 1fr;gap:14px;padding:3px 0;align-items:baseline}
+.demo span{font:600 10px/1.9 ui-sans-serif,system-ui,sans-serif;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--faint)}
+.demo code{white-space:pre-wrap;word-break:break-word}
+.demo .g code{background:var(--good-soft);color:var(--good);padding:2px 5px;border-radius:3px}
+.demo .b code{background:var(--bad-soft);color:var(--bad);padding:2px 5px;border-radius:3px}
+.aside{background:var(--accent-soft);border-radius:4px;padding:20px 24px;margin:30px 0 0;
+  font-size:17px;line-height:1.6}
+.aside b{display:block;font-size:13px;letter-spacing:.1em;text-transform:uppercase;
+  font-family:ui-sans-serif,system-ui,sans-serif;color:var(--accent);margin-bottom:8px}
+.scroll{overflow-x:auto;margin:28px 0 0;border:1px solid var(--rule);border-radius:4px;background:var(--card)}
+table{border-collapse:collapse;width:100%;min-width:460px;
+  font:15px/1.5 ui-sans-serif,system-ui,sans-serif;font-variant-numeric:tabular-nums}
+th,td{padding:11px 14px;text-align:right;border-bottom:1px solid var(--rule)}
+th:first-child,td:first-child{text-align:left}
+th{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--faint);font-weight:600}
+tr:last-child td{border-bottom:0}
+.win td{background:var(--good-soft);font-weight:600}
+hr{border:0;border-top:1px solid var(--rule);margin:64px 0 0}
+.end{margin-top:64px;padding-top:26px;border-top:1px solid var(--rule);
+  font:15px/1.6 ui-sans-serif,system-ui,sans-serif;color:var(--soft)}
+.end a{color:var(--accent)}
+</style>
+
+<div class="wrap">
+<p class="kicker">Nitpick &middot; a worked example</p>
+<h1>How we knew the prompt was wrong</h1>
+<p class="standfirst">An eval is a fixed set of test cases plus a way of scoring them. This is
+what one did to this project over a single day &mdash; including the three times it caught me
+being confidently wrong.</p>
+<p class="deck">Every term is defined where it first appears. No glossary.</p>
+
+<h2>The thing that goes wrong without one</h2>
+
+<p>At the start of the day I wrote a correction prompt, ran three sentences through it, and
+read the results. All three looked fine. I would have shipped it.</p>
+
+<p>Here is what I actually missed, on sentence two:</p>
+
+<div class="demo">
+  <div><span>you typed</span><code>The onboarding flow is complete and ready for review.</code></div>
+  <div class="b"><span>it returned</span><code>The onboarding flow is complete and ready for review</code></div>
+</div>
+
+<p>The full stop is gone. Nothing else changed. Reading twenty outputs and forming an
+impression cannot catch that, because a missing full stop at the end of a line you have
+read four times is invisible &mdash; and because <strong>I was reading for whether the
+corrections were good, not for whether the untouched text was untouched.</strong></p>
+
+<p>That is the whole argument for an eval. Not rigour for its own sake. Human review has a
+specific, predictable blind spot: <strong>you check the thing you were looking for.</strong>
+A test that runs the same 261 cases every time does not get bored, does not skim, and does
+not know which answer you were hoping for.</p>
+
+<h2>What an eval actually is</h2>
+
+<p>Three parts, and the third is the one people skip.</p>
+
+<p>A <em class="term">fixture</em> is one test case: a piece of input plus the correct answer.
+Ours look like this &mdash; a real-shaped message, and what a careful editor would do to it.</p>
+
+<div class="demo">
+  <div><span>input</span><code>please grammer check the merchant-facing copy before we ship</code></div>
+  <div class="g"><span>reference</span><code>please grammar check the merchant-facing copy before we ship.</code></div>
+</div>
+
+<p>That second line is the <em class="term">answer key</em>. Note how little it changes:
+<code>grammer</code> becomes <code>grammar</code>, a full stop appears, and nothing else moves.
+The lowercase opening stays, because that is how the message was written.</p>
+
+<p>A <em class="term">scoring function</em> turns "how did it do" into a number. Ours compares
+every word of the output against that reference and drops it into one of five buckets. Then
+the buckets get weighted into one score.</p>
+
+<p>We have 261 fixtures. Every approach we tried ran all 261.</p>
+
+<h2>The answer key is the hard part, and I got it wrong three times</h2>
+
+<p>This is the part nobody warns you about. <strong>An eval is not a neutral measuring device.
+It is a set of claims about what "correct" means, written by someone with opinions.</strong>
+If those claims are wrong, the eval will confidently produce numbers that mean nothing.</p>
+
+<h3>Wrong once: I wrote the answer key to favour the answer I wanted</h3>
+
+<p>Early on I tested whether a particular sentence in the prompt was earning its place. I
+reported that keeping it won by seven points.</p>
+
+<p>You spotted the problem: the test cases had been written back when that sentence was a
+requirement, so their answer keys were built to reward it. <strong>I had written the exam
+and the mark scheme to match the answer I already preferred</strong>, then reported the
+result as though it were evidence. Those fixtures are retired now, with a note explaining
+why, because a retired fixture is a record of a decision.</p>
+
+<h3>Wrong twice: I encoded my own habit as fact</h3>
+
+<p>177 of the 261 answer keys had no full stop at the end. I had decided, without noticing I
+was deciding, that chat messages do not take terminal punctuation. You looked at a page of
+results and said the expected outputs were missing their full stops and question marks.</p>
+
+<p>You were right, and it was not a small thing: <strong>every one of those 177 fixtures had
+been silently telling the scorer that adding a full stop was wrong.</strong></p>
+
+<div class="aside">
+  <b>The cheap thing that made this survivable</b>
+  Fixing the answer key required no re-running. The expensive part of an eval is the model
+  outputs; the answer key is applied afterwards. Keep those separate and changing your mind
+  costs nothing &mdash; couple them and every correction costs a full re-run, which in practice
+  means <strong>you stop correcting</strong>, and the answer key quietly becomes untouchable.
+</div>
+
+<h3>Wrong three times: I was measuring the wrong product</h3>
+
+<p>The set included two fixtures of 1,900 and 3,700 characters. Then you scoped the product to
+short messages &mdash; Slack, work-item comments, notes. Those two documents were retired.</p>
+
+<p>They had already done damage. One of them broke the scoring function outright, which is the
+next story.</p>
+
+<h2>The number that was quietly meaningless</h2>
+
+<p>My first scoring function measured how far the output landed from the reference, divided by
+how big the correction was. Reasonable. Then one 1,964-character fixture came back as 126
+characters &mdash; the model corrected the first sentence and threw the rest away.</p>
+
+<p>That single case dragged the <em class="term">average</em> across 44 fixtures into double
+digits, on a scale meant to sit between zero and one. The formula then clamped it to zero,
+which meant <strong>the 30% of the final score I had assigned to that measurement contributed
+literally nothing</strong>, and the ranking was silently decided by the other three.</p>
+
+<p>The table looked completely plausible. The ordering looked sensible. It was built on a dead
+term, and I only found out because I went and looked at the raw numbers rather than the summary.</p>
+
+<blockquote>An average has no defence against one catastrophe. If a metric can be dominated by
+a single case, it will be, and the summary will not tell you.</blockquote>
+
+<h2>The noise floor, or: is that gap even real?</h2>
+
+<p>I reported that one prompt beat another by seven points. Then the other session noticed
+that identical input was producing different output run to run.</p>
+
+<p>So I ran every fixture three times and counted how often the three runs disagreed. That
+share is the <em class="term">noise floor</em>: <strong>the amount a score moves on its own,
+without anything changing.</strong></p>
+
+<div class="demo">
+  <div><span>input</span><code>shipped</code></div>
+  <div><span>run 1</span><code>shipped</code></div>
+  <div class="b"><span>run 2</span><code>Shipped</code></div>
+</div>
+
+<p>The noise floor came out between 5% and 29% depending on the prompt. My seven-point
+result sat inside it. <strong>It was not a finding, it was the dice.</strong></p>
+
+<p>This is the single most transferable idea here. Any time someone shows you that version B
+beat version A, the first question is not "by how much" but <strong>"how much does this number
+move if you change nothing at all?"</strong> Without that, a leaderboard is decoration.</p>
+
+<h2>The finding that looked like a non-result</h2>
+
+<p>We tested five substantially different prompts. One built on worked examples. One with a
+strict list of permitted fixes. One that reasoned about the errors before writing. Plus two
+lifted from other open-source Mac grammar tools.</p>
+
+<div class="scroll"><table>
+<tr><th>prompt</th><th>score</th></tr>
+<tr><td>seven worked examples</td><td>0.758</td></tr>
+<tr><td>"never guess an ambiguous word"</td><td>0.736</td></tr>
+<tr><td>the original</td><td>0.734</td></tr>
+<tr><td>strict permitted-fix list</td><td>0.716</td></tr>
+<tr><td>reasons before writing</td><td>0.684</td></tr>
+</table></div>
+
+<p>Seven points between the best and worst, against a noise floor of up to 29%. The instinct
+is to read that as a failed experiment. It is the opposite. <strong>It is the most valuable
+result of the day</strong>, because it says the thing everyone was about to spend a week on
+&mdash; wording the prompt more cleverly &mdash; cannot work.</p>
+
+<p>Without a number, five prompts that all feel roughly fine leads to a sixth prompt. With a
+number, it leads to a different question.</p>
+
+<h2>Where the answer actually was</h2>
+
+<p>Once the prompt was ruled out, the failures were readable. The model was not writing bad
+corrections. It was <strong>writing your text</strong>, and things go missing when you retype
+a sentence from memory:</p>
+
+<div class="demo">
+  <div><span>you typed</span><code>please do the needful on the payout escalation</code></div>
+  <div class="b"><span>best prompt</span><code>payout escalation</code></div>
+</div>
+
+<div class="demo">
+  <div><span>you typed</span><code>shipped</code></div>
+  <div class="b"><span>best prompt</span><code>shipped the storefront fix, demo went well 🎉</code></div>
+</div>
+
+<p>That second one is the model reciting an example from its own prompt back at you. Across the
+set, the best prompt lost <strong>75 words across 17 messages</strong>, and the sentences left
+behind still read perfectly &mdash; which is what makes it dangerous.</p>
+
+<p>So we stopped asking the model to produce your text. A spellchecker finds the suspect words;
+the model only <em>chooses</em> between the candidates offered; deterministic rules handle full
+stops and contractions. The model never writes a sentence, so it cannot lose one.</p>
+
+<div class="scroll"><table>
+<tr><th>approach</th><th>catches</th><th>words deleted</th><th>score</th></tr>
+<tr><td>best prompt</td><td>4 / 10</td><td>75</td><td>0.758</td></tr>
+<tr class="win"><td>rules + model chooses</td><td>7 / 10</td><td>0</td><td>0.877</td></tr>
+</table></div>
+
+<div class="demo">
+  <div><span>you typed</span><code>please do the needful on the payout escalation</code></div>
+  <div class="g"><span>now</span><code>Please do the needful on the payout escalation.</code></div>
+</div>
+
+<h2>Two judgement calls worth showing</h2>
+
+<h3>Why I refused to weight deletion before measuring it</h3>
+
+<p>Halfway through, the other session made a strong argument that deleted words should dominate
+the score, since one word missing from a twelve-word message is a large share of your meaning.
+The argument was good. I measured deletion, displayed it prominently &mdash; and did not put it
+in the score.</p>
+
+<p><strong>Changing the scoring function to match a hypothesis before testing the hypothesis is
+how you get a number that agrees with you.</strong> Two earlier results had already turned out
+void for exactly that reason. Deletion turned out to matter enormously, and the architecture
+now eliminates it &mdash; but it earned that place by measurement, not by argument.</p>
+
+<h3>Why 98% would have been a worse result than 87%</h3>
+
+<p>You asked whether we could reach 98%. We are at 88%, and I could get to 98% by tuning against
+these 261 fixtures until the number went up.</p>
+
+<p>That is called <em class="term">overfitting</em>: making the system excellent at the specific
+test cases rather than at the job. The number would rise and <strong>its ability to predict
+anything about your actual messages would fall.</strong> A test set only tells you the truth
+while you are not aiming at it.</p>
+
+<p>The honest ceiling: half the remaining misses need real rewriting &mdash;
+<code>the reason why&hellip;because</code> becoming <code>the reason&hellip;that</code>.
+Published grammar-correction systems score around 74 on the standard academic benchmark.</p>
+
+<div class="aside">
+  <b>The caveat under every number here</b>
+  All 261 fixtures are invented, because there was no corpus of your real writing to use. A
+  system tuned on invented sentences is good at invented sentences. This is the largest known
+  weakness in everything above, and it is why the thumbs up/down capture matters more than it
+  looks &mdash; it replaces my guesses with your actual messages.
+</div>
+
+<h2>What to take to work</h2>
+
+<p>The pattern generalises past grammar. When someone on your team says a new prompt is better,
+the questions that turn an opinion into a decision are:</p>
+
+<p><strong>What are the test cases, and who wrote the answers?</strong> If the person who wants
+the new prompt to win also wrote the answer key, the result is an opinion wearing a number.
+That happened here, twice.</p>
+
+<p><strong>How much does the score move when nothing changes?</strong> If nobody has measured
+that, no reported improvement can be believed.</p>
+
+<p><strong>What does it do to the cases that were already fine?</strong> Almost every AI
+quality conversation measures whether the good outputs got better and ignores whether the
+untouched ones stayed untouched. Over-editing is the failure that ends trust, and it is
+invisible unless you deliberately test for it.</p>
+
+<p><strong>And if several genuinely different attempts all score the same</strong>, stop
+tuning. That is the eval telling you the lever is somewhere else &mdash; which is the single
+most useful thing it said all day.</p>
+
+<p class="end">Nitpick eval, 16 August 2026. 261 fixtures, 12 approaches, roughly 7,000 model
+calls. The detailed results are in the
+<a href="https://claude.ai/code/artifact/2f9f38bd-667e-43c1-9749-bf82f838f788">plain-language report</a>
+and the <a href="https://claude.ai/code/artifact/137f31f0-d1ad-4963-ab11-25e39bfb730a">failure browser</a>.</p>
+</div>
